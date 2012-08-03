@@ -7,7 +7,7 @@ RDB Feature
 -
 * Intuitive web interface (Safari, Chrome, IE, Firefox, Opera)
 * User Management (Admin, Manager, User)
-* Support CUBRID, MySQL, Oracle, SQLite, MSSQL, PostgreSQL, MongoDB Database
+* Support CUBRID, MySQL, Oracle, SQLite, MSSQL, PostgreSQL Database
 * Select, Insert, Update, Delete
 * SQL Syntax Highlighting
 * Format SQL
