@@ -28,7 +28,7 @@ Environment
 Demo Video
 -
 * RDB : http://www.youtube.com/watch?v=cXNthDhxWgs
-* MongoDB : http://youtu.be/idi9qTSTfWQ
+* MongoDB : http://www.youtube.com/watch?v=gUsVbin-2FM
 
 Tutorial
 -
