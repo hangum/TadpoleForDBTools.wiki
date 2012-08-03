@@ -21,6 +21,8 @@ RDB Feature
 * Generate SQL Statement (Select, Insert, Update, Delete, Table, View, Index, Procedure, Function, Trigger)
 * Generate ER Diagram (Auto Layout)
 
+![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1330247183579/home/tadpole-erd.png?height=400&width=365)![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1333501091536/home/tadpole-screen-sql.png?height=400&width=349)
+
 MongoDB Feature
 -
 * Intuitive web interface (Safari, Chrome, IE, Firefox, Opera)
@@ -36,6 +38,8 @@ MongoDB Feature
 * Current Operation, Kill Operation
 * Query Profiling
 * Generate ER Diagram (Auto Layout)
+
+![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1340699960549/home/mongodbAllCollections.png?height=400&width=342)![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1340699986205/home/mongodb%20editor.png?height=328&width=400)
 
 Environment
 -
