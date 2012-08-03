@@ -9,6 +9,7 @@ RDB Feature
 * User Management (Admin, Manager, User)
 * Support CUBRID, MySQL, Oracle, SQLite, MSSQL, PostgreSQL Database
 * Select, Insert, Update, Delete
+* Download query result 
 * SQL Syntax Highlighting
 * Format SQL
 * SQL Statement <-> Java, PHP String Literal Each Convert
@@ -25,6 +26,8 @@ MongoDB Feature
 * User Management (Admin, Manager, User)
 * MongoDB User Management
 * Query View(Tree, Table, Text) 
+* Show query plan and console
+* Download query result 
 * GridFS(Insert, Delete, Download) 
 * Server Status
 * Top
