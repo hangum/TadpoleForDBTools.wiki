@@ -12,7 +12,7 @@ RDB Feature
 * Select, Insert, Update, Delete
 * Download query result 
 * SQL Syntax Highlighting
-* Format SQL
+* SQL Formatting
 * SQL Statement <-> Java, PHP String Literal Each Convert
 * Content Assist
 * Execute SQL Statement
