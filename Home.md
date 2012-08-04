@@ -35,7 +35,7 @@ MongoDB Feature
 * Server Status
 * Top
 * Web Console
-* Current Operation, Kill Operation
+* Current, Kill Operation
 * Query Profiling
 * Generate ER Diagram (Auto Layout)
 
