@@ -4,7 +4,7 @@ Tadpole for DB Tools is Unified infrastructure tool, various environment based i
 It enables you to handle typical DB over the World Wide Web
 ![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1344090383946/home/TadpoleForDBToolsArch.png?height=359&width=420)
 
-RDB Feature
+1.RDB Feature
 -
 * Intuitive web interface (Safari, Chrome, IE, Firefox, Opera)
 * User Management (Admin, Manager, User)
@@ -23,7 +23,7 @@ RDB Feature
 
 ![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1330247183579/home/tadpole-erd.png?height=400&width=365)![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1333501091536/home/tadpole-screen-sql.png?height=400&width=349)
 
-MongoDB Feature
+2.MongoDB Feature
 -
 * Intuitive web interface (Safari, Chrome, IE, Firefox, Opera)
 * User Management (Admin, Manager, User)
