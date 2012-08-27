@@ -38,3 +38,7 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 * targetProject : target platform 관련 코드 및 도큐 먼트
 
 ![dependience](https://lh5.googleusercontent.com/-RmjVRSIXH3c/UDuxzyjOxXI/AAAAAAAAGaA/y6UikTrj488/w986-h291-n-k/Plug-in%2Bdependience2.png)
+
+## 시작
+
+## 엔지 디비
