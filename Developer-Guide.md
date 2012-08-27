@@ -36,3 +36,5 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 * com.hangum.tadpole.rdb.core.ext : RDB 확장 코드
 * com.hangum.tadpole.secret.util : 올챙이 확장을 위한 코드
 * targetProject : target platform 관련 코드 및 도큐 먼트
+
+![dependience](https://lh5.googleusercontent.com/-RmjVRSIXH3c/UDuxzyjOxXI/AAAAAAAAGaA/y6UikTrj488/w986-h291-n-k/Plug-in%2Bdependience2.png)
