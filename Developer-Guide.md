@@ -1,7 +1,7 @@
 ## 개발 환경 소스 내려 받기.
 1. 개발 툴은 Eclipse RCP and RAP Developers (http://eclipse.org/downloads/) 4.2 JUNO를 사용합니다.
 2. 소스는 github의 다음(https://github.com/hangum/TadpoleForDBTools/) 위치에 존재 합니다.
-소스를 로컬에 내려 받으세요.
+3. 소스를 로컬에 내려 받으세요.
 
 ##  Target Platform 설정합니다.  
 1. Git 홈을 이클립스 변수로 등록합니다. Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 저는 C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win32\eclipse\workspace-tadpole\TadpoleForDBTools 로 설정 되어 있습니다.
