@@ -70,3 +70,4 @@ _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/
 4. Oracle : 10g - 11g로 기준으로 작업 (http://goo.gl/yJwDn)
 5. Postgre: 9.1 기준으로 작업 (http://goo.gl/oZUCV)
 6. SQLite : 3.7.2 기준으로 작업 (http://goo.gl/5S3lf)
+7. MongoDB : 2.0.5 기준으로 작업
