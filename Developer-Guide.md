@@ -3,6 +3,8 @@
 2. 소스는 github의 다음(https://github.com/hangum/TadpoleForDBTools/) 위치에 존재 합니다.
 3. 소스를 로컬에 내려 받으세요.
 
+_현재 사용하는 플러그인 EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse 등입니다._
+
 ##  Target Platform 설정합니다.  
 1. Git 홈을 이클립스 변수로 등록합니다. Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 저는 C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win32\eclipse\workspace-tadpole\TadpoleForDBTools 로 설정 되어 있습니다.
 2. 올챙이 타겟 파일은 ${workspace}/targetProject/tadpole-rap-1.5.0-emf-standalone.target을 입니다. 
