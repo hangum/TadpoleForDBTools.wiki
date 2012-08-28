@@ -65,6 +65,7 @@ _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/
 
 ## 엔진에서 사용하는 Database 별 쿼리는 다음과 같습니다.
 Database의 기본 기능은 iBatis Framework(http://ibatis.apache.org/)을 사용했습니다. iBatis 에 매핑하는 DAO의 기준은 RDB의 기준은 MySQL 을 기준으로 작업했습니다.
+
 1. Cubrid : 8.4.1.2032 기준으로 작업 (http://goo.gl/2awgq)
 2. MsSQL  : 2008 R2 기준으로 작업 (http://goo.gl/937si)
 3. MySQL  : 5.x로 기준으로 작업 (http://goo.gl/D4WIE)
