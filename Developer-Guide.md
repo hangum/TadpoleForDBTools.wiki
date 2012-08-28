@@ -46,6 +46,8 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 4. 3.정상이라면 com.hangum.db.browser.rap.Perspective 에 정의된 Database View와 Object Explorer view 오픈합니다.
 5. Database view(com.hangum.db.browser.rap.core.viewers.connections.ManagerViewer)가 오픈될 때 #init()에서 사용자에게 초기 할당된 디비 리스트를 등록하고 초기 작업을 마무리합니다.
 
+_시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/hangum/TadpoleForDBTools/blob/master/targetProject/docs/engine%20argument%20options.txt_
+
 ## 엔진 디비
 1. user_group : 유저 그룹
 2. users : 유저 목록
