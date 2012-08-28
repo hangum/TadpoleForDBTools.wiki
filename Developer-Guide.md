@@ -40,5 +40,21 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 ![dependience](https://lh5.googleusercontent.com/-RmjVRSIXH3c/UDuxzyjOxXI/AAAAAAAAGaA/y6UikTrj488/w986-h291-n-k/Plug-in%2Bdependience2.png)
 
 ## 시작
+1. com.hangum.db.browser.rap.Application#createUI() : Sesseion 설정 합니다.
+2. com.hangum.db.browser.rap.ApplicationWorkbenchAdvisor : 올챙이 홈 페이지 오픈 합니다.
+3. com.hangum.db.browser.rap.ApplicationWorkbenchWindowAdvisor : 초기 UI정의, 디비에 테이블이 없다면 테이블 및 기초 유저 생성 후에 로그인 다이얼로그 오픈 합니다.
+4. 3.정상이라면 com.hangum.db.browser.rap.Perspective 에 정의된 Database View와 Object Explorer view 오픈합니다.
+5. Database view(com.hangum.db.browser.rap.core.viewers.connections.ManagerViewer)가 오픈될 때 #init()에서 사용자에게 초기 할당된 디비 리스트를 등록하고 초기 작업을 마무리합니다.
 
 ## 엔진 디비
+1. user_group : 유저 그룹
+2. users : 유저 목록
+3. user_db : 유저의 디비
+4. ext_account : 외부 어카운트 디비 
+5. user_db_resource : 디비의 리소스(sql, erd 저장)
+6. user_db_resource_data : 디비 리소스의 디테일 데이터
+7. user_info_data : 유저의 프러퍼런스 데이터(쿼리한도 값등)
+
+디비의 스크립트는 https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.db.commons.sql/src/com/hangum/db/commons/sql/query/internal/system/Tadpole-System-SQLiteSQL.xml 를 참고합니다.
+
+![EngineERD](https://lh4.googleusercontent.com/-fb8JEwue9ps/UDw9o0CcaFI/AAAAAAAAGaQ/xCF2bd-85WU/w423-h319-n-k/Tadpole-erd.png)
