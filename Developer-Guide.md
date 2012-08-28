@@ -62,3 +62,11 @@ _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/
 디비의 스크립트는 https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.db.commons.sql/src/com/hangum/db/commons/sql/query/internal/system/Tadpole-System-SQLiteSQL.xml 를 참고합니다.
 
 ![EngineERD](https://lh4.googleusercontent.com/-fb8JEwue9ps/UDw9o0CcaFI/AAAAAAAAGaQ/xCF2bd-85WU/w423-h319-n-k/Tadpole-erd.png)
+
+## 엔진에서 사용하는 Database 별 쿼리는 다음과 같습니다.
+1. Cubrid : 8.4.1.2032 기준으로 작업 (http://goo.gl/2awgq)
+2. MsSQL  : 2008 R2 기준으로 작업 (http://goo.gl/937si)
+3. MySQL  : 5.x로 기준으로 작업 (http://goo.gl/D4WIE)
+4. Oracle : 10g - 11g로 기준으로 작업 (http://goo.gl/yJwDn)
+5. Postgre: 9.1 기준으로 작업 (http://goo.gl/oZUCV)
+6. SQLite : 3.7.2 기준으로 작업 (http://goo.gl/5S3lf)
