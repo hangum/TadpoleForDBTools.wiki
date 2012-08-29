@@ -73,3 +73,10 @@ Database의 기본 기능은 iBatis Framework(http://ibatis.apache.org/)을 사�
 5. Postgre: 9.1 기준으로 작업 (http://goo.gl/oZUCV)
 6. SQLite : 3.7.2 기준으로 작업 (http://goo.gl/5S3lf)
 7. MongoDB : 2.0.5 기준으로 작업
+
+## 배포
+배포는 크게 Desktop Application 타입과 WAR타입 두가지 모드가 존재합니다.
+Buckminster(com.hangum.tadpole.feature.site)로 자동화 하는 작업이 있겠으나 수동으로 하는 방법을 설명합니다.
+
+1. Desktop Application : com.hangum.db.browser.rap 프로젝트 안에 tadpole-standalone.product 을 선택합니다.  Eclipse Product export wizard를 클릭하여 배포 합니다.
+2. WAR : com.hangum.tadpole.build.war 안에 tadpole.war.product.warproduct 를 선택합니다. Eclipse WAR Product export wizard를 선택하여 배포 합니다.
