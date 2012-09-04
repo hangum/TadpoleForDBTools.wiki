@@ -15,27 +15,27 @@ Add Baseline..을 클릭한 후 적당한 이름을 입력하고 Reset을 누르
 4. Project -> Clean.. 을 눌러 전체 컴파일 합니다. 여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 
 Plug-in
-com.hangum.db.browser.rap : 프로젝트 시작과 종료 부분
-com.hangum.db.browser.rap.core : Database 리스트와 Table, Column 리스트 화면 및 RDB 메인 에디터 창 부분
-com.hangum.db.browser.start : 퍼스팩티브 설정 및 로그인 화면 부분
-com.hangum.db.commons.libs : 공통 라이브러리 정의
-com.hangum.db.commons.sql : sql관련 공통 코드 정의(엔진과 업부 공통)
-com.hangum.db.commons.sql.test : com.hangum.db.commons.sql 관련 테스트 플러그인
-com.hangum.db.rap.commons : 공통 코드 유틸
-com.hangum.sql.parser2 : sql formatter를 위한 파서
-com.hangum.tadpole.build.war : WAR로 배포하기위한 플러그인
-com.hangum.tadpole.erd.core : ERD 부분
-com.hangum.tadpole.feature : 올챙이 feature
-com.hangum.tadpole.feature.site : buckminster관련 코드 포함된 feature
-com.hangum.tadpole.manager.core : 유저 관리 코드
-com.hangum.tadpole.model : 올챙이 모델 정의(현재는 ERD 프로젝트에서만 사용)
-com.hangum.tadpole.mongodb.core : 몽고디비 관련 메인(디비 및 콜렉션 리스트는 rap.core에서 사용)
-com.hangum.tadpole.mongodb.core.ext : 몽고디비 확장(모니터링, 프로세스 리스트 등)
-com.hangum.tadpole.mongodb.core.test : 몽고디비 테스트 코드
-com.hangum.tadpole.preference : 프리퍼런스 코드
-com.hangum.tadpole.rdb.core.ext : RDB 확장 코드
-com.hangum.tadpole.secret.util : 올챙이 확장을 위한 코드
-targetProject : target platform 관련 코드 및 도큐 먼트
+com.hangum.db.browser.rap : Start and end points of a project
+com.hangum.db.browser.rap.core : Database List and Table, Column List Monitor and RDB main editor window
+com.hangum.db.browser.start : Perspective setting and Login view
+com.hangum.db.commons.libs : Common library definitions
+com.hangum.db.commons.sql : Common code definitions about sql(common engine and work)
+com.hangum.db.commons.sql.test : Test plug-in about com.hangum.db.commons.sql
+com.hangum.db.rap.commons : Common code util
+com.hangum.sql.parser2 : Parser for sql formatter
+com.hangum.tadpole.build.war : Plugin for WAR deployment
+com.hangum.tadpole.erd.core : ERD 
+com.hangum.tadpole.feature : Tadpole feature
+com.hangum.tadpole.feature.site : Include code about buckminster feature. //buckminster관련 코드 포함된 feature
+com.hangum.tadpole.manager.core : User management code
+com.hangum.tadpole.model : Tadpole model definitions(It only use in the ERD project)
+com.hangum.tadpole.mongodb.core : Main about MongoDB(디비 및 콜렉션 리스트는 rap.core에서 사용)
+com.hangum.tadpole.mongodb.core.ext : MongoDB extension(Monitoring and Process list and so on)
+com.hangum.tadpole.mongodb.core.test : Test code of MongoDB 
+com.hangum.tadpole.preference : preference codes
+com.hangum.tadpole.rdb.core.ext : RDB extension codes
+com.hangum.tadpole.secret.util : Code for Tadpole extension
+targetProject : Code and document for target platform
 
 UI 시작
 com.hangum.db.browser.rap.Application#createUI() : Sesseion 설정 합니다.
@@ -72,4 +72,3 @@ MongoDB : 2.0.5 기준으로 작업
 
 Desktop Application : com.hangum.db.browser.rap 프로젝트 안에 tadpole-standalone.product 을 선택합니다. Eclipse Product export wizard를 클릭하여 배포 합니다.
 WAR : com.hangum.tadpole.build.war 안에 tadpole.war.product.warproduct 를 선택합니다. Eclipse WAR Product export wizard를 선택하여 배포 합니다.
-
