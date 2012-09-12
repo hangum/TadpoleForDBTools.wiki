@@ -1,15 +1,18 @@
 ##Download source
 1. You can use a Eclipse RCP and RAP Developers (http://eclipse.org/downloads/) 4.2 JUNO
 2. There is the source https://github.com/hangum/TadpoleForDBTools/ of github.
-3. Download source in your computer.
+3. Please download the source.
 
-_현재 사용하는 플러그인 EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse 등입니다._
+_ EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse Plugins We are using._
 
 ##  Target Platform 설정합니다.  
-1. Git 홈을 이클립스 변수로 등록합니다. Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 저는 C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win32\eclipse\workspace-tadpole\TadpoleForDBTools 로 설정 되어 있습니다.
-2. 올챙이 타겟 파일은 ${workspace}/targetProject/tadpole-rap-1.5.0-emf-standalone.target을 입니다. 
-해당 파일을 더블 클릭하십시오. 오른쪽 상당 Set as Target Platform을 클릭합니다. 
-3. API Baselines을 설정합니다. Window -> Preference -> Plug-in Development -> API Baselines를 클릭합니다.  
+1. Add the Git HOME to your eclipse variables.
+Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 
+In my case, I setting up **C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win32\eclipse\workspace-tadpole\TadpoleForDBTools**.
+
+2. The Tadpole target file is ${workspace}/targetProject/tadpole-rap-1.5.0-emf-standalone.target. 
+Double click the file. Click Set as Target Platform at upper right-side.
+3. Set up the API Baselines. And click Window -> Preference -> Plug-in Development -> API Baselines.
 Add Baseline..을 클릭한 후 적당한  이름을 입력하고 Reset을 누르고 Finish을 누릅니다.
 4. Project -> Clean.. 을 눌러 전체 컴파일 합니다.
 _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다._
@@ -80,4 +83,3 @@ Buckminster(com.hangum.tadpole.feature.site)로 자동화 하는 작업이 있�
 
 1. Desktop Application : com.hangum.db.browser.rap 프로젝트 안에 tadpole-standalone.product 을 선택합니다.  Eclipse Product export wizard를 클릭하여 배포 합니다.
 2. WAR : com.hangum.tadpole.build.war 안에 tadpole.war.product.warproduct 를 선택합니다. Eclipse WAR Product export wizard를 선택하여 배포 합니다.
-
