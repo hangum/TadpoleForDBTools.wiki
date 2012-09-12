@@ -29,10 +29,10 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 * com.hangum.db.rap.commons : Common code util 
 * com.hangum.sql.parser2 : Parser for sql formatter
 * com.hangum.tadpole.build.war : Plugin for WAR deployment
-* com.hangum.tadpole.erd.core  : ERD 부분
-* com.hangum.tadpole.feature   : 올챙이 feature
-* com.hangum.tadpole.feature.site : buckminster관련 코드 포함된 feature
-* com.hangum.tadpole.manager.core : 유저 관리 코드
+* com.hangum.tadpole.erd.core  : ERD
+* com.hangum.tadpole.feature   : Tadpole feature
+* com.hangum.tadpole.feature.site : include code feature buckminster
+* com.hangum.tadpole.manager.core : User management code
 * com.hangum.tadpole.model : 올챙이 모델 정의(현재는 ERD 프로젝트에서만 사용)
 * com.hangum.tadpole.mongodb.core : 몽고디비 관련 메인(디비 및 콜렉션 리스트는  rap.core에서 사용)
 * com.hangum.tadpole.mongodb.core.ext : 몽고디비 확장(모니터링, 프로세스 리스트 등)
