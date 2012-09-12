@@ -5,7 +5,7 @@
 
 _ EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse Plugins We are using._
 
-##  Target Platform 설정합니다.  
+##  Setup the Target Platform  
 1. Add the Git HOME to your eclipse variables.
 Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 
 In my case, I setting up **C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win32\eclipse\workspace-tadpole\TadpoleForDBTools**.
@@ -19,16 +19,16 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 
 ![target platform](https://lh6.googleusercontent.com/-0395RG3chOE/UDuEh3J7WrI/AAAAAAAAGYw/5mRPm8WkNH0/w324-h161-n-k/targetplatform.png)
 
-## 플러그인 설명
-* com.hangum.db.browser.rap : 프로젝트 시작과 종료 부분
-* com.hangum.db.browser.rap.core : Database 리스트와 Table, Column 리스트 화면 및 RDB 메인 에디터 창 부분
-* com.hangum.db.browser.start : 퍼스팩티브 설정 및 로그인 화면 부분
-* com.hangum.db.commons.libs : 공통 라이브러리 정의
-* com.hangum.db.commons.sql : sql관련 공통 코드 정의(엔진과 업부 공통)
-* com.hangum.db.commons.sql.test : com.hangum.db.commons.sql 관련 테스트 플러그인
-* com.hangum.db.rap.commons : 공통 코드 유틸
-* com.hangum.sql.parser2 : sql formatter를 위한 파서
-* com.hangum.tadpole.build.war : WAR로 배포하기위한 플러그인
+## Plugin
+* com.hangum.db.browser.rap : Start and end points of a project
+* com.hangum.db.browser.rap.core : Database List and Table, Column List Monitor and RDB main editor window
+* com.hangum.db.browser.start : Perspective setting and Login view
+* com.hangum.db.commons.libs : Common library definitions
+* com.hangum.db.commons.sql : Common code definitions about sql(common engine and work) 
+* com.hangum.db.commons.sql.test : Test plug-in about com.hangum.db.commons.sql
+* com.hangum.db.rap.commons : Common code util 
+* com.hangum.sql.parser2 : Parser for sql formatter
+* com.hangum.tadpole.build.war : Plugin for WAR deployment
 * com.hangum.tadpole.erd.core  : ERD 부분
 * com.hangum.tadpole.feature   : 올챙이 feature
 * com.hangum.tadpole.feature.site : buckminster관련 코드 포함된 feature
