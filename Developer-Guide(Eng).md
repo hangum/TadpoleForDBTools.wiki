@@ -33,22 +33,22 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 * com.hangum.tadpole.feature   : Tadpole feature
 * com.hangum.tadpole.feature.site : include code feature buckminster
 * com.hangum.tadpole.manager.core : User management code
-* com.hangum.tadpole.model : 올챙이 모델 정의(현재는 ERD 프로젝트에서만 사용)
-* com.hangum.tadpole.mongodb.core : 몽고디비 관련 메인(디비 및 콜렉션 리스트는  rap.core에서 사용)
-* com.hangum.tadpole.mongodb.core.ext : 몽고디비 확장(모니터링, 프로세스 리스트 등)
-* com.hangum.tadpole.mongodb.core.test : 몽고디비 테스트 코드
-* com.hangum.tadpole.preference : 프리퍼런스 코드
-* com.hangum.tadpole.rdb.core.ext : RDB 확장 코드
-* com.hangum.tadpole.secret.util : 올챙이 확장을 위한 코드
-* targetProject : target platform 관련 코드 및 도큐 먼트
+* com.hangum.tadpole.model : Tadpole model definitions(only use ERD project)
+* com.hangum.tadpole.mongodb.core : main core about MongoDB(DB and Collection list is used to rap.core)
+* com.hangum.tadpole.mongodb.core.ext : MongoDB extends(monitoring, process list and so on)
+* com.hangum.tadpole.mongodb.core.test : MongoDB test code
+* com.hangum.tadpole.preference : Preference code
+* com.hangum.tadpole.rdb.core.ext : RDB extends code
+* com.hangum.tadpole.secret.util : code for Tadpole extends
+* targetProject : Code and document about target platform
 
 ![dependience](https://lh5.googleusercontent.com/-RmjVRSIXH3c/UDuxzyjOxXI/AAAAAAAAGaA/y6UikTrj488/w986-h291-n-k/Plug-in%2Bdependience2.png)
 
-## UI 시작
-1. com.hangum.db.browser.rap.Application#createUI() : Sesseion 설정 합니다.
-2. com.hangum.db.browser.rap.ApplicationWorkbenchAdvisor : 올챙이 홈 페이지 오픈 합니다.
-3. com.hangum.db.browser.rap.ApplicationWorkbenchWindowAdvisor : 초기 UI정의, 디비에 테이블이 없다면 테이블 및 기초 유저 생성 후에 로그인 다이얼로그 오픈 합니다.
-4. 3.정상이라면 com.hangum.db.browser.rap.Perspective 에 정의된 Database View와 Object Explorer view 오픈합니다.
+## Start UI
+1. com.hangum.db.browser.rap.Application#createUI() : Setup a session.
+2. com.hangum.db.browser.rap.ApplicationWorkbenchAdvisor : Open the Tadpole homepage.
+3. com.hangum.db.browser.rap.ApplicationWorkbenchWindowAdvisor : If there is no table in database and the initial UI definition, you need to create database table and a new user account. And after, open the login dialog.
+4. If the step 3 is OK, open the Database View and Object Explorer view to defined the com.hangum.db.browser.rap.Perspective 에 정의된 Database View와 Object Explorer view 오픈합니다.
 5. Database view(com.hangum.db.browser.rap.core.viewers.connections.ManagerViewer)가 오픈될 때 #init()에서 사용자에게 초기 할당된 디비 리스트를 등록하고 초기 작업을 마무리합니다.
 
 _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/hangum/TadpoleForDBTools/blob/master/targetProject/docs/engine%20argument%20options.txt_
