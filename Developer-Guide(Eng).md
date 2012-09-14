@@ -1,4 +1,4 @@
-##Download source
+##  Download source
 1. You can use a Eclipse RCP and RAP Developers (http://eclipse.org/downloads/) 4.2 JUNO
 2. There is the source https://github.com/hangum/TadpoleForDBTools/ of github.
 3. Download the source.
@@ -48,11 +48,10 @@ _Until you have done Setup the Target Platform, it is right that there is no err
 1. com.hangum.db.browser.rap.Application#createUI() : Setup a session.
 2. com.hangum.db.browser.rap.ApplicationWorkbenchAdvisor : Open the Tadpole homepage.
 3. com.hangum.db.browser.rap.ApplicationWorkbenchWindowAdvisor : If there is no table in database and the initial UI definition, you need to create database table and a new user account. And after, open the login dialog.
-4. If the step 3 is OK, open the Database View and Object Explorer view to defined the com.hangum.db.browser.rap.Perspective 에 정의된 Database View와 Object Explorer view 오픈합니다.
+4. If the step 3 is OK, open the Database View and Object Explorer view defined by com.hangum.db.browser.rap.Perspective 
 5. When the Database view(com.hangum.db.browser.rap.core.viewers.connections.ManagerViewer) is open,
-
-register database list that was allocated to user and  
- 오픈될 때 #init()에서 사용자에게 초기 할당된 디비 리스트를 등록하고 초기 작업을 마무리합니다.
+from #init(), it allows the user to register database list that initially allocated. And the, it will end its begging task.
+ 
 
 _When you are start it, see under the argument explanation. https://github.com/hangum/TadpoleForDBTools/blob/master/targetProject/docs/engine%20argument%20options.txt_
 
