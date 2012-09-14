@@ -80,8 +80,10 @@ Worked to criterion is below:
 7. MongoDB : 2.0.5
 
 ## Deploy
-배포는 크게 Desktop Application 타입과 WAR타입 두가지 모드가 존재합니다.
+You should know that there are two modes in deploy - the Desktop Application type and the WAR type.
+Of course, there is an automation to Buckminster(com.hangum.tadpole.feature.site) for work BUT we explain the other way on manual.
 Buckminster(com.hangum.tadpole.feature.site)로 자동화 하는 작업이 있겠으나 수동으로 하는 방법을 설명합니다.
 
-1. Desktop Application : com.hangum.db.browser.rap 프로젝트 안에 tadpole-standalone.product 을 선택합니다.  Eclipse Product export wizard를 클릭하여 배포 합니다.
-2. WAR : com.hangum.tadpole.build.war 안에 tadpole.war.product.warproduct 를 선택합니다. Eclipse WAR Product export wizard를 선택하여 배포 합니다.
+1. Desktop Application : Select the tadpole-standalone.product in com.hangum.db.browser.rap.
+And after, click the Eclipse Product export wizard and deploy.
+2. WAR : Select the tadpole.war.product.warproduct in com.hangum.tadpole.build.war. And after, click the Eclipse WAR Product export wizard and deploy.
