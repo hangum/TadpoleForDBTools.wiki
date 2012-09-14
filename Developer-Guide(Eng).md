@@ -1,22 +1,21 @@
 ##Download source
 1. You can use a Eclipse RCP and RAP Developers (http://eclipse.org/downloads/) 4.2 JUNO
 2. There is the source https://github.com/hangum/TadpoleForDBTools/ of github.
-3. Please download the source.
+3. Download the source.
 
 _ EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse Plugins We are using._
 
 ##  Setup the Target Platform  
-1. Add the Git HOME to your eclipse variables.
-Setup a variable 
-Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 
+1. Add the $GIT_HOME to your eclipse variables.
+Setting the $GIT_HOME environment and git-tadpole variable to the Window -> Preference -> Run/Debug -> String Substitution.
 In my case, I setting up **C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win32\eclipse\workspace-tadpole\TadpoleForDBTools**.
 
 2. The Tadpole target file is ${workspace}/targetProject/tadpole-rap-1.5.0-emf-standalone.target. 
 Double click the file. Click Set as Target Platform at upper right-side.
 3. Set up the API Baselines. And click Window -> Preference -> Plug-in Development -> API Baselines.
 Click the Add Baseline.. and after, enter a suitable name and click the Reset and finally click the Finish. 
-4. Project -> Clean.. 을 눌러 전체 컴파일 합니다.
-_여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다._
+4. Click Project -> Clean.. and after compiling it all.
+_Until you have done Setup the Target Platform, it is right that there is no error in the tadpole project._
 
 ![target platform](https://lh6.googleusercontent.com/-0395RG3chOE/UDuEh3J7WrI/AAAAAAAAGYw/5mRPm8WkNH0/w324-h161-n-k/targetplatform.png)
 
@@ -50,9 +49,12 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 2. com.hangum.db.browser.rap.ApplicationWorkbenchAdvisor : Open the Tadpole homepage.
 3. com.hangum.db.browser.rap.ApplicationWorkbenchWindowAdvisor : If there is no table in database and the initial UI definition, you need to create database table and a new user account. And after, open the login dialog.
 4. If the step 3 is OK, open the Database View and Object Explorer view to defined the com.hangum.db.browser.rap.Perspective 에 정의된 Database View와 Object Explorer view 오픈합니다.
-5. Database view(com.hangum.db.browser.rap.core.viewers.connections.ManagerViewer)가 오픈될 때 #init()에서 사용자에게 초기 할당된 디비 리스트를 등록하고 초기 작업을 마무리합니다.
+5. When the Database view(com.hangum.db.browser.rap.core.viewers.connections.ManagerViewer) is open,
 
-_시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/hangum/TadpoleForDBTools/blob/master/targetProject/docs/engine%20argument%20options.txt_
+register database list that was allocated to user and  
+ 오픈될 때 #init()에서 사용자에게 초기 할당된 디비 리스트를 등록하고 초기 작업을 마무리합니다.
+
+_When you are start it, see under the argument explanation. https://github.com/hangum/TadpoleForDBTools/blob/master/targetProject/docs/engine%20argument%20options.txt_
 
 ## Engine DB
 1. user_group : User group
