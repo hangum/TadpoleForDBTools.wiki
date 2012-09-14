@@ -7,13 +7,14 @@ _ EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse Plugins We are using._
 
 ##  Setup the Target Platform  
 1. Add the Git HOME to your eclipse variables.
+Setup a variable 
 Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 
 In my case, I setting up **C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win32\eclipse\workspace-tadpole\TadpoleForDBTools**.
 
 2. The Tadpole target file is ${workspace}/targetProject/tadpole-rap-1.5.0-emf-standalone.target. 
 Double click the file. Click Set as Target Platform at upper right-side.
 3. Set up the API Baselines. And click Window -> Preference -> Plug-in Development -> API Baselines.
-Add Baseline..을 클릭한 후 적당한  이름을 입력하고 Reset을 누르고 Finish을 누릅니다.
+Click the Add Baseline.. and after, enter a suitable name and click the Reset and finally click the Finish. 
 4. Project -> Clean.. 을 눌러 전체 컴파일 합니다.
 _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다._
 
@@ -68,7 +69,7 @@ See under database script.  https://github.com/hangum/TadpoleForDBTools/blob/mas
 
 ## The SQL for each database in engines is below:
 The default option database used iBatis Framework(http://ibatis.apache.org/).
-The DAO's criteria is MySQL to have mapping to iBatis.( iBatis 에 매핑하는 DAO의 기준은 MySQL입니다.)
+The MySQL is the criteria that is mapped to the iBatis.
 
 Worked to criterion is below:
 1. CUBRID : 8.4.1.2032 (http://goo.gl/2awgq)
@@ -82,8 +83,7 @@ Worked to criterion is below:
 ## Deploy
 You should know that there are two modes in deploy - the Desktop Application type and the WAR type.
 Of course, there is an automation to Buckminster(com.hangum.tadpole.feature.site) for work BUT we explain the other way on manual.
-Buckminster(com.hangum.tadpole.feature.site)로 자동화 하는 작업이 있겠으나 수동으로 하는 방법을 설명합니다.
-
+We have the Buckminster(com.hangum.tadpole.feature.site) for automatic job BUT we explain the manual way.
 1. Desktop Application : Select the tadpole-standalone.product in com.hangum.db.browser.rap.
 And after, click the Eclipse Product export wizard and deploy.
 2. WAR : Select the tadpole.war.product.warproduct in com.hangum.tadpole.build.war. And after, click the Eclipse WAR Product export wizard and deploy.
