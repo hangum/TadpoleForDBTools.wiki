@@ -53,31 +53,33 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 
 _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/hangum/TadpoleForDBTools/blob/master/targetProject/docs/engine%20argument%20options.txt_
 
-## 엔진 디비
-1. user_group : 유저 그룹
-2. users : 유저 목록
-3. user_db : 유저의 디비
-4. ext_account : 외부 어카운트 디비 
-5. user_db_resource : 디비의 리소스(sql, erd 저장)
-6. user_db_resource_data : 디비 리소스의 디테일 데이터
-7. user_info_data : 유저의 프러퍼런스 데이터(쿼리한도 값등)
+## Engine DB
+1. user_group : User group
+2. users : User list
+3. user_db : User's database
+4. ext_account : External account database 
+5. user_db_resource : Database resource(Save sql, erd)
+6. user_db_resource_data : Database resource's detail data
+7. user_info_data : User preference data(limit query values and so on)
 
-디비의 스크립트는 https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.db.commons.sql/src/com/hangum/db/commons/sql/query/internal/system/Tadpole-System-SQLiteSQL.xml 를 참고합니다.
+See under database script.  https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.db.commons.sql/src/com/hangum/db/commons/sql/query/internal/system/Tadpole-System-SQLiteSQL.xml
 
 ![EngineERD](https://lh4.googleusercontent.com/-fb8JEwue9ps/UDw9o0CcaFI/AAAAAAAAGaQ/xCF2bd-85WU/w423-h319-n-k/Tadpole-erd.png)
 
-## 엔진에서 사용하는 Database 별 쿼리는 다음과 같습니다.
-Database의 기본 기능은 iBatis Framework(http://ibatis.apache.org/)을 사용했습니다. iBatis 에 매핑하는 DAO의 기준은 MySQL입니다.
+## The SQL for each database in engines is below:
+The default option database used iBatis Framework(http://ibatis.apache.org/).
+The DAO's criteria is MySQL to have mapping to iBatis.( iBatis 에 매핑하는 DAO의 기준은 MySQL입니다.)
 
-1. Cubrid : 8.4.1.2032 기준으로 작업 (http://goo.gl/2awgq)
-2. MsSQL  : 2008 R2 기준으로 작업 (http://goo.gl/937si)
-3. MySQL  : 5.x로 기준으로 작업 (http://goo.gl/D4WIE)
-4. Oracle : 10g - 11g로 기준으로 작업 (http://goo.gl/yJwDn)
-5. Postgre: 9.1 기준으로 작업 (http://goo.gl/oZUCV)
-6. SQLite : 3.7.2 기준으로 작업 (http://goo.gl/5S3lf)
-7. MongoDB : 2.0.5 기준으로 작업
+Worked to criterion is below:
+1. CUBRID : 8.4.1.2032 (http://goo.gl/2awgq)
+2. MSSQL  : 2008 R2 (http://goo.gl/937si)
+3. MySQL  : 5.x (http://goo.gl/D4WIE)
+4. Oracle : 10g - 11g (http://goo.gl/yJwDn)
+5. PostgreSQL: 9.1  (http://goo.gl/oZUCV)
+6. SQLite : 3.7.2 (http://goo.gl/5S3lf)
+7. MongoDB : 2.0.5
 
-## 배포
+## Deploy
 배포는 크게 Desktop Application 타입과 WAR타입 두가지 모드가 존재합니다.
 Buckminster(com.hangum.tadpole.feature.site)로 자동화 하는 작업이 있겠으나 수동으로 하는 방법을 설명합니다.
 
