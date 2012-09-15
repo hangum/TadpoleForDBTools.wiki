@@ -73,6 +73,7 @@ The default option database used iBatis Framework(http://ibatis.apache.org/).
 The MySQL is the criteria that is mapped to the iBatis.
 
 Worked to criterion is below:
+
 1. CUBRID : 8.4.1.2032 (http://goo.gl/2awgq)
 2. MSSQL  : 2008 R2 (http://goo.gl/937si)
 3. MySQL  : 5.x (http://goo.gl/D4WIE)
@@ -85,6 +86,7 @@ Worked to criterion is below:
 You should know that there are two modes in deploy - the Desktop Application type and the WAR type.
 Of course, there is an automation to Buckminster(com.hangum.tadpole.feature.site) for work BUT we explain the other way on manual.
 We have the Buckminster(com.hangum.tadpole.feature.site) for automatic job BUT we explain the manual way.
+
 1. Desktop Application : Select the tadpole-standalone.product in com.hangum.db.browser.rap.
 And after, click the Eclipse Product export wizard and deploy.
 2. WAR : Select the tadpole.war.product.warproduct in com.hangum.tadpole.build.war. And after, click the Eclipse WAR Product export wizard and deploy.
