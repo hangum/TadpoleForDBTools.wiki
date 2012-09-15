@@ -31,7 +31,7 @@
 4. 로그인을 하면 Toolbar에 버튼으로 사용자를 정보 및 디비 정보를 조절 할 수 있습니다.
 
 ### 신규 유저 등록
-2. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
-![new user](https://lh4.googleusercontent.com/-wrRTl00D-GA/UFQR9QgKeXI/AAAAAAAAGbE/2qVq7Q0FYB8/w558-h329-n-k/newuser.png)
+1. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
+![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200)
 
 # 디비 등록
