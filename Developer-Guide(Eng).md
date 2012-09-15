@@ -3,7 +3,7 @@
 2. There is the source https://github.com/hangum/TadpoleForDBTools/ of github.
 3. Download the source.
 
-_ EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse Plugins We are using._
+_EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse Plugins We are using._
 
 ##  Setup the Target Platform  
 1. Add the $GIT_HOME to your eclipse variables.
