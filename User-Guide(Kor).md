@@ -32,6 +32,7 @@
 
 ### 신규 유저 등록
 1. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
+
 ![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200)
 
 # 디비 등록
