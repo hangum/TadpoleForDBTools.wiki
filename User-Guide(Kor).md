@@ -10,13 +10,30 @@
 ### 독립 실행
 1. tadpole-for-db-tools\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
 2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 리프레쉬 하세요.
-3. 브라우저를 열고 바로 시작하 실 경우 http://127.0.0.1:10081/db?startup=tadpole 입니다.
+3. 브라우저를 열고  http://127.0.0.1:10081/db?startup=tadpole 시작 하세요.
 
 ### Tomcat 실행
 1. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
-2. 브라우저를 열고 바로 시작하 실 경우 http://127.0.0.1:8080/tadpole/db?startup=tadpole 입니다.
+2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole/db?startup=tadpole 시작하세요.
 
 ## 로그인
+![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
+
+1. 올챙이는 크게 Admin, Manager, User 타입이 있습니다. 처음 디폴트 유저를 만들어 놓았습니다.
+ Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
+
+### 권한
+
+1. Admin은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 볼수 있으면 관리 합니다.
+2. Manager로 사용자 그룹을 관리 합니다. Manager는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
+3. User는 실제 사용자 입니다. User는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
+
+로그인을 하면 Toolbar에 버튼으로 사용자를 정보 및 디비 정보를 조절 할 수 있습니다.
+![toolbar-1](https://sites.google.com/site/tadpolefordb/sayongseolmyeong/seolchimichsijagjonglyo/tadpole-toolbar.png?attredirects=0)
+
+2. 신규 유저 등록
+2.1 로그인 화면에서 New 버튼을 클릭하여 주십시오.
+![new user](https://lh4.googleusercontent.com/-wrRTl00D-GA/UFQR9QgKeXI/AAAAAAAAGbE/2qVq7Q0FYB8/w558-h329-n-k/newuser.png)
 
 
 # 디비 등록
