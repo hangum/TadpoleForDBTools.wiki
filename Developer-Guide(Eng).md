@@ -84,8 +84,7 @@ Worked to criterion is below:
 
 ## Deploy
 You should know that there are two modes in deploy - the Desktop Application type and the WAR type.
-Of course, there is an automation to Buckminster(com.hangum.tadpole.feature.site) for work BUT we explain the other way on manual.
-We have the Buckminster(com.hangum.tadpole.feature.site) for automatic job BUT we explain the manual way.
+Of course, there is an automation to Buckminster(com.hangum.tadpole.feature.site) for work BUT we explain the manual way.
 
 1. Desktop Application : Select the tadpole-standalone.product in com.hangum.db.browser.rap.
 And after, click the Eclipse Product export wizard and deploy.
