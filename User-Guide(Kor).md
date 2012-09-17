@@ -23,20 +23,20 @@
  Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
 
 ### 권한
-
 1. Admin은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 볼수 있으면 관리 합니다.
 2. Manager로 사용자 그룹을 관리 합니다. Manager는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
 3. User는 실제 사용자 입니다. User는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
+4. 로그인을 하면 Toolbar에 버튼으로 사용자를 정보 및 디비 정보를 조절 할 수 있습니다.(**그룹 혹은 신규 사용자가 등록되면 Manager는 user의 권한을 허용해 주어야 사용가능합니다. **)
+
 ![toolbar-1](https://sites.google.com/site/tadpoleimage/home/toolbar-authority.png?attredirects=0)
-4. 로그인을 하면 Toolbar에 버튼으로 사용자를 정보 및 디비 정보를 조절 할 수 있습니다.
 
 ![authority-1](https://sites.google.com/site/tadpoleimage/_/rsrc/1347823433345/home/user-authority.png?height=207&width=320)
-
-5. 그룹 혹은 신규 사용자가 등록되면 Manager는 user의 권한을 허용해 주어야 사용가능합니다.  
 
 ### 신규 유저 등록
 1. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
 
 ![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200)
+
+신규 사용자를 정상 등록하면, 그룹리더와 어드민이 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
 
 # 디비 등록
