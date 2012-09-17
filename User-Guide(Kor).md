@@ -35,7 +35,7 @@
 ### 신규 유저 등록
 1. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
 
-![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200)
+![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
 
 신규 사용자를 정상 등록하면, 그룹리더와 어드민이 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
 
