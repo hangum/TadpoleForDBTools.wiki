@@ -64,7 +64,7 @@ _When you are start it, see under the argument explanation. https://github.com/h
 6. user_db_resource_data : Database resource's detail data
 7. user_info_data : User preference data(limit query values and so on)
 
-See under database script.  https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.db.commons.sql/src/com/hangum/db/commons/sql/query/internal/system/Tadpole-System-SQLiteSQL.xml
+See under database script.  https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.db.commons.sql/src/com/hangum/db/commons/sql/query/internal/system/Tadpole-System-Common.xml
 
 ![EngineERD](https://lh4.googleusercontent.com/-fb8JEwue9ps/UDw9o0CcaFI/AAAAAAAAGaQ/xCF2bd-85WU/w423-h319-n-k/Tadpole-erd.png)
 
