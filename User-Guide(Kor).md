@@ -49,4 +49,22 @@
 3. Object Explorer :  Connection Manager에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
 4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
 
-# 디비 등록
+# Connection Manager
+Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
+
+## 디비 등록
+툴바의 제일 첫번째 버튼을 누르세요. 또는, 데이터베이스를 더블 클릭하세요.
+혹은 디비 선택 -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
+
+![connection manager](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041948069/connection-manager/connectijonManager-1.png)
+
+디비 연결화면은 다음과 같습니다.
+
+![connection dialog](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041987073/connection-manager/connection%20dialog.png?height=400&width=336)
+
+1. 연결하고자 하는 데이터 베이스
+2. 실제 데이터 베이스 정보
+3. 이미 연결되어 있는 데이터 베이스 목록
+4. 삭제, 저장 버튼
+주의) SQLite 인 경우 Tadpole For DB Tools가 인스톨 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 바랍니다.
+
