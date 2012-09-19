@@ -66,5 +66,12 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 2. 실제 데이터 베이스 정보
 3. 이미 연결되어 있는 데이터 베이스 목록
 4. 삭제, 저장 버튼
-주의) SQLite 인 경우 Tadpole For DB Tools가 인스톨 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 바랍니다.
+주의) SQLite 인 경우 Tadpole For DB Tools가 인스톨 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 바랍니다.  
 
+디비가 연결되면 Connection Manager에 등록 한 디비가 표시 됩니다.
+
+![connection-2](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041971437/connection-manager/connectijonManager-2.png)
+
+1. 디비를 선택하면, Object Explorer에 디비의 테이블 정보가 출력 됩니다. 
+2. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다. 
+3. 디비를 더블 클릭하면 메인화면에 에디트 창이 오픈되어 쿼리 등을 실행 할수 있습니다.
