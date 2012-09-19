@@ -74,4 +74,8 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 
 1. 디비를 선택하면, Object Explorer에 디비의 테이블 정보가 출력 됩니다. 
 2. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다. 
+2.1. Edit SQL을 클릭하면 에디트 창이 오픈됩니다.
+2.2. Disconnect Database를 클릭하면 해당 디비가 닫힙니다.  삭제는 Connection Dialog에서 가능합니다.
+2.3. ERD를 클릭하면 모든 디비를 ERD로 보거나 테이블 단위로 ERD를 볼수 있는 기능이 있습니다.
+2.4. Create DML은 CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 에디터 창에 표시합니다.
 3. 디비를 더블 클릭하면 메인화면에 에디트 창이 오픈되어 쿼리 등을 실행 할수 있습니다.
