@@ -40,12 +40,13 @@
 사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
 신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
 
-올챙이 전체 화면은 다음과 같습니다.
+### 올챙이 전체 화면은 다음과 같습니다.
+
 ![Tadpole part](https://sites.google.com/site/tadpoleimage/_/rsrc/1348040599312/home/tadpole%20all%20part.png?height=327&width=400)
 
 1. Toolbar : 프로그램 실행시 디비연결, 저장, 권한설정(메니저, 어드민 권한일 경우), 환경 설정등을 합니다.
 2. Connection Manager : 신규 디비의 등록, 삭제, 사용자 쿼리, erd등을 관리 합니다.
 3. Object Explorer :  Connection Manager에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
-4. 
+4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
 
 # 디비 등록
