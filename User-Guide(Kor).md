@@ -52,7 +52,7 @@
 # Connection Manager
 Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
 
-## 디비 등록
+## 디비 등록 및 활용
 툴바의 제일 첫번째 버튼을 누르세요. 또는, 데이터베이스를 더블 클릭하세요.
 혹은 디비 선택 -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
 
@@ -79,3 +79,11 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
  - ERD를 클릭하면 모든 디비를 ERD로 보거나 테이블 단위로 ERD를 볼수 있는 기능이 있습니다.
  - Create DML은 CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 에디터 창에 표시합니다.
 3. 디비를 더블 클릭하면 메인화면에 에디트 창이 오픈되어 쿼리 등을 실행 할수 있습니다.
+
+## Object Explorer
+Connection Manager에서 디비가 선택되면, Object Explorer의 DB의 Table, View, Indexes 정보등이 표시됩니다. 
+1. Table이 선택되면 테이블의 컬럼 정보가 표시 됩니다.
+2. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Create, Drop을 생성합니다.
+3. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Select, Insert, Update, Delete 문을 생성합니다.
+
+![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
