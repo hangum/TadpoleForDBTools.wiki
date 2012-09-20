@@ -20,7 +20,7 @@
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
 
 1. 올챙이는 크게 Admin, Manager, User 타입이 있습니다. 처음 디폴트 유저를 만들어 놓았습니다.
- Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
+- Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
 
 ### 권한
 1. Admin은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 볼수 있으면 관리 합니다.
@@ -83,7 +83,23 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 ## Object Explorer
 Connection Manager에서 디비가 선택되면, Object Explorer의 DB의 Table, View, Indexes 정보등이 표시됩니다. 
 1. Table이 선택되면 테이블의 컬럼 정보가 표시 됩니다.
-2. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Create, Drop을 생성합니다.
-3. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Select, Insert, Update, Delete 문을 생성합니다.
+2. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Create를 누르면 Create table문이 자동으로 생성됩니다.
+3. Table을 선택하고 마우스 오른쪽 버튼을 누르면 table Drop할 것인지 선택합니다.
+4. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Select, Insert, Update, Delete 문이 SQL Editor창에 자동으로 생성됩니다.
 
 ![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
+
+## SQL Editor
+SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connection Manager에서 디비를 더블 클릭하거나, Object Explorer에서 쿼리 템플릿을 수행하여 실행될 수 있습니다.
+
+![sqleditor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348118271804/sql-editor/sql%20editor.png?height=450&width=410)
+
+1. SQL Toolbar
+ - Execute : Query 창의 쿼리를 실행합니다.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
+ - Execute ALL : Query 창에 있는 모든 쿼리를 실행하여 SQL결과 창에 표시합니다.
+ - Execute Plan : Query 창의 쿼리 실행 플랜을 실행하여 SQL결과 창에 표시합니다.
+ - Format SQL : SQL 쿼리를 사용자가 보기 좋게 정렬합니다.
+ - SQL to Application : 사용자 쿼리를 Java또는 PHP 문법으로 변화 합니다.
+ - Download SQL : SQL 창의 쿼리를 로컬 파일로 다운로드 합니다.
+2. Query 창
+3. SQL 결과 
