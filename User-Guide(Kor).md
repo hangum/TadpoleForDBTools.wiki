@@ -82,12 +82,20 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 
 ## Object Explorer
 Connection Manager에서 디비가 선택되면, Object Explorer의 DB의 Table, View, Indexes 정보등이 표시됩니다. 
+
+![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
+
 1. Table이 선택되면 테이블의 컬럼 정보가 표시 됩니다.
 2. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Create를 누르면 Create table문이 자동으로 생성됩니다.
 3. Table을 선택하고 마우스 오른쪽 버튼을 누르면 table Drop할 것인지 선택합니다.
 4. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Select, Insert, Update, Delete 문이 SQL Editor창에 자동으로 생성됩니다.
-
-![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
+5. Table을 더블클릭하면 해당 테이블 직접 수정 화면이 나와 테이블 데이터를 직접 수정할 수 있습니다.
+ - 테이블의 primary key가 있는 경우만 수정 가능합니다.
+ - where는 테이블을 디비에서 다시 조회합니다.
+ - filter는 현재 화면에서 필터링합니다.
+ - 데이터 수정은 수정하려는 컬럼을 더블클릭하면 에디트 상태로 변경됩니다.
+ - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
+![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
 
 ## SQL Editor
 SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connection Manager에서 디비를 더블 클릭하거나, Object Explorer에서 쿼리 템플릿을 수행하여 실행될 수 있습니다.
