@@ -126,10 +126,12 @@ ERD는 Connection Manager에서 디비를 선택하고 툴바의 ERD를 선택�
 
 ![erd](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150584512/dg/erd.png?height=367&width=400)
 
+테이블 자동 정렬은 
+
 # 환경설정
 ![preference](https://sites.google.com/site/tadpoleimage/_/rsrc/1348126851235/preference/preference.png?height=344&width=400)
 
-환경설정은 크게 
+1. 환경설정은 크게 에디터 창에서 마우스 오른쪽 버튼을 눌러 'Tree Auto Layout' 버튼을 클릭하면 보기 편하게 정렬이 됩니다.
 
 1. General 텝에서는 Session과 export할때 분리자 정보를 입력합니다.
 2. MongoDB 텝에서는 디폴트 Limit 카운트, Max Count 정보를 설정합니다.
