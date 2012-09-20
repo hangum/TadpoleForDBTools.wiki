@@ -95,6 +95,7 @@ Connection Manager에서 디비가 선택되면, Object Explorer의 DB의 Table,
  - filter는 현재 화면에서 필터링합니다.
  - 데이터 수정은 수정하려는 컬럼을 더블클릭하면 에디트 상태로 변경됩니다.
  - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
+
 ![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
 
 ## SQL Editor
@@ -119,7 +120,9 @@ SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connecti
 
 # 환경설정
 ![preference](https://sites.google.com/site/tadpoleimage/_/rsrc/1348126851235/preference/preference.png?height=344&width=400)
+
 환경설정은 크게 
+
 1. General 텝에서는 Session과 export할때 분리자 정보를 입력합니다.
 2. MongoDB 텝에서는 디폴트 Limit 카운트, Max Count 정보를 설정합니다.
 3. RDB 텝에서는 select 한도 값, page count 값등을 설정합니다.
