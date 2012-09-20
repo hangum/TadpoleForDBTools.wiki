@@ -116,3 +116,5 @@ SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connecti
  - Result Set : SQL 실행 결과가 표시 됩니다.  실행결과의 컬럼을 더블클릭하면 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 export합니다.
  - Query History : 실행 된 쿼리의 히스토리가 기록 됩니다.  SQL Load 버튼을 클릭하면 실행된 쿼리는 제 실행가능합니다. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
 - Tadpole Message : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
+
+# 환경설정
