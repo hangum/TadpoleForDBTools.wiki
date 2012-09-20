@@ -118,3 +118,9 @@ SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connecti
 - Tadpole Message : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
 
 # 환경설정
+![preference](https://sites.google.com/site/tadpoleimage/_/rsrc/1348126851235/preference/preference.png?height=344&width=400)
+환경설정은 크게 
+1. General 텝에서는 Session과 export할때 분리자 정보를 입력합니다.
+2. MongoDB 텝에서는 디폴트 Limit 카운트, Max Count 정보를 설정합니다.
+3. RDB 텝에서는 select 한도 값, page count 값등을 설정합니다.
+4. User 텝에서는 사용자 페스워드를 수정합니다.
