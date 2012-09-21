@@ -7,7 +7,7 @@
  - MSSQL : 2000 ~
  - PostgreSQL : 9.1.x ~
  - SQLite : 3.7.2 ~
- - MongoDB : 2.8.0 ~
+ - MongoDB : 2.0.5(java driver 2.8.0) ~
 
 ## 설치
 1. java 1.6.x 이상이 설치 되어 있어야 합니다.
