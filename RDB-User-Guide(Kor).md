@@ -1,4 +1,12 @@
 # Tadpole for DB Tools 사용자 가이드
+올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 현재 CUBRID, Oracle, MySQL, MSSQL, PostgreSQL, SQLite를 지원합니다. 
+각 Database는 다음버전으로 테스트 되었습니다.
+ - CUBRID : 8.4.x ~
+ - Oracle : 10g ~ 11g
+ - MySQL : 5.4.x ~ 
+ - MSSQL : 2000 ~
+ - PostgreSQL : 9.1.x ~
+ - SQLite : 3.7.2 ~
 
 ## 설치
 1. java 1.6.x 이상이 설치 되어 있어야 합니다.
