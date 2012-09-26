@@ -126,6 +126,22 @@ SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connecti
  - Result Set : SQL 실행 결과가 표시 됩니다.  실행결과의 컬럼을 더블클릭하면 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 export합니다.
  - Query History : 실행 된 쿼리의 히스토리가 기록 됩니다.  SQL Load 버튼을 클릭하면 실행된 쿼리는 제 실행가능합니다. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
 - Tadpole Message : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
+4. 단축키 목록은 다음과 같습니다.
+ - 단축키 도움말은 이클립스 처럼 Ctrl + Shift + l 이구요. 창은 esc 키를 누르면 닫아지구요.
+ - Save, Ctrl + S
+ - Execute Query, Ctrl + enter
+ - Execute Query, F5
+ - Execute Plan, Ctrl + E
+ - Query Format, Ctrl + Shift + F
+ - Query History, Ctrl + H
+ - To Lower case, Ctrl + Shift + Y
+ - To Upper case, Ctrl + Shift + X
+ - Shortcut Help, Ctrl + Shift + L
+ - Clear page, F7
+ - Select All, Ctrl + A
+ - Go to Line, Ctrl + L
+ - Copy text, Ctrl + C
+ - Past text, Ctrl + V
 
 ## ERD
 ERD는 Connection Manager에서 디비를 선택하고 툴바의 ERD를 선택하거나 ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), 디비 선택후 마우스 오른쪽 버튼을 눌러서 ![erd-popup](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150869437/dg/erd-popupmenu.png?height=88&width=400) 실행 할 수가 있습니다.
