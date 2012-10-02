@@ -1,1 +1,164 @@
-t
+# Tadpole for DB Tools 사용자 가이드
+올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 현재 CUBRID, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB를 지원합니다. 
+각 Database는 다음버전으로 테스트 되었습니다.
+ - CUBRID : 8.4.x ~
+ - Oracle : 10g ~ 11g
+ - MySQL : 5.4.x ~ 
+ - MSSQL : 2000 ~
+ - PostgreSQL : 9.1.x ~
+ - SQLite : 3.7.2 ~
+ - MongoDB : 2.0.5(java driver 2.8.0) ~
+
+## 설치
+1. java 1.6.x 이상이 설치 되어 있어야 합니다.
+2. 지원시스템 : 데스크톱(linux, mac, windown), Tomcat 6.x
+3. [다운로드](https://github.com/hangum/TadpoleForDBTools/downloads) 받아서 적당한 디렉토리에 압축을 풉니다.
+
+## 시작
+
+### 독립 실행
+1. tadpole-for-db-tools\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
+2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 리프레쉬 하세요.
+3. 브라우저를 열고  http://127.0.0.1:10081/db?startup=tadpole 시작 하세요.
+
+### Tomcat 실행
+1. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
+2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole/db?startup=tadpole 시작하세요.
+
+## 로그인
+![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
+
+1. 올챙이는 크게 Admin, Manager, User 타입이 있습니다. 처음 디폴트 유저를 만들어 놓았습니다.
+- Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
+
+### 권한
+1. Admin은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 볼수 있으면 관리 합니다.
+2. Manager로 사용자 그룹을 관리 합니다. Manager는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
+3. User는 실제 사용자 입니다. User는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
+4. 로그인을 하면 Toolbar에 버튼으로 사용자를 정보 및 디비 정보를 조절 할 수 있습니다.(**그룹 혹은 신규 사용자가 등록되면 Manager는 user의 권한을 허용해 주어야 사용가능합니다. **)
+
+![toolbar-1](https://sites.google.com/site/tadpoleimage/home/toolbar-authority.png?attredirects=0)
+
+![authority-1](https://sites.google.com/site/tadpoleimage/_/rsrc/1347823433345/home/user-authority.png?height=207&width=320)
+
+### 신규 유저 등록
+1. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
+
+![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
+
+사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
+신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
+
+### 올챙이 전체 화면은 다음과 같습니다.
+
+![Tadpole part](https://sites.google.com/site/tadpoleimage/_/rsrc/1348040599312/home/tadpole%20all%20part.png?height=327&width=400)
+
+1. Toolbar : 프로그램 실행시 디비연결, 저장, 권한설정(메니저, 어드민 권한일 경우), 환경 설정등을 합니다.
+2. Connection Manager : 신규 디비의 등록, 삭제, 사용자 쿼리, erd등을 관리 합니다.
+3. Object Explorer :  Connection Manager에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
+4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
+
+# Connection Manager
+Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
+
+## 디비 등록 및 활용
+툴바의 제일 첫번째 버튼을 누르세요. 또는, 데이터베이스를 더블 클릭하세요.
+혹은 디비 선택 -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
+
+![connection manager](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041948069/connection-manager/connectijonManager-1.png)
+
+디비 연결화면은 다음과 같습니다.
+
+![connection dialog](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041987073/connection-manager/connection%20dialog.png?height=400&width=336)
+
+1. 연결하고자 하는 데이터 베이스
+2. 실제 데이터 베이스 정보
+3. 이미 연결되어 있는 데이터 베이스 목록
+4. 삭제, 저장 버튼
+주의) SQLite 인 경우 Tadpole For DB Tools가 인스톨 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 바랍니다.  
+
+디비가 연결되면 Connection Manager에 등록 한 디비가 표시 됩니다.
+
+![connection-2](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041971437/connection-manager/connectijonManager-2.png)
+
+1. 디비를 선택하면, Object Explorer에 디비의 테이블 정보가 출력 됩니다. 
+2. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다. 
+ - Edit SQL을 클릭하면 에디트 창이 오픈됩니다.
+ - Disconnect Database를 클릭하면 해당 디비가 닫힙니다.  삭제는 Connection Dialog에서 가능합니다.
+ - ERD를 클릭하면 모든 디비를 ERD로 보거나 테이블 단위로 ERD를 볼수 있는 기능이 있습니다.
+ - Create DML은 CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 에디터 창에 표시합니다.
+3. 디비를 더블 클릭하면 메인화면에 에디트 창이 오픈되어 쿼리 등을 실행 할수 있습니다.
+
+## Object Explorer
+Connection Manager에서 디비가 선택되면, Object Explorer의 DB의 Table, View, Indexes 정보등이 표시됩니다. 
+
+![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
+
+1. Table이 선택되면 테이블의 컬럼 정보가 표시 됩니다.
+2. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Create를 누르면 Create table문이 자동으로 생성됩니다.
+3. Table을 선택하고 마우스 오른쪽 버튼을 누르면 table Drop할 것인지 선택합니다.
+4. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Select, Insert, Update, Delete 문이 SQL Editor창에 자동으로 생성됩니다.
+5. Table을 더블클릭하면 해당 테이블 직접 수정 화면이 나와 테이블 데이터를 직접 수정할 수 있습니다.
+ - 테이블의 primary key가 있는 경우만 수정 가능합니다.
+ - where는 테이블을 디비에서 다시 조회합니다.
+ - filter는 현재 화면에서 필터링합니다.
+ - 데이터 수정은 수정하려는 컬럼을 더블클릭하면 에디트 상태로 변경됩니다.
+ - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
+
+![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
+
+## SQL Editor
+SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connection Manager에서 디비를 더블 클릭하거나, Object Explorer에서 쿼리 템플릿을 수행하여 실행될 수 있습니다.
+
+![sqleditor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348118271804/sql-editor/sql%20editor.png?height=450&width=410)
+
+1. SQL Toolbar : Query 창에 명령을 내립니다.
+실행결과는 환경 설정 창에서 설정된 기준으로 출력됩니다. 예를 들어 한번 쿼리 결과 로우수의 설정이나 페이지에 표시 하는 로우 수를 설정합니다.
+ - Execute : Query 창의 쿼리를 실행합니다.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
+ - Execute ALL : Query 창에 있는 모든 쿼리를 실행하여 SQL결과 창에 표시합니다.
+ - Execute Plan : Query 창의 쿼리 실행 플랜을 실행하여 SQL결과 창에 표시합니다.
+ - Format SQL : SQL 쿼리를 사용자가 보기 좋게 정렬합니다.
+ - SQL to Application : 사용자 쿼리를 Java또는 PHP 문법으로 변화 합니다.
+ - Download SQL : SQL 창의 쿼리를 로컬 파일로 다운로드 합니다.
+2. Query 창 : DML, DDL문을  적어 쿼리를 실행합니다.
+ - 쿼리는 ;또는, 마우스로 드레그 하거나 하여 블럭을 설정하면 하나의 쿼리로 설정됩니다.
+3. SQL 결과 
+ - Result Set : SQL 실행 결과가 표시 됩니다.  실행결과의 컬럼을 더블클릭하면 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 export합니다.
+ - Query History : 실행 된 쿼리의 히스토리가 기록 됩니다.  SQL Load 버튼을 클릭하면 실행된 쿼리는 제 실행가능합니다. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
+- Tadpole Message : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
+4. 단축키 목록은 다음과 같습니다.
+ - 단축키 도움말은 이클립스 처럼 Ctrl + Shift + l 이구요. 창은 esc 키를 누르면 닫아지구요.
+ - Save, Ctrl + S
+ - Execute Query, Ctrl + enter
+ - Execute Query, F5
+ - Execute Plan, Ctrl + E
+ - Query Format, Ctrl + Shift + F
+ - Query History, Ctrl + H
+ - To Lower case, Ctrl + Shift + Y
+ - To Upper case, Ctrl + Shift + X
+ - Shortcut Help, Ctrl + Shift + L
+ - Clear page, F7
+ - Select All, Ctrl + A
+ - Go to Line, Ctrl + L
+ - Copy text, Ctrl + C
+ - Past text, Ctrl + V
+
+## ERD
+ERD는 Connection Manager에서 디비를 선택하고 툴바의 ERD를 선택하거나 ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), 디비 선택후 마우스 오른쪽 버튼을 눌러서 ![erd-popup](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150869437/dg/erd-popupmenu.png?height=88&width=400) 실행 할 수가 있습니다.
+
+1. All Table ERD : 해당 디비의 모든 테이블을 ERD 에디터에 배치합니다.
+2. Create ERD Diagram : 사용자가 원하는 테이블 만 ERD로 배치 할 수 있도록 ERD 에디터가 열립니다.  사용자는 원하는 테이블을 Object Explorer의 Tables에서 마우스로 선택하여 에디터 창으로 끌어 오면 됩니다.
+
+![erd](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150584512/dg/erd.png?height=367&width=400)
+
+테이블 자동 정렬은 에디터 창에서 마우스 오른쪽 버튼을 누르면 팝업이 뜨는데 'Tree Auto Layout' 을 클릭하면 사용자가 좀더 편하게 정렬이 됩니다.
+
+# 환경설정
+![preference](https://sites.google.com/site/tadpoleimage/_/rsrc/1348126851235/preference/preference.png?height=344&width=400)
+
+1. 환경설정은 크게 에디터 창에서 마우스 오른쪽 버튼을 눌러 'Tree Auto Layout' 버튼을 클릭하면 보기 편하게 정렬이 됩니다.
+
+1. General 텝에서는 Session과 export할때 분리자 정보를 입력합니다.
+2. MongoDB 텝에서는 디폴트 Limit 카운트, Max Count 정보를 설정합니다.
+3. RDB 텝에서는 select 한도 값, page count 값등을 설정합니다.
+4. User 텝에서는 사용자 페스워드를 수정합니다.
