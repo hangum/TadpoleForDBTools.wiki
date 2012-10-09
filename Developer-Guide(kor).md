@@ -17,14 +17,14 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 ![target platform](https://lh6.googleusercontent.com/-0395RG3chOE/UDuEh3J7WrI/AAAAAAAAGYw/5mRPm8WkNH0/w324-h161-n-k/targetplatform.png)
 
 ## 플러그인 설명
-* com.hangum.db.browser.rap : 프로젝트 시작과 종료 부분
-* com.hangum.db.browser.rap.core : Database 리스트와 Table, Column 리스트 화면 및 RDB 메인 에디터 창 부분
-* com.hangum.db.browser.start : 퍼스팩티브 설정 및 로그인 화면 부분
-* com.hangum.db.commons.libs : 공통 라이브러리 정의
-* com.hangum.db.commons.sql : sql관련 공통 코드 정의(엔진과 업부 공통)
-* com.hangum.db.commons.sql.test : com.hangum.db.commons.sql 관련 테스트 플러그인
-* com.hangum.db.rap.commons : 공통 코드 유틸
-* com.hangum.sql.parser2 : sql formatter를 위한 파서
+* com.hangum.tadpole.application.start : 프로젝트 시작과 종료 부분
+* com.hangum.tadpole.rdb.core : Database 리스트와 Table, Column 리스트 화면 및 RDB 메인 에디터 창 부분
+* com.hangum.tadpole.application : 퍼스팩티브 설정 및 로그인 화면 부분
+* com.hangum.tadpole.commons.libs : 공통 라이브러리 정의
+* com.hangum.tadpole.commons.sql : sql관련 공통 코드 정의(엔진과 업부 공통)
+* com.hangum.tadpole.commons.sql.test : com.hangum.db.commons.sql 관련 테스트 플러그인
+* com.hangum.tadpole.rap.commons : 공통 코드 유틸
+* com.hangum.tadpole.sql.parser2 : sql formatter를 위한 파서
 * com.hangum.tadpole.build.war : WAR로 배포하기위한 플러그인
 * com.hangum.tadpole.erd.core  : ERD 부분
 * com.hangum.tadpole.feature   : 올챙이 feature
