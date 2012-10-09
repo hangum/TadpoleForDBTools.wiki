@@ -20,14 +20,14 @@ _Until you have done Setup the Target Platform, it is right that there is no err
 ![target platform](https://lh6.googleusercontent.com/-0395RG3chOE/UDuEh3J7WrI/AAAAAAAAGYw/5mRPm8WkNH0/w324-h161-n-k/targetplatform.png)
 
 ## Plugin
-* com.hangum.db.browser.rap : Start and end points of a project
-* com.hangum.db.browser.rap.core : Database List and Table, Column List Monitor and RDB main editor window
-* com.hangum.db.browser.start : Perspective setting and Login view
-* com.hangum.db.commons.libs : Common library definitions
-* com.hangum.db.commons.sql : Common code definitions about sql(common engine and work) 
-* com.hangum.db.commons.sql.test : Test plug-in about com.hangum.db.commons.sql
-* com.hangum.db.rap.commons : Common code util 
-* com.hangum.sql.parser2 : Parser for sql formatter
+* com.hangum.tadpole.application.start : Start and end points of a project
+* com.hangum.tadpole.rdb.core : Database List and Table, Column List Monitor and RDB main editor window
+* com.hangum.tadpole.application : Perspective setting and Login view
+* com.hangum.tadpole.commons.libs : Common library definitions
+* com.hangum.tadpole.commons.sql : Common code definitions about sql(common engine and work) 
+* com.hangum.tadpole.commons.sql.test : Test plug-in about com.hangum.db.commons.sql
+* com.hangum.tadpole.rap.commons : Common code util 
+* com.hangum.tadpole.sql.parser2 : Parser for sql formatter
 * com.hangum.tadpole.build.war : Plugin for WAR deployment
 * com.hangum.tadpole.erd.core  : ERD
 * com.hangum.tadpole.feature   : Tadpole feature
