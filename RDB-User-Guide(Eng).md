@@ -1,6 +1,9 @@
-# Tadpole for DB Tools 사용자 가이드
-올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 현재 CUBRID, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB를 지원합니다. 
-각 Database는 다음버전으로 테스트 되었습니다.
+# Tadpole for DB Tool User Guide
+Welcome to Tadpole! This is a web-based DB Query tool. 
+Now we are supporting - CUBRID, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB. 
+Tadpole lets you creatively focus on your project by simply the amount of work needed for a given task.
+
+**List of tested** 
  - CUBRID : 8.4.x ~
  - Oracle : 10g ~ 
  - MySQL : 5.4.x ~ 
@@ -9,23 +12,24 @@
  - SQLite : 3.7.2 ~
  - MongoDB : 2.0.5(java driver 2.8.0) ~
 
-## 설치
-1. java 1.6.x 이상이 설치 되어 있어야 합니다.
-2. 지원시스템 : 데스크톱(linux, mac, windown), Tomcat 6.x
-3. [다운로드](https://github.com/hangum/TadpoleForDBTools/downloads) 받아서 적당한 디렉토리에 압축을 풉니다.
+## Install
+1. You should install the java 1.6.x over.
+2. Supporting system : Desktop(linux, mac, window), Tomcat 6.x
+3. Download - https://github.com/hangum/TadpoleForDBTools/downloads
 
-## 시작
+## Getting Started
 
-### 독립 실행
-1. tadpole-for-db-tools\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
-2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 리프레쉬 하세요.
+### Install independence
+1. Install the tadpole-for-db-tools\tadpole-standalone.exe.
+2. After install, automatically Install a web-browser(OR you can install the TadpoleForDBToolsStartup by double click).
+It will happen to you when you first start that you can't find the page to the web-browser cause engine is starting. Don't freak out. Let's click F5(Refresh).
 3. 브라우저를 열고  http://127.0.0.1:10081/db?startup=tadpole 시작 하세요.
 
-### Tomcat 실행
+### Install Tomcat
 1. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
 2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole/db?startup=tadpole 시작하세요.
 
-## 로그인
+## Log-in
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
 
 1. 올챙이는 크게 Admin, Manager, User 타입이 있습니다. 처음 디폴트 유저를 만들어 놓았습니다.
@@ -41,7 +45,7 @@
 
 ![authority-1](https://sites.google.com/site/tadpoleimage/_/rsrc/1347823433345/home/user-authority.png?height=207&width=320)
 
-### 신규 유저 등록
+### Create a new user
 1. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
 
 ![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
@@ -61,7 +65,7 @@
 # Connection Manager
 Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
 
-## 디비 등록 및 활용
+## Add DB and Use
 툴바의 제일 첫번째 버튼을 누르세요. 또는, 데이터베이스를 더블 클릭하세요.
 혹은 디비 선택 -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
 
