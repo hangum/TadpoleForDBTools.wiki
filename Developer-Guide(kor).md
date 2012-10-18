@@ -59,7 +59,7 @@ _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/
 6. user_db_resource_data : 디비 리소스의 디테일 데이터
 7. user_info_data : 유저의 프러퍼런스 데이터(쿼리한도 값등)
 
-디비의 스크립트는 https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.db.commons.sql/src/com/hangum/db/commons/sql/query/internal/system/Tadpole-System-Common.xml 를 참고합니다.
+디비의 스크립트는 https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.tadpole.commons.sql/src/com/hangum/db/commons/sql/query/internal/system/Tadpole-System-Common.xml 를 참고합니다.
 
 ![EngineERD](https://lh4.googleusercontent.com/-fb8JEwue9ps/UDw9o0CcaFI/AAAAAAAAGaQ/xCF2bd-85WU/w423-h319-n-k/Tadpole-erd.png)
 
@@ -78,5 +78,5 @@ Database의 기본 기능은 iBatis Framework(http://ibatis.apache.org/)을 사�
 배포는 크게 Desktop Application 타입과 WAR타입 두가지 모드가 존재합니다.
 Buckminster(com.hangum.tadpole.feature.site)로 자동화 하는 작업이 있겠으나 수동으로 하는 방법을 설명합니다.
 
-1. Desktop Application : com.hangum.db.browser.rap 프로젝트 안에 tadpole-standalone.product 을 선택합니다.  Eclipse Product export wizard를 클릭하여 배포 합니다.
+1. Desktop Application : com.hangum.tadpole.browser.rap 프로젝트 안에 tadpole-standalone.product 을 선택합니다.  Eclipse Product export wizard를 클릭하여 배포 합니다.
 2. WAR : com.hangum.tadpole.build.war 안에 tadpole.war.product.warproduct 를 선택합니다. Eclipse WAR Product export wizard를 선택하여 배포 합니다.
