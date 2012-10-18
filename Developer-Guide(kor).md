@@ -66,12 +66,12 @@ _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/
 ## 엔진에서 사용하는 Database 별 쿼리는 다음과 같습니다.
 Database의 기본 기능은 iBatis Framework(http://ibatis.apache.org/)을 사용했습니다. iBatis 에 매핑하는 DAO의 기준은 MySQL입니다.
 
-1. Cubrid : 8.4.1.2032 기준으로 작업 (http://goo.gl/2awgq)
-2. MsSQL  : 2008 R2 기준으로 작업 (http://goo.gl/937si)
-3. MySQL  : 5.x로 기준으로 작업 (http://goo.gl/D4WIE)
-4. Oracle : 10g - 11g로 기준으로 작업 (http://goo.gl/yJwDn)
-5. Postgre: 9.1 기준으로 작업 (http://goo.gl/oZUCV)
-6. SQLite : 3.7.2 기준으로 작업 (http://goo.gl/5S3lf)
+1. Cubrid : 8.4.1.2032 기준으로 작업 (http://goo.gl/NAAXL)
+2. MsSQL  : 2008 R2 기준으로 작업 (http://goo.gl/IIlzJ)
+3. MySQL  : 5.x로 기준으로 작업 (http://goo.gl/iMjyx)
+4. Oracle : 10g - 11g로 기준으로 작업 (http://goo.gl/rLUan)
+5. Postgre: 9.1 기준으로 작업 (http://goo.gl/sw6Gp)
+6. SQLite : 3.7.2 기준으로 작업 (http://goo.gl/ai6G7)
 7. MongoDB : 2.0.5 기준으로 작업
 
 ## 배포
