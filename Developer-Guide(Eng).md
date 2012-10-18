@@ -74,12 +74,12 @@ The MySQL is the criteria that is mapped to the iBatis.
 
 Worked to criterion is below:
 
-1. CUBRID : 8.4.1.2032 (http://goo.gl/2awgq)
-2. MSSQL  : 2008 R2 (http://goo.gl/937si)
-3. MySQL  : 5.x (http://goo.gl/D4WIE)
-4. Oracle : 10g - 11g (http://goo.gl/yJwDn)
-5. PostgreSQL: 9.1  (http://goo.gl/oZUCV)
-6. SQLite : 3.7.2 (http://goo.gl/5S3lf)
+1. CUBRID : 8.4.1.2032 (http://goo.gl/NAAXL)
+2. MSSQL  : 2008 R2 (http://goo.gl/IIlzJ)
+3. MySQL  : 5.x (http://goo.gl/iMjyx)
+4. Oracle : 10g - 11g (http://goo.gl/rLUan)
+5. PostgreSQL: 9.1  (http://goo.gl/sw6Gp)
+6. SQLite : 3.7.2 (http://goo.gl/ai6G7)
 7. MongoDB : 2.0.5
 
 ## Deploy
