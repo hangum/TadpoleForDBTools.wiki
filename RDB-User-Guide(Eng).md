@@ -33,8 +33,8 @@ It will happen to you when you first start that you can't find the page to the w
 ## Log-in
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
 
-1. 올챙이는 크게 Admin, Manager, User 타입이 있습니다. 처음 디폴트 유저를 만들어 놓았습니다.
-- Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
+1. Tadpole has Admin, Manager, User types. We made DEFAULT USER for the first.처음 디폴트 유저를 만들어 놓았습니다.
+- Let's login as a Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest).
 
 ### Authorization
 1. Admin - can see all of DB(except password) and USER LIST in the system and management.
@@ -47,7 +47,7 @@ It will happen to you when you first start that you can't find the page to the w
 ![authority-1](https://sites.google.com/site/tadpoleimage/_/rsrc/1347823433345/home/user-authority.png?height=207&width=320)
 
 ### Create a new user
-1. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
+1. Click the New button in the login page.
 
 ![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
 
@@ -58,8 +58,8 @@ It will happen to you when you first start that you can't find the page to the w
 
 ![Tadpole part](https://sites.google.com/site/tadpoleimage/_/rsrc/1348040599312/home/tadpole%20all%20part.png?height=327&width=400)
 
-1. Toolbar : Connection DB, SAVE, AUTHORITY(if it is a 'manager' or an 'admin' user), Environment and so on.
-2. Connection Manager : Create new DB, DELETE, user query, ERD management. 
+1. Toolbar : Connection DB, save, authority(if it is a 'manager' or an 'admin' user), environment and so on.
+2. Connection Manager : Create new DB, delete, user query, ERD management. 
 3. Object Explorer :  Show the Object' list of select to the Connection Manager.
 --에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
 4. Main UI : Show the DB QUREY EDITOR, MongoDB profile viewer and main job viewer. 
@@ -78,9 +78,9 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 ![connection dialog](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041987073/connection-manager/connection%20dialog.png?height=400&width=336)
 
 1. 연결하고자 하는 데이터 베이스
-2. 실제 데이터 베이스 정보
-3. 이미 연결되어 있는 데이터 베이스 목록
-4. 삭제, 저장 버튼
+2. Real database information
+3. Database lists of connected
+4. Delete, save button
 주의) SQLite 인 경우 Tadpole For DB Tools가 인스톨 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 바랍니다.  
 
 디비가 연결되면 Connection Manager에 등록 한 디비가 표시 됩니다.
