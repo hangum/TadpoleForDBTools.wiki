@@ -12,8 +12,9 @@ Tadpole lets you creatively focus on your project by simply the amount of work n
  - SQLite : 3.7.2 ~
  - MongoDB : 2.0.5(java driver 2.8.0) ~
 
-## Install
-1. You should install the java 1.6.x over.
+<<< 전수현 참고 http://rvs.github.com/oozie/installing.html >>>
+## System Requirements
+1. Java 6+ 
 2. Supporting system : Desktop(linux, mac, window), Tomcat 6.x
 3. Download - https://github.com/hangum/TadpoleForDBTools/downloads
 
