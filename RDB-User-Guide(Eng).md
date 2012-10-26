@@ -1,5 +1,6 @@
 # Tadpole for DB Tool User Guide
-Welcome to Tadpole! This is a web-based DB Query tool. 
+Welcome to Tadpole! 
+This is a web-based DB Query tool. 
 Now we are supporting - CUBRID, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB. 
 Tadpole lets you creatively focus on your project by simply the amount of work needed for a given task.
 
@@ -12,23 +13,22 @@ Tadpole lets you creatively focus on your project by simply the amount of work n
  - SQLite : 3.7.2 ~
  - MongoDB : 2.0.5(java driver 2.8.0) ~
 
-<<< 전수현 참고 http://rvs.github.com/oozie/installing.html >>>
 ## System Requirements
 1. Java 6+ 
-2. Supporting system : Desktop(linux, mac, window), Tomcat 6.x
+2. LINUX, MAC, WINDOW, Tomcat 6.x
 3. Download - https://github.com/hangum/TadpoleForDBTools/downloads
 
 ## Getting Started
 
 ### Install independence
-1. Install the tadpole-for-db-tools\tadpole-standalone.exe.
+1. Install tadpole-for-db-tools\tadpole-standalone.exe.
 2. After install, automatically Install a web-browser(OR you can install the TadpoleForDBToolsStartup by double click).
 It will happen to you when you first start that you can't find the page to the web-browser cause engine is starting. Don't freak out. Let's click F5(Refresh).
-3. 브라우저를 열고  http://127.0.0.1:10081/db?startup=tadpole 시작 하세요.
+3. Open the web-browser and start 'http://127.0.0.1:10081/db?startup=tadpole'
 
 ### Install Tomcat
-1. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
-2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole/db?startup=tadpole 시작하세요.
+1. The WAR file should be in the webapp directory path. And Tomcat should be installed and running.
+2. If the context root is tadpole, start http://127.0.0.1:8080/tadpole/db?startup=tadpole in the web-browser.
 
 ## Log-in
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
@@ -36,10 +36,10 @@ It will happen to you when you first start that you can't find the page to the w
 1. 올챙이는 크게 Admin, Manager, User 타입이 있습니다. 처음 디폴트 유저를 만들어 놓았습니다.
 - Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
 
-### 권한
-1. Admin은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 볼수 있으면 관리 합니다.
-2. Manager로 사용자 그룹을 관리 합니다. Manager는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
-3. User는 실제 사용자 입니다. User는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
+### Authorization
+1. Admin - can see all of DB(except password) and USER LIST in the system and management.
+2. Manager - management of user groups. Manager 는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
+3. User is real user.는 실제 사용자 입니다. User는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
 4. 로그인을 하면 Toolbar에 버튼으로 사용자를 정보 및 디비 정보를 조절 할 수 있습니다.(**그룹 혹은 신규 사용자가 등록되면 Manager는 user의 권한을 허용해 주어야 사용가능합니다. **)
 
 ![toolbar-1](https://sites.google.com/site/tadpoleimage/home/toolbar-authority.png?attredirects=0)
@@ -58,10 +58,11 @@ It will happen to you when you first start that you can't find the page to the w
 
 ![Tadpole part](https://sites.google.com/site/tadpoleimage/_/rsrc/1348040599312/home/tadpole%20all%20part.png?height=327&width=400)
 
-1. Toolbar : 프로그램 실행시 디비연결, 저장, 권한설정(메니저, 어드민 권한일 경우), 환경 설정등을 합니다.
-2. Connection Manager : 신규 디비의 등록, 삭제, 사용자 쿼리, erd등을 관리 합니다.
-3. Object Explorer :  Connection Manager에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
-4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
+1. Toolbar : Connection DB, SAVE, AUTHORITY(if it is a 'manager' or an 'admin' user), Environment and so on.
+2. Connection Manager : Create new DB, DELETE, user query, ERD management. 
+3. Object Explorer :  Show the Object' list of select to the Connection Manager.
+--에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
+4. Main UI : Show the DB QUREY EDITOR, MongoDB profile viewer and main job viewer. 
 
 # Connection Manager
 Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
