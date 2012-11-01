@@ -6,4 +6,4 @@
 
 ![shortcut](https://sites.google.com/site/tadpoleimage/_/rsrc/1351765380091/others/today%20working.png?height=260&width=320)
 
-3. 기타 소소한 버그가 수정되었습니다.
+3. 기타 소소하고 잉여 스러운 버그가 수정되었습니다.
