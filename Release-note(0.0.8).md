@@ -5,4 +5,5 @@
 2. 쿼리 에디터의 단축키를 사용 할 수 있습니다.
 
 ![shortcut](https://sites.google.com/site/tadpoleimage/_/rsrc/1351765380091/others/today%20working.png?height=260&width=320)
+
 3. 기타 소소한 버그가 수정되었습니다.
