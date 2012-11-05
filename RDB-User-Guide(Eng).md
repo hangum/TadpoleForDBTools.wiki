@@ -122,7 +122,7 @@ SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connecti
 
 1. SQL Toolbar : Query 창에 명령을 내립니다.
 실행결과는 환경 설정 창에서 설정된 기준으로 출력됩니다. 예를 들어 한번 쿼리 결과 로우수의 설정이나 페이지에 표시 하는 로우 수를 설정합니다.
- - Execute : Query 창의 쿼리를 실행합니다.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
+ - Execute : the shell command execute in the Query window.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
  - Execute ALL : Query 창에 있는 모든 쿼리를 실행하여 SQL결과 창에 표시합니다.
  - Execute Plan : Query 창의 쿼리 실행 플랜을 실행하여 SQL결과 창에 표시합니다.
  - Format SQL : SQL 쿼리를 사용자가 보기 좋게 정렬합니다.
