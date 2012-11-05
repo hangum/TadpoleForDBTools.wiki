@@ -98,7 +98,7 @@ When connected to database, displays the database by added Connection Manager.
 
 
 ## Object Explorer
-Connection Manager에서 디비가 선택되면, Object Explorer의 DB의 Table, View, Indexes 정보등이 표시됩니다. 
+If database selected in the Connection Manager, display Table, View, Indexes information of Object Explorer'  DB.
 
 ![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
 
