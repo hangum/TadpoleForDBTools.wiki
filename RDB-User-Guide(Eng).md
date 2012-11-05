@@ -38,9 +38,10 @@ It will happen to you when you first start that you can't find the page to the w
 
 ### Authorization
 1. Admin - can see all of DB(except password) and USER LIST in the system and management.
-2. Manager - management of user groups. Manager 는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
-3. User is real user.는 실제 사용자 입니다. User는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
-4. 로그인을 하면 Toolbar에 버튼으로 사용자를 정보 및 디비 정보를 조절 할 수 있습니다.(**그룹 혹은 신규 사용자가 등록되면 Manager는 user의 권한을 허용해 주어야 사용가능합니다. **)
+2. Manager - management of user groups. Manager mapping 는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
+3. User is real user. User have to registry 는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
+4. Try to login on, you can DB information and User information control by Toolbar button.
+(** When create a group or a new user, the manager have to agree to user's authority. Then they can use that. **)
 
 ![toolbar-1](https://sites.google.com/site/tadpoleimage/home/toolbar-authority.png?attredirects=0)
 
@@ -54,30 +55,30 @@ It will happen to you when you first start that you can't find the page to the w
 사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
 신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
 
-### 올챙이 전체 화면은 다음과 같습니다.
+### The whole view of Tadpole
 
 ![Tadpole part](https://sites.google.com/site/tadpoleimage/_/rsrc/1348040599312/home/tadpole%20all%20part.png?height=327&width=400)
 
 1. Toolbar : Connection DB, save, authority(if it is a 'manager' or an 'admin' user), environment and so on.
 2. Connection Manager : Create new DB, delete, user query, ERD management. 
 3. Object Explorer :  Show the Object' list of select to the Connection Manager.
---에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
 4. Main UI : Show the DB QUREY EDITOR, MongoDB profile viewer and main job viewer. 
 
 # Connection Manager
-Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
+Connection Manager 는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  
+Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
 
 ## Add DB and Use
-툴바의 제일 첫번째 버튼을 누르세요. 또는, 데이터베이스를 더블 클릭하세요.
-혹은 디비 선택 -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
+Click the first button of toolbar or double click database.
+And or database select -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
 
 ![connection manager](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041948069/connection-manager/connectijonManager-1.png)
 
-디비 연결화면은 다음과 같습니다.
 
+**Database connection veiw -**
 ![connection dialog](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041987073/connection-manager/connection%20dialog.png?height=400&width=336)
 
-1. 연결하고자 하는 데이터 베이스
+1. Database 연결하고자 하는 데이터 베이스
 2. Real database information
 3. Database lists of connected
 4. Delete, save button
