@@ -82,19 +82,20 @@ And or database select -> 마우스 오른쪽 버튼으로도 디비 연결화�
 2. Real database information
 3. Database lists of connected
 4. Delete, save button
-주의) SQLite 인 경우 Tadpole For DB Tools가 인스톨 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 바랍니다.  
+Notice) When you use the SQLite, this Tadpole For DB Tools is a absolute path of local directory by  installation area. Carefully! It is not USER's COMPUTER.  
 
-디비가 연결되면 Connection Manager에 등록 한 디비가 표시 됩니다.
+When connected to database, displays the database by added Connection Manager.
 
 ![connection-2](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041971437/connection-manager/connectijonManager-2.png)
 
-1. 디비를 선택하면, Object Explorer에 디비의 테이블 정보가 출력 됩니다. 
-2. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다. 
- - Edit SQL을 클릭하면 에디트 창이 오픈됩니다.
- - Disconnect Database를 클릭하면 해당 디비가 닫힙니다.  삭제는 Connection Dialog에서 가능합니다.
- - ERD를 클릭하면 모든 디비를 ERD로 보거나 테이블 단위로 ERD를 볼수 있는 기능이 있습니다.
- - Create DML은 CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 에디터 창에 표시합니다.
-3. 디비를 더블 클릭하면 메인화면에 에디트 창이 오픈되어 쿼리 등을 실행 할수 있습니다.
+1. If you select Database, show the database table information at the Object Explorer.
+2. After you select the Database and if you right click on a mouse, displays the action that you can do the database.
+ - Open the edit window, when you click the Edit SQL.
+ - Close the database, when you click the Disconnect Database. Delete is possible on the Connection Dialog.
+ - If you click a ERD, you can see ERD for all databases and you can see ERD for unit tables. 
+ - Create DML is on display in a edit window templet of CREATE TABLE, VIEW, Index, Procedure, Function, Trigger.
+3. When you double-click the database, a edit window is open and that(SQL and so on) can be executed.
+
 
 ## Object Explorer
 Connection Manager에서 디비가 선택되면, Object Explorer의 DB의 Table, View, Indexes 정보등이 표시됩니다. 
