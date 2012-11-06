@@ -125,13 +125,13 @@ SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connecti
  - Execute : the shell command execute in the query editor.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
  - Execute ALL : Displaying about executes all SQL statements in the query editor.
  - Execute Plan : Displaying about describes the SQL statements EXPLAIN PLAN, and explains how to interpret its output.
- - Format SQL : SQL 쿼리를 사용자가 보기 좋게 정렬합니다.
- - SQL to Application : 사용자 쿼리를 Java또는 PHP 문법으로 변화 합니다.
- - Download SQL : SQL 창의 쿼리를 로컬 파일로 다운로드 합니다.
-2. Query 창 : DML, DDL문을  적어 쿼리를 실행합니다.
- - 쿼리는 ;또는, 마우스로 드레그 하거나 하여 블럭을 설정하면 하나의 쿼리로 설정됩니다.
-3. SQL 결과 
- - Result Set : SQL 실행 결과가 표시 됩니다.  실행결과의 컬럼을 더블클릭하면 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 export합니다.
+ - Format SQL : Sorting SQL statements formatter/beautifier.
+ - SQL to Application : Converting SQL statements to Java or PHP.
+ - Download SQL : Downloding SQL statements to local file.
+2. Query editor : Executing DML, DDL statements.
+ - Query statements is ; or , or mouse drag-- 마우스로 드레그 하거나 하여 블럭을 설정하면 하나의 쿼리로 설정됩니다.
+3. SQL Results 
+ - Result Set : Displaying SQL execute result.  실행결과의 컬럼을 더블클릭하면 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 export합니다.
  - Query History : 실행 된 쿼리의 히스토리가 기록 됩니다.  SQL Load 버튼을 클릭하면 실행된 쿼리는 제 실행가능합니다. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
 - Tadpole Message : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
 4. 단축키 목록은 다음과 같습니다.
