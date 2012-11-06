@@ -30,7 +30,7 @@ It will happen to you when you first start that you can't find the page to the w
 1. The WAR file should be in the webapp directory path. And Tomcat should be installed and running.
 2. If the context root is tadpole, start http://127.0.0.1:8080/tadpole/db?startup=tadpole in the web-browser.
 
-## Log-in
+## Login
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
 
 1. Tadpole has Admin, Manager, User types. We made DEFAULT USER for the first.처음 디폴트 유저를 만들어 놓았습니다.
@@ -102,7 +102,7 @@ If database selected in the Connection Manager, display Table, View, Indexes inf
 
 ![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
 
-1. Table이 선택되면 테이블의 컬럼 정보가 표시 됩니다.
+1. Display columns information from table when you select a table.
 2. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Create를 누르면 Create table문이 자동으로 생성됩니다.
 3. Table을 선택하고 마우스 오른쪽 버튼을 누르면 table Drop할 것인지 선택합니다.
 4. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Select, Insert, Update, Delete 문이 SQL Editor창에 자동으로 생성됩니다.
@@ -122,9 +122,9 @@ SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connecti
 
 1. SQL Toolbar : Query 창에 명령을 내립니다.
 실행결과는 환경 설정 창에서 설정된 기준으로 출력됩니다. 예를 들어 한번 쿼리 결과 로우수의 설정이나 페이지에 표시 하는 로우 수를 설정합니다.
- - Execute : the shell command execute in the Query window.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
- - Execute ALL : Query 창에 있는 모든 쿼리를 실행하여 SQL결과 창에 표시합니다.
- - Execute Plan : Query 창의 쿼리 실행 플랜을 실행하여 SQL결과 창에 표시합니다.
+ - Execute : the shell command execute in the query editor.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
+ - Execute ALL : Displaying about executes all SQL statements in the query editor.
+ - Execute Plan : Displaying about describes the SQL statements EXPLAIN PLAN, and explains how to interpret its output.
  - Format SQL : SQL 쿼리를 사용자가 보기 좋게 정렬합니다.
  - SQL to Application : 사용자 쿼리를 Java또는 PHP 문법으로 변화 합니다.
  - Download SQL : SQL 창의 쿼리를 로컬 파일로 다운로드 합니다.
