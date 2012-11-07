@@ -152,14 +152,16 @@ For example, only once in query result, setting the row numbers and row numbers 
  - Past text, Ctrl + V
 
 ## ERD
-ERD는 Connection Manager에서 디비를 선택하고 툴바의 ERD를 선택하거나 ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), 디비 선택후 마우스 오른쪽 버튼을 눌러서 ![erd-popup](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150869437/dg/erd-popupmenu.png?height=88&width=400) 실행 할 수가 있습니다.
+ERD select a database in the Connection Manager and select the ERD of toolbar ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), after select database,
+click the right-button and you can execute ![erd-popup](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150869437/dg/erd-popupmenu.png?height=88&width=400).
 
 1. All Table ERD : Arrange all tables of the database in the ERD editor. 
-2. Create ERD Diagram : 사용자가 원하는 테이블 만 ERD로 배치 할 수 있도록 ERD 에디터가 열립니다.  사용자는 원하는 테이블을 Object Explorer의 Tables에서 마우스로 선택하여 에디터 창으로 끌어 오면 됩니다.
+2. Create ERD Diagram : Open ERD editor arrange what user wants 
+사용자가 원하는 테이블 만 ERD로 배치 할 수 있도록 ERD 에디터가 열립니다.  
+사용자는 원하는 테이블을 Object Explorer의 Tables에서 마우스로 선택하여 에디터 창으로 끌어 오면 됩니다.
 
 ![erd](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150584512/dg/erd.png?height=367&width=400)
 
-테이블 자동 정렬은 에디터 창에서 마우스 오른쪽 버튼을 누르면 팝업이 뜨는데 'Tree Auto Layout' 을 클릭하면 사용자가 좀더 편하게 정렬이 됩니다.
 Table auto sort option : Open a popup window after a button right-click in the editor and click 'Tree Auto Layout'. So sorting user of user lists in a visually readable format.
 
 # Configuration
