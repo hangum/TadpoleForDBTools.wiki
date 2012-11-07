@@ -33,7 +33,7 @@ It will happen to you when you first start that you can't find the page to the w
 ## Login
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
 
-1. Tadpole has Admin, Manager, User types. We made DEFAULT USER for the first.처음 디폴트 유저를 만들어 놓았습니다.
+1. Tadpole has Admin, Manager, User types. First DEFAULT USER made.
 - Let's login as a Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest).
 
 ### Authorization
@@ -76,7 +76,7 @@ And or database select -> See open database connections page to right-click on a
 **Database connection veiw -**
 ![connection dialog](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041987073/connection-manager/connection%20dialog.png?height=400&width=336)
 
-1. Database 연결하고자 하는 데이터 베이스
+1. Connections to a database
 2. Real database information
 3. Database lists of connected
 4. Delete, save button
@@ -101,11 +101,8 @@ If database selected in the Connection Manager, display Table, View, Indexes inf
 ![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
 
 1. Display columns information from table when you select a table.
-
 2. Select Table > Right-click and select Create >  You can for instance create automatically scripts to create the table
-
 3. Select Table > Right-click and select Drop table
-
 4. Select Table > Right-click  and Automatically scripts to SELECT, INSERT, UPDATE, DELETE the table in the SQL Editor.
 
 5. To change the data of a table, double click the table.
