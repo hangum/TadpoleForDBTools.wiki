@@ -51,9 +51,7 @@ It will happen to you when you first start that you can't find the page to the w
 1. Click the New button in the login page.
 
 ![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
-
-사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
-신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
+Users must register as a group member. The group using share "group member" and "db", "user SQL statement", "ERD". If you register as a New User, using a possible to accept as a one of a group member. (Look at the grant page)
 
 ### The whole view of Tadpole
 
