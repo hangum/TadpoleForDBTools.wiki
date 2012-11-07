@@ -103,15 +103,19 @@ If database selected in the Connection Manager, display Table, View, Indexes inf
 ![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
 
 1. Display columns information from table when you select a table.
-2. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Create를 누르면 Create table문이 자동으로 생성됩니다.
-3. Table을 선택하고 마우스 오른쪽 버튼을 누르면 table Drop할 것인지 선택합니다.
-4. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Select, Insert, Update, Delete 문이 SQL Editor창에 자동으로 생성됩니다.
-5. Table을 더블클릭하면 해당 테이블 직접 수정 화면이 나와 테이블 데이터를 직접 수정할 수 있습니다.
- - 테이블의 primary key가 있는 경우만 수정 가능합니다.
- - where는 테이블을 디비에서 다시 조회합니다.
- - filter는 현재 화면에서 필터링합니다.
- - 데이터 수정은 수정하려는 컬럼을 더블클릭하면 에디트 상태로 변경됩니다.
- - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
+
+2. Select Table > Right-click and select Create >  You can for instance create automatically scripts to create the table
+
+3. Select Table > Right-click and select Drop table
+
+4. Select Table > Right-click  and Automatically scripts to SELECT, INSERT, UPDATE, DELETE the table in the SQL Editor.
+
+5. To change the data of a table, double click the table.
+ - But if you change a data, they need to primary key of a table.
+ - WHERE : select table again in the table.
+ - FILTER : filtering the page.
+ - UPDATE :  To change edit mode, double click the column of a table.
+ - If you finish the update, click the save button and save of datas.
 
 ![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
 
