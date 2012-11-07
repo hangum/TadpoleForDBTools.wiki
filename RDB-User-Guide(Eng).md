@@ -168,9 +168,8 @@ ERD는 Connection Manager에서 디비를 선택하고 툴바의 ERD를 선택�
 # 환경설정
 ![preference](https://sites.google.com/site/tadpoleimage/_/rsrc/1348126851235/preference/preference.png?height=344&width=400)
 
-1. 환경설정은 크게 에디터 창에서 마우스 오른쪽 버튼을 눌러 'Tree Auto Layout' 버튼을 클릭하면 보기 편하게 정렬이 됩니다.
-
-1. General 텝에서는 Session과 export할때 분리자 정보를 입력합니다.
-2. MongoDB 텝에서는 디폴트 Limit 카운트, Max Count 정보를 설정합니다.
-3. RDB 텝에서는 select 한도 값, page count 값등을 설정합니다.
-4. User 텝에서는 사용자 페스워드를 수정합니다.
+Right-click and click 'Tree Auto Layout'  button > Sorting texts by readability
+1. General tab :  input separator when you try to Session and Export.
+2. MongoDB tab : Setting the default limit count and max count information.
+3. RDB tab : Setting the select limit value and page count value.
+4. User tab : Change user password.
