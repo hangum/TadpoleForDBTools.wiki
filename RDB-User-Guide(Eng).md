@@ -63,12 +63,12 @@ Users must register as a group member. The group using share "group member" and 
 4. Main UI : Show the DB QUREY EDITOR, MongoDB profile viewer and main job viewer. 
 
 # Connection Manager
-Connection Manager 는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  
-Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
+Connection Manager : It begin database' create and delete and of all the jobs.
+The database registered of Connection Manager : It is possible to share and using the group members.
 
 ## Add DB and Use
 Click the first button of toolbar or double click database.
-And or database select -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
+And or database select -> See open database connections page to right-click on a mouse.
 
 ![connection manager](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041948069/connection-manager/connectijonManager-1.png)
 
