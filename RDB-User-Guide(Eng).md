@@ -38,8 +38,8 @@ It will happen to you when you first start that you can't find the page to the w
 
 ### Authorization
 1. Admin - can see all of DB(except password) and USER LIST in the system and management.
-2. Manager - management of user groups. Manager mapping 는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
-3. User is real user. User have to registry 는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
+2. Manager - management of user groups. Manager - 1:1 user-group mapping and need to Admin accept for the first time.
+3. User is real user. User must register as a group member. When you register as a new user, need to Manager accept.
 4. Try to login on, you can DB information and User information control by Toolbar button.
 (** When create a group or a new user, the manager have to agree to user's authority. Then they can use that. **)
 
