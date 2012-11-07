@@ -115,12 +115,13 @@ If database selected in the Connection Manager, display Table, View, Indexes inf
 ![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
 
 ## SQL Editor
-SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connection Manager에서 디비를 더블 클릭하거나, Object Explorer에서 쿼리 템플릿을 수행하여 실행될 수 있습니다.
+SQL Editor is a database query editor window. Double click the database in the Connection Manager or executing SQL Queries using templet.
 
 ![sqleditor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348118271804/sql-editor/sql%20editor.png?height=450&width=410)
 
-1. SQL Toolbar : Query 창에 명령을 내립니다.
-실행결과는 환경 설정 창에서 설정된 기준으로 출력됩니다. 예를 들어 한번 쿼리 결과 로우수의 설정이나 페이지에 표시 하는 로우 수를 설정합니다.
+1. SQL Toolbar : Execute the SQL statement in the SQL Window. 
+Print SQL results by standard rules in the configuration window.
+For example, only once in query result, setting the row numbers and row numbers of page.
  - Execute : the shell command execute in the query editor.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
  - Execute ALL : Displaying about executes all SQL statements in the query editor.
  - Execute Plan : Displaying about describes the SQL statements EXPLAIN PLAN, and explains how to interpret its output.
