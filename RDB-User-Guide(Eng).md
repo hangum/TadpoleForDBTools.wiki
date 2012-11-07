@@ -122,7 +122,7 @@ SQL Editor is a database query editor window. Double click the database in the C
 1. SQL Toolbar : Execute the SQL statement in the query editor. 
 Print SQL results by standard rules in the configuration window.
 For example, only once in query result, setting the row numbers and row numbers of page.
- - Execute : the shell command execute in the query editor.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
+ - Execute : The shell command execute in the query editor. Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
  - Execute ALL : Displaying about executes all SQL statements in the query editor.
  - Execute Plan : Displaying about describes the SQL statements EXPLAIN PLAN, and explains how to interpret its output.
  - Format SQL : Sorting SQL statements formatter/beautifier.
@@ -131,8 +131,9 @@ For example, only once in query result, setting the row numbers and row numbers 
 2. Query editor : Executing DML, DDL statements.
  - Query statements is ; or , or mouse drag-- 마우스로 드레그 하거나 하여 블럭을 설정하면 하나의 쿼리로 설정됩니다.
 3. SQL Results 
- - Result Set : Displaying SQL execute result.  실행결과의 컬럼을 더블클릭하면 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 export합니다.
- - Query History : Saving all SQL statements and scripts executed.  SQL Load 버튼을 클릭하면 실행된 쿼리는 제 실행가능합니다. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
+ - Result Set : Displaying SQL execute result. If you double-click column of result, display the pop-up for data. And if you click the "Export CSV Data", export data.
+
+ - Query History : Saving all SQL statements and scripts executed. If you click "SQL Load", it is possible to re-execute. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
 - Tadpole Message : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
 4. List of shortcuts
  - Help shortcuts : Ctrl + Shift + l. Press "Esc" to close.
