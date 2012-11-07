@@ -119,7 +119,7 @@ SQL Editor is a database query editor window. Double click the database in the C
 
 ![sqleditor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348118271804/sql-editor/sql%20editor.png?height=450&width=410)
 
-1. SQL Toolbar : Execute the SQL statement in the SQL Window. 
+1. SQL Toolbar : Execute the SQL statement in the query editor. 
 Print SQL results by standard rules in the configuration window.
 For example, only once in query result, setting the row numbers and row numbers of page.
  - Execute : the shell command execute in the query editor.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
@@ -154,14 +154,15 @@ For example, only once in query result, setting the row numbers and row numbers 
 ## ERD
 ERD는 Connection Manager에서 디비를 선택하고 툴바의 ERD를 선택하거나 ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), 디비 선택후 마우스 오른쪽 버튼을 눌러서 ![erd-popup](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150869437/dg/erd-popupmenu.png?height=88&width=400) 실행 할 수가 있습니다.
 
-1. All Table ERD : 해당 디비의 모든 테이블을 ERD 에디터에 배치합니다.
+1. All Table ERD : Arrange all tables of the database in the ERD editor. 
 2. Create ERD Diagram : 사용자가 원하는 테이블 만 ERD로 배치 할 수 있도록 ERD 에디터가 열립니다.  사용자는 원하는 테이블을 Object Explorer의 Tables에서 마우스로 선택하여 에디터 창으로 끌어 오면 됩니다.
 
 ![erd](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150584512/dg/erd.png?height=367&width=400)
 
 테이블 자동 정렬은 에디터 창에서 마우스 오른쪽 버튼을 누르면 팝업이 뜨는데 'Tree Auto Layout' 을 클릭하면 사용자가 좀더 편하게 정렬이 됩니다.
+Table auto sort option : Open a popup window after a button right-click in the editor and click 'Tree Auto Layout'. So sorting user of user lists in a visually readable format.
 
-# 환경설정
+# Configuration
 ![preference](https://sites.google.com/site/tadpoleimage/_/rsrc/1348126851235/preference/preference.png?height=344&width=400)
 
 Right-click and click 'Tree Auto Layout'  button > Sorting texts by readability
