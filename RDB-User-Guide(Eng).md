@@ -129,12 +129,12 @@ For example, only once in query result, setting the row numbers and row numbers 
  - SQL to Application : Converting SQL statements to Java or PHP.
  - Download SQL : Downloding SQL statements to local file.
 2. Query editor : Executing DML, DDL statements.
- - Query statements is ; or , or mouse drag-- 마우스로 드레그 하거나 하여 블럭을 설정하면 하나의 쿼리로 설정됩니다.
+ - Query statements is ; or , or mouse drag or mouse blocks -> setting a SQL query.
 3. SQL Results 
  - Result Set : Displaying SQL execute result. If you double-click column of result, display the pop-up for data. And if you click the "Export CSV Data", export data.
 
  - Query History : Saving all SQL statements and scripts executed. If you click "SQL Load", it is possible to re-execute. And if you click "Export Recall Data", you can save history datas to local file.
-- Tadpole Message : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
+- Tadpole Message : An error occurred while executing a query 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
 4. List of shortcuts
  - Help shortcuts : Ctrl + Shift + l. Press "Esc" to close.
  - Save, Ctrl + S
