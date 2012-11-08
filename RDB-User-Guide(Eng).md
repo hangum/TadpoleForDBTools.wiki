@@ -122,7 +122,8 @@ SQL Editor is a database query editor window. Double click the database in the C
 1. SQL Toolbar : Execute the SQL statement in the query editor. 
 Print SQL results by standard rules in the configuration window.
 For example, only once in query result, setting the row numbers and row numbers of page.
- - Execute : The shell command execute in the query editor. Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
+ - Execute : The shell command execute in the query editor. 
+If there is select the block with mouse in the query editor, execute the block query statement and display the result in the query editor.
  - Execute ALL : Displaying about executes all SQL statements in the query editor.
  - Execute Plan : Displaying about describes the SQL statements EXPLAIN PLAN, and explains how to interpret its output.
  - Format SQL : Sorting SQL statements formatter/beautifier.
@@ -134,7 +135,7 @@ For example, only once in query result, setting the row numbers and row numbers 
  - Result Set : Displaying SQL execute result. If you double-click column of result, display the pop-up for data. And if you click the "Export CSV Data", export data.
 
  - Query History : Saving all SQL statements and scripts executed. If you click "SQL Load", it is possible to re-execute. And if you click "Export Recall Data", you can save history datas to local file.
-- Tadpole Message : An error occurred while executing a query 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
+- Tadpole Message : An error occurred while executing a query.
 4. List of shortcuts
  - Help shortcuts : Ctrl + Shift + l. Press "Esc" to close.
  - Save, Ctrl + S
