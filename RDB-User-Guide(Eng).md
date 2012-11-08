@@ -133,7 +133,7 @@ For example, only once in query result, setting the row numbers and row numbers 
 3. SQL Results 
  - Result Set : Displaying SQL execute result. If you double-click column of result, display the pop-up for data. And if you click the "Export CSV Data", export data.
 
- - Query History : Saving all SQL statements and scripts executed. If you click "SQL Load", it is possible to re-execute. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
+ - Query History : Saving all SQL statements and scripts executed. If you click "SQL Load", it is possible to re-execute. And if you click "Export Recall Data", you can save history datas to local file.
 - Tadpole Message : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
 4. List of shortcuts
  - Help shortcuts : Ctrl + Shift + l. Press "Esc" to close.
