@@ -158,9 +158,8 @@ ERD select a database in the Connection Manager and select the ERD of toolbar ![
 click the right-button and you can execute ![erd-popup](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150869437/dg/erd-popupmenu.png?height=88&width=400).
 
 1. All Table ERD : Arrange all tables of the database in the ERD editor. 
-2. Create ERD Diagram : Open ERD editor arrange what user wants 
-사용자가 원하는 테이블 만 ERD로 배치 할 수 있도록 ERD 에디터가 열립니다.  
-사용자는 원하는 테이블을 Object Explorer의 Tables에서 마우스로 선택하여 에디터 창으로 끌어 오면 됩니다.
+2. Create ERD Diagram : To open a ERD editor for ERD arrange user only wants tables
+Drag & drop SQL editer after select mouse on Tables of Object Explorer what users wants tables.
 
 ![erd](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150584512/dg/erd.png?height=367&width=400)
 
