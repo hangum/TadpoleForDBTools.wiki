@@ -1,5 +1,5 @@
 ## SR7
-0. 올챙이가 지원하는 디비(CUBRID, MySQL, Oracle, SQLite, PostgreSQL, MSSQL)를 MongoDB로 저장합니다.
+0. 올챙이가 지원하는 디비(CUBRID, MySQL, Oracle, SQLite, PostgreSQL, MSSQL)를 MongoDB로 Import 가능합니다.
  테이블, 쿼리를 이용하여 작업하도록 반영되었습니다.
 1. MongoDB Driver를 기존 mongo-2.8.0.jar에서  mongo-2.9.3.jar 로 수정하였습니다.
 2. MySQL JDBC Driver를 기존 5.1.19.jar에서 5.1.22-bin.jar로 수정하였습니다.
