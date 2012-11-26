@@ -1,3 +1,14 @@
+## SR8
+0. MySQL 캐릭터 셋 설정시 연결 오류 수정.
+1. MSSQL 인스턴스로 접근오류 수정
+2. RDB to MongoDB 데이터 임포트 오류.
+3. Target Platform 1.5.1로 수정되었습니다.
+4. 기타 잘잘한 오류 수정되었어요.
+ps) SR6~ 이상은 올챙이 시스템 디비를 재사용 가능합니다. 
+![mssql instance](https://sites.google.com/site/tadpoleimage/_/rsrc/1353908710715/others/mssql%20instance%20connect.png?
+height=321&width=400)
+
+
 ## SR7
 0. 올챙이가 지원하는 디비(CUBRID, MySQL, Oracle, SQLite, PostgreSQL, MSSQL)를 MongoDB로 Import 가능합니다.
  테이블, 쿼리를 이용하여 작업하도록 반영되었습니다.
