@@ -124,7 +124,7 @@ Connection Manager에서 디비가 선택되면, Object Explorer에는 DB의 Col
 ## Find Collection
 Collection 정보를 검색합니다. 기본적으로 JSON 으로 검색 할 수 있는 창이 존재합니다. 기본적인 검색 결과를 Tree, Table, Text 형태로 보여줍니다.
 
-  ![mongodb find collection](https://sites.google.com/site/tadpoleimage/_/rsrc/1356159757539/mongodb/mongodb-find.png?height=387&width=400)
+  ![mongodb find collection](https://sites.google.com/site/tadpoleimage/_/rsrc/1356160307378/mongodb/mongodb-find.png?height=387&width=400)
 
 1. Collection 검색 창
  - Find : 검색 정보를 입력 합니다  예를 들어 위의 캡쳐화면에서는 item_id가 7인 정보를 검색하는 예제입니다.
@@ -139,4 +139,4 @@ Collection 정보를 검색합니다. 기본적으로 JSON 으로 검색 할 수
  - Table View : 검색 결과를 Table 형태로 출력합니다. row를 선택하면 디테일 정보 다이얼로그를 오픈합니다.
  - Text View : 검색 결과를 Text 형태로 출력합니다.
  - Tadpole Message : 검색 실패시 정보를 출력합니다.
-
+4. 검색 결과에 따른 명령을 수행합니다.
