@@ -121,4 +121,16 @@ Connection Manager에서 디비가 선택되면, Object Explorer에는 DB의 Col
  - Collection을 더블 클릭하면 해당 Collection을 검색하는 창으로 이동합니다.
  - 하단에는 DB의 summary정보가 출력됩니다.
 
+## Find Collection
+Collection 정보를 검색합니다. 기본적으로 JSON 으로 검색 할 수 있는 창이 존재합니다. 기본적인 검색 결과를 Tree, Table, Text 형태로 보여줍니다.
 
+  ![mongodb find collection](https://sites.google.com/site/tadpoleimage/_/rsrc/1356159757539/mongodb/mongodb-find.png?height=387&width=400)
+
+1. Collection 검색 창
+ - Find : 검색 정보를 입력 합니다  예를 들어 위의 캡쳐화면에서는 item_id가 7인 정보를 검색하는 예제입니다.
+ - Field : 위의 캡쳐화면에서 검색 결과 필드를 quantity를 보여줍니다. 만약에 모든 Field를 보여주려면 입력하지 않습니다.
+ - Sort : 위의 캡쳐화면에서 필드 quantity를 내림차순으로 검색합니다. 
+ - Skip : 검색 결과 중에 Skip합니다.
+ - Limit : 검색 결과 중의 조건을 100건 만 표시합니다.
+ - Show Console 버튼 : 검색 조건과 query explain 정보를 출력합니다.
+ - Search 버튼 : 검색을 시작합니다.
