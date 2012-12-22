@@ -71,7 +71,6 @@ Demo Site
 Download
 -
 * http://code.google.com/p/tadpole-for-db-tools/downloads/list
-* https://github.com/hangum/TadpoleForDBTools/downloads
  
 License
 -
