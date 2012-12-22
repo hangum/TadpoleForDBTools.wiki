@@ -140,3 +140,17 @@ Collection 정보를 검색합니다. 기본적으로 JSON 으로 검색 할 수
  - Text View : 검색 결과를 Text 형태로 출력합니다.
  - Tadpole Message : 검색 실패시 정보를 출력합니다.
 4. 검색 결과에 따른 명령을 수행합니다.
+
+## GridFS 기능
+GridFS은 몽고디비에서 파일을 올리거나 내릴 수 있습니다.
+
+![mongodb  gridfs](https://sites.google.com/site/tadpoleimage/_/rsrc/1356161549357/mongodb/mongodb-gridfs.png?height=283&width=400)
+
+1. bunket : 검색 할 bucket 이름
+2. File Name : 검색 할 파일 이름
+3. Skip : 검색 결과 skip 수
+4. Limit : 검색 결과 Limit 수
+5. Search Button : 검색 결과
+6. Insert Button : 입력 다이얼로그
+7. Delete Button : file 선택 후 삭제 버튼
+8. Download Button : file download
