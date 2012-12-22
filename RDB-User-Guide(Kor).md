@@ -13,7 +13,7 @@
 1. java 1.6.x 이상이 설치 되어 있어야 합니다.
 2. 지원시스템 : 데스크톱(linux, mac, windown), Tomcat 6.x
 3. [다운로드](https://github.com/hangum/TadpoleForDBTools/downloads) 받아서 적당한 디렉토리에 압축을 풉니다.
-4. 사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오. [issue](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
+4. [사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오.](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
 
 ## 시작
 
