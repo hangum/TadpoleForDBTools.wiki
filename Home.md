@@ -89,3 +89,7 @@ Contributor
 * suhyunjun@gmail.com
 * hangum@gmail.com 
 * darkcanol@gmail.com
+
+Donation
+- 
+Paypal(paypal.com) : hangum@gmail.com
