@@ -1,1 +1,65 @@
-# Tadpole for db tools 0.0.8 SR2 MongoDB Tutorial
+# Tadpole for DB Tools 사용자 가이드
+올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 현재 [rdb user guide](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide(Kor)), [MongoDB](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-Tutorial(%ED%95%9C%EA%B8%80))를 지원합니다. 
+각 Database는 다음버전으로 테스트 되었습니다.
+ - CUBRID : 8.4.x ~
+ - Oracle : 10g ~
+ - MySQL : 5.4.x ~ 
+ - MSSQL : 2000 ~
+ - PostgreSQL : 9.1.x ~
+ - SQLite : 3.7.2 ~
+ - MongoDB : 2.0.5(java driver 2.8.0) ~
+
+본 문서는 MongoDB 위주로 설명합니다.
+
+## 설치
+1. java 1.6.x 이상이 설치 되어 있어야 합니다.
+2. 지원시스템 : 데스크톱(linux, mac, windown), Tomcat 6.x
+3. [다운로드](https://github.com/hangum/TadpoleForDBTools/downloads) 받아서 적당한 디렉토리에 압축을 풉니다.
+4. [사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오. ](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
+
+## 시작
+
+### 독립 실행
+1. tadpole-for-db-tools\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
+2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 리프레쉬 하세요.
+3. 브라우저를 열고  http://127.0.0.1:10081/db?startup=tadpole 시작 하세요.
+
+### Tomcat 실행
+1. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
+2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole/db?startup=tadpole 시작하세요.
+
+## 로그인
+![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
+
+1. 올챙이는 크게 Admin, Manager, User 타입이 있습니다. 처음 디폴트 유저를 만들어 놓았습니다.
+- Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
+
+### 권한
+1. Admin은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 볼수 있으면 관리 합니다.
+2. Manager로 사용자 그룹을 관리 합니다. Manager는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
+3. User는 실제 사용자 입니다. User는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
+4. 로그인을 하면 Toolbar에 버튼으로 사용자를 정보 및 디비 정보를 조절 할 수 있습니다.(**그룹 혹은 신규 사용자가 등록되면 Manager는 user의 권한을 허용해 주어야 사용가능합니다. **)
+
+![toolbar-1](https://sites.google.com/site/tadpoleimage/home/toolbar-authority.png?attredirects=0)
+
+![authority-1](https://sites.google.com/site/tadpoleimage/_/rsrc/1347823433345/home/user-authority.png?height=207&width=320)
+
+### 신규 유저 등록
+1. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
+
+![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
+
+사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
+신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
+
+### 올챙이 전체 화면은 다음과 같습니다.
+
+![Tadpole part](https://sites.google.com/site/tadpoleimage/_/rsrc/1348040599312/home/tadpole%20all%20part.png?height=327&width=400)
+
+1. Toolbar : 프로그램 실행시 디비연결, 저장, 권한설정(메니저, 어드민 권한일 경우), 환경 설정등을 합니다.
+2. Connection Manager : 신규 디비의 등록, 삭제, 사용자 쿼리, erd등을 관리 합니다.
+3. Object Explorer :  Connection Manager에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
+4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
+
+# Connection Manager
+Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
