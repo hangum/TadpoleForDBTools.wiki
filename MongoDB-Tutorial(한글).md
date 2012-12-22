@@ -86,7 +86,7 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 
 ![mongodb connection detail](https://sites.google.com/site/tadpoleimage/_/rsrc/1356156466298/mongodb/mongodb-connection-manager.png?height=320&width=268)
 
-
+0. 디비를 더블 클릭하면 몽고디비 전체 컬렉션 정보등의 요약 정보 화면이 오픈됩니다.
 1. 디비를 선택하면 Object Explorer에 디비의 Collection list정보가 출력됩니다.
 2. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다.
  - Refresh : Connection Manager 정보를 리프레쉬 합니다.
@@ -110,3 +110,15 @@ Connection Manager에서 디비가 선택되면, Object Explorer에는 DB의 Col
 1. Collection이 선택되면 Collection의 field정보가 표시됩니다.
 2. Collection을 더블클릭하면 Collection 조회 창이 나타납니다.
 3. Collection을 선택하고 마우스 오른쪽 버튼을 누르면 팝업 메뉴가 나타납니다(Create Table, Drop Table, Refresh Table, Generate SQL Statement : Insert, Rename Collection, ReIndex Collection )
+
+## All Collection
+연결된 몽고디비의 모든 Collection 정보를 보여 줍니다. 이 화면은 Connectection Manager에서 디비를 더블클릭하여 볼 수 있습니다.
+
+![mongodb all connection](https://sites.google.com/site/tadpoleimage/_/rsrc/1356157682896/mongodb/mongodb%20-%20all%20collection.png?height=387&width=400)
+
+ - Name Filter : Collection 이름을 기준으로 필터링 합니다.
+ - Collection을 선택하면 해당 Collection의 field정보가 출력됩니다.
+ - Collection을 더블 클릭하면 해당 Collection을 검색하는 창으로 이동합니다.
+ - 하단에는 DB의 summary정보가 출력됩니다.
+
+
