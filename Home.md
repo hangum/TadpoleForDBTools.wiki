@@ -62,7 +62,7 @@ Document
 * User Guide : 
  - https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide(Kor)
  - https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide(Eng)
- - https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-Tutorial(KOR)
+ - https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide(KOR)
 
 Demo Site
 -
