@@ -68,8 +68,7 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 툴바의 제일 첫번째 버튼을 누르세요. 또는, 데이터베이스를 더블 클릭하세요.
 혹은 디비 선택 -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
 
-[[mongodb connection 이미지]]
-
+![mongodb connection](https://sites.google.com/site/tadpoleimage/_/rsrc/1356156435321/mongodb/mongodb-connection.png?height=400&width=335)
 1. Group Name : 연결 될 디비의 그룹 정보를 입력합니다. 예를 들어 테스트디비 그룹, 운영디비 그룹등으로 나눌수있습니다.
 2. Display Name : 화면에 표시될 디비 이름을 입력합니다.
 3. Host : 몽고디비 IP를 입력합니다.
@@ -84,7 +83,8 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 12. Cancel : 디비 연결 화면을 닫습니다.
 
 디비가 연결되면 Connection Manager에 등록 한 디비가 표시 됩니다.
-[[mongodb connection manager]]
+
+![mongodb connection detail](https://sites.google.com/site/tadpoleimage/_/rsrc/1356156466298/mongodb/mongodb-connection-manager.png?height=320&width=268)
 
 1. 디비를 선택하면 Object Explorer에 디비의 Collection list정보가 출력됩니다.
 2. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다.
@@ -96,3 +96,16 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 - Top : Top 관리 창을 엽니다.
 - Web Console : MongoDB Web Console 창을 엽니다.
 - Current Operation : Current operation 창을 엽니다.
+- Profilling : Profilling 창을 엽니다.
+- Import : 기존에 연결되어 있는 RDB의 데이터를 몽고디비로 가져옵니다.
+- ERD : 몽고디비 ERD를 엽니다.
+
+## Object Explorer
+Connection Manager에서 디비가 선택되면, Object Explorer에는 DB의 Collection, Index등의 정보가 표시됩니다.
+
+https://sites.google.com/site/tadpoleimage/_/rsrc/1356156504860/mongodb/mongodb-object%20explorer.png?height=400&width=209
+
+0. Filter : 연결된 디비의 Collection 정보를 Filter링 합니다.
+1. Collection이 선택되면 Collection의 field정보가 표시됩니다.
+2. Collection을 더블클릭하면 Collection 조회 창이 나타납니다.
+3. Collection을 선택하고 마우스 오른쪽 버튼을 누르면 팝업 메뉴가 나타납니다(Create Table, Drop Table, Refresh Table, Generate SQL Statement : Insert, Rename Collection, ReIndex Collection )
