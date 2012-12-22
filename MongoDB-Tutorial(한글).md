@@ -86,24 +86,25 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 
 ![mongodb connection detail](https://sites.google.com/site/tadpoleimage/_/rsrc/1356156466298/mongodb/mongodb-connection-manager.png?height=320&width=268)
 
+
 1. 디비를 선택하면 Object Explorer에 디비의 Collection list정보가 출력됩니다.
 2. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다.
-- Refresh : Connection Manager 정보를 리프레쉬 합니다.
-- Connection Database : Connection Dialog 창을 엽니다.
-- User Manager : 사용자 디비 관리 창을 엽니다.
-- GridFS : GridFS 관리 창을 엽니다.
-- Server Status : Server Status 관리 창을 엽니다.
-- Top : Top 관리 창을 엽니다.
-- Web Console : MongoDB Web Console 창을 엽니다.
-- Current Operation : Current operation 창을 엽니다.
-- Profilling : Profilling 창을 엽니다.
-- Import : 기존에 연결되어 있는 RDB의 데이터를 몽고디비로 가져옵니다.
-- ERD : 몽고디비 ERD를 엽니다.
+ - Refresh : Connection Manager 정보를 리프레쉬 합니다.
+ - Connection Database : Connection Dialog 창을 엽니다.
+ - User Manager : 사용자 디비 관리 창을 엽니다.
+ - GridFS : GridFS 관리 창을 엽니다.
+ - Server Status : Server Status 관리 창을 엽니다.
+ - Top : Top 관리 창을 엽니다.
+ - Web Console : MongoDB Web Console 창을 엽니다.
+ - Current Operation : Current operation 창을 엽니다.
+ - Profilling : Profilling 창을 엽니다.
+ - Import : 기존에 연결되어 있는 RDB의 데이터를 몽고디비로 가져옵니다.
+ - ERD : 몽고디비 ERD를 엽니다.
 
 ## Object Explorer
 Connection Manager에서 디비가 선택되면, Object Explorer에는 DB의 Collection, Index등의 정보가 표시됩니다.
 
-https://sites.google.com/site/tadpoleimage/_/rsrc/1356156504860/mongodb/mongodb-object%20explorer.png?height=400&width=209
+![mongo object ](https://sites.google.com/site/tadpoleimage/_/rsrc/1356156504860/mongodb/mongodb-object%20explorer.png?height=400&width=209)
 
 0. Filter : 연결된 디비의 Collection 정보를 Filter링 합니다.
 1. Collection이 선택되면 Collection의 field정보가 표시됩니다.
