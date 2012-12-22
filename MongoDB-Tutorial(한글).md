@@ -132,5 +132,11 @@ Collection 정보를 검색합니다. 기본적으로 JSON 으로 검색 할 수
  - Sort : 위의 캡쳐화면에서 필드 quantity를 내림차순으로 검색합니다. 
  - Skip : 검색 결과 중에 Skip합니다.
  - Limit : 검색 결과 중의 조건을 100건 만 표시합니다.
- - Show Console 버튼 : 검색 조건과 query explain 정보를 출력합니다.
+2. Show Console 버튼 : 검색 조건과 query explain 정보를 다이얼로그 화면으로 오픈합니다.
  - Search 버튼 : 검색을 시작합니다.
+3. 검색 결과를 출력합니다.
+ - Tree View : 검색 결과를 Tree 형태로 출력합니다.  Value클릭하여 값을 수정 할수 있습니다.
+ - Table View : 검색 결과를 Table 형태로 출력합니다. row를 선택하면 디테일 정보 다이얼로그를 오픈합니다.
+ - Text View : 검색 결과를 Text 형태로 출력합니다.
+ - Tadpole Message : 검색 실패시 정보를 출력합니다.
+
