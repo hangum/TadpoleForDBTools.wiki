@@ -63,3 +63,36 @@
 
 # Connection Manager
 Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
+
+## 디비 등록 및 활용
+툴바의 제일 첫번째 버튼을 누르세요. 또는, 데이터베이스를 더블 클릭하세요.
+혹은 디비 선택 -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
+
+[[mongodb connection 이미지]]
+
+1. Group Name : 연결 될 디비의 그룹 정보를 입력합니다. 예를 들어 테스트디비 그룹, 운영디비 그룹등으로 나눌수있습니다.
+2. Display Name : 화면에 표시될 디비 이름을 입력합니다.
+3. Host : 몽고디비 IP를 입력합니다.
+4. Port : 몽고디비 Port 정보를 입력합니다.
+5. Database : 몽고디비 데이터 베이스 이름을 입력합니다.
+6. User : 몽고디비 유저 ID를 입력합니다.
+7. Password : 몽고디비 유저 Password를 입력합니다.
+8. Ping Test : 몽고디비의 Host, Port 정보를 ping 테스트 합니다.
+9. Database List : 기존 연결되디비 정보를 관리합니다.
+10. Delete Database : Database List에 선택된 디비를 삭제합니다.
+11. Ok : 입력된 정보로 디비를 연결합니다.
+12. Cancel : 디비 연결 화면을 닫습니다.
+
+디비가 연결되면 Connection Manager에 등록 한 디비가 표시 됩니다.
+[[mongodb connection manager]]
+
+1. 디비를 선택하면 Object Explorer에 디비의 Collection list정보가 출력됩니다.
+2. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다.
+- Refresh : Connection Manager 정보를 리프레쉬 합니다.
+- Connection Database : Connection Dialog 창을 엽니다.
+- User Manager : 사용자 디비 관리 창을 엽니다.
+- GridFS : GridFS 관리 창을 엽니다.
+- Server Status : Server Status 관리 창을 엽니다.
+- Top : Top 관리 창을 엽니다.
+- Web Console : MongoDB Web Console 창을 엽니다.
+- Current Operation : Current operation 창을 엽니다.
