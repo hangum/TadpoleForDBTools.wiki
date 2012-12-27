@@ -1,7 +1,8 @@
 ## 개발 환경 소스 내려 받기.
 1. 개발 툴은 Eclipse RCP and RAP Developers (http://eclipse.org/downloads/) 4.2 JUNO를 사용합니다.
 2. 소스는 github의 다음(https://github.com/hangum/TadpoleForDBTools/) 위치에 존재 합니다.
-3. 소스를 로컬에 내려 받으세요.
+3. 이클립스 워크스페이스 encoding 타입을 UTF-8로 수정하세요.
+4. 소스를 로컬에 내려 받으세요.
 
 _현재 사용하는 플러그인 EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse 등입니다._
 
