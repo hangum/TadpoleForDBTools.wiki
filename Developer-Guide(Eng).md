@@ -1,6 +1,7 @@
 ##  Download source
 1. You can use a Eclipse RCP and RAP Developers (http://eclipse.org/downloads/) 4.2 JUNO
 2. There is the source https://github.com/hangum/TadpoleForDBTools/ of github.
+3. Modify the Eclipse workspace encoding type to UTF-8.(Window -> Preference -> General -> Workspace -> UTF-8)
 3. Download the source.
 
 _EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse Plugins We are using._
