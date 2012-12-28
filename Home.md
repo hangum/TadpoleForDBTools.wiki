@@ -6,7 +6,7 @@ It enables you to handle typical DB over the World Wide Web
 
 1.RDB Feature
 -
-* Intuitive web interface (Safari, Chrome, IE 9, Firefox, Opera) recommended IE
+* Intuitive web interface (Safari, Chrome, IE 9, Firefox, Opera)
 * User Management (Admin, Manager, User)
 * Support CUBRID, MySQL, Oracle, SQLite, MSSQL, PostgreSQL Database
 * Select, Insert, Update, Delete
