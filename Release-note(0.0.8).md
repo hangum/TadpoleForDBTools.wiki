@@ -1,9 +1,11 @@
 ## SR10 (2013.01.27)
-0. MongoDB 디비 정보 창에서 기존 Collection정보만 보여주던 것을, 디비, Replica 정보등을 보여 주도록 확장 했습니다.
-1. MongoDB ERD 기능 확장(Collection안의 모두 자식 Document까지 보이도록 수정, Object reference relation기능 확장) 했습니다.
-2. MongoDB Profilling 기능 확장(프로파일링 뷰에서 쿼리를 실행 튜닝까지 할 수 있습니다)
-3. MongoDB Server Side javascript기능 추가 했습니다.
-4. MongoDB MapReduce 기능 추가했습니다.(기능 제약이 있습니다)
+0. MongoDB는 디비 정보 창에서 기존 Collection정보만 보여주던 것을, 디비, Replica 정보등을 보여 주도록 확장 했습니다.
+1. MongoDB는 ERD 기능 확장(Collection안의 모두 자식 Document까지 보이도록 수정, Object reference relation기능 확장) 했습니다.
+2. MongoDB는 Profilling 기능 확장(프로파일링 뷰에서 쿼리를 실행 튜닝까지 할 수 있습니다)
+3. MongoDB는 Server Side javascript기능 추가 했습니다.
+4. MongoDB는 MapReduce 기능 추가했습니다.(기능 제약이 있습니다)
+5. MongoDB는 디비등록시 생성되어 있지 않아도 없으면 자동으로 생성할 것인지 묻도록 수정했습니다.
+5. MongoDB는 Replica Set을 등록 사용하도록 수정되었습니다.
 5. Sqlite는 Object viewer에 table comment정보에 테이블 생성 정보가 출력되도록 했습니다.  create table 문을 실행하면 자신의 테이블 생성 정보가 출력됩니다.
 6. 배포 방식을 원도우의 경우 JRE를 포함해서 배포하는 방식으로 수정합니다.
 7. 기타 잘잘한 버그와 사용자 편의를 위한 기능들이 다수 추가되었습니다.
