@@ -73,6 +73,7 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 2. Display Name : 화면에 표시될 디비 이름을 입력합니다.
 3. Host : 몽고디비 IP를 입력합니다.
 4. Port : 몽고디비 Port 정보를 입력합니다.
+4.1 Replica Set으로 등록할 경우 ip:port,ip:port형식으로 디비정보를 입력하여 주십시오.
 5. Database : 몽고디비 데이터 베이스 이름을 입력합니다.
 6. User : 몽고디비 유저 ID를 입력합니다.
 7. Password : 몽고디비 유저 Password를 입력합니다.
