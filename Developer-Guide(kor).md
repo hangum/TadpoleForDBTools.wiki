@@ -17,6 +17,11 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 
 ![target platform](https://lh6.googleusercontent.com/-0395RG3chOE/UDuEh3J7WrI/AAAAAAAAGYw/5mRPm8WkNH0/w324-h161-n-k/targetplatform.png)
 
+## 실행
+1. com.hangum.tadpole.application 프로젝트의 plugin.xml 파일을 더블클릭하여 합니다.  Launch a RAP Application 버튼을 클릭하여 시작합니다.  처음실행시 대부분 실패하게 됩니다. 
+![start-plugin](https://sites.google.com/site/tadpoleimage/_/rsrc/1359358873714/dev-setup/start-plugin.png?height=226&width=400)
+2. 메뉴 -> Run -> Debug Configuration 을 선택합니다.
+
 ## 플러그인 설명
 * com.hangum.tadpole.application.start : 프로젝트 시작과 종료 부분
 * com.hangum.tadpole.rdb.core : Database 리스트와 Table, Column 리스트 화면 및 RDB 메인 에디터 창 부분
