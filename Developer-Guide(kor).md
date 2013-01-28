@@ -19,13 +19,14 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 
 ## 실행
 1. com.hangum.tadpole.application 프로젝트의 plugin.xml 파일을 더블클릭하여 합니다.  Launch a RAP Application 버튼을 클릭하여 시작합니다.  처음실행시 대부분 실패하게 됩니다. 
-![start-plugin](https://sites.google.com/site/tadpoleimage/_/rsrc/1359358873714/dev-setup/start-plugin.png?height=226&width=400)
 2. 이클립스 안에서의 실행 환경을 설정해야합니다. 메뉴 -> Run -> Debug Configuration 을 선택합니다. 
 3. 다이얼로그 화면이 오픈되는데, RAP Application이름으로 실행될 것입니다. Main 텝에서 Servlet path 에는 db를 입력하고 Servlet parameter에는 tadpole를 입력합니다.
 4. Bundle 텝에서 Deselect All을 클릭합니다. 다시 com.hangum.tadpole.application.start, org.eclipse.equinox.http.jetty, org.eclipse.equinox.console, org.apache.felix.gogo.shell의 채크 박스를 클릭해 줍니다.
 그 후에 Add Required Bundle번튼을 클릭합니다.
 5. 브라우저가 오픈되고 404 not found가 나올텐데 리프레쉬 버튼을 눌러서 페이지가 정상 오픈되는것을 확인합니다.
 6. 좀더 편하게 사용하기 위해서는 Debug Configuration의 RAP Application에서 Argument tab에서 Program Argument항목 제일 뒤에 -test -debuglog를 추가합니다.
+
+![start-plugin](https://sites.google.com/site/tadpoleimage/_/rsrc/1359358873714/dev-setup/start-plugin.png?height=226&width=400)
 
 ## 플러그인 설명
 * com.hangum.tadpole.application.start : 프로젝트 시작과 종료 부분
