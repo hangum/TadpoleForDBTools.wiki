@@ -159,7 +159,9 @@ GridFS은 몽고디비에서 파일을 올리거나 내릴 수 있습니다.
 8. Download Button : file download
 
 Insert 버튼을 클릭하면 다음과 같은 화면이 오픈 됩니다.
+
 ![gridfa insert](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428857594/mongodb/mongodb-gridfs-insert.png?height=246&width=400)
+
 1. Bucket Name : 저장 할 bucket 이름을 입력합니다.
 2. Select File 버튼 : 업로드 할 파일을 선택합니다.
 3. Upload 버튼 : Select File에서 선택한 파일을 업로드 합니다.
@@ -180,6 +182,7 @@ Insert 버튼을 클릭하면 다음과 같은 화면이 오픈 됩니다.
 8. Stop Refresh : 검색을 중지합니다.
 
 Query가 있는 검색 조건의 경우 쿼리를 튜닝 할 수 있습니다. 튜닝이 필요한 행을 더블 클릭하거나, Show Detail 버튼을 클릭하면 튜닝 화면이 오픈 됩니다.
+
 ![query tuning](https://sites.google.com/site/tadpoleimage/_/rsrc/1359429032294/mongodb/mongodb-tune.png?height=319&width=400)
 
 ## ERD
@@ -193,7 +196,9 @@ Connection Manager에서 All Table ERD를 클릭하면, 디비의 모든 Collect
 테이블의 전체 혹은 쿼리를 입력하여 몽고디비에 데이터를 import합니다.
 
 테이블 데이터는 가져올 때는 RDB의 테이블 명을 몽고디비 에서는 Collection 명으로 가져옵니다.
+
 ![import-table](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428921111/mongodb/mongodb-import.png?height=377&width=400)
 
 쿼리 정보를 이용하여 데이터를 임포트 합니다
+
 ![import-query](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428952603/mongodb/mongodb-import-2.png?height=377&width=400)
