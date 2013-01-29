@@ -26,7 +26,7 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 5. 브라우저가 오픈되고 404 not found가 나올텐데 리프레쉬 버튼을 눌러서 페이지가 정상 오픈되는것을 확인합니다.
 6. 좀더 편하게 사용하기 위해서는 Debug Configuration의 RAP Application에서 Argument tab에서 Program Argument항목 제일 뒤에 -test -debuglog를 추가합니다.
 
-![start-plugin](https://sites.google.com/site/tadpoleimage/_/rsrc/1359358873714/dev-setup/start-plugin.png?height=226&width=400)
+이 비디오를 보세요. http://www.youtube.com/watch?v=qTL24cQ6ISc
 
 ## 플러그인 설명
 * com.hangum.tadpole.application.start : 프로젝트 시작과 종료 부분
