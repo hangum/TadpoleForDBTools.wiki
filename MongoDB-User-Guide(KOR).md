@@ -69,6 +69,7 @@ Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩
 혹은 디비 선택 -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
 
 ![mongodb connection](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428460629/mongodb/mongodb-connection.png?height=400&width=335)
+
 1. Group Name : 연결 될 디비의 그룹 정보를 입력합니다. 예를 들어 테스트디비 그룹, 운영디비 그룹등으로 나눌수있습니다.
 2. Display Name : 화면에 표시될 디비 이름을 입력합니다.
 3. Host : 몽고디비 IP를 입력합니다.
