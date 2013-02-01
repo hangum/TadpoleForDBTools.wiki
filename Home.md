@@ -37,6 +37,8 @@ It enables you to handle typical DB over the World Wide Web
 * Web Console
 * Current, Kill Operation
 * Query Profiling
+* ServerSide JavaScript
+* MapReduce
 * Generate ER Diagram (Auto Layout)
 
 ![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1359544395340/home/mongodb-erd.png?height=339&width=400)![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1359544427527/home/MONGODB-INSTANCE.png?height=339&width=400)
