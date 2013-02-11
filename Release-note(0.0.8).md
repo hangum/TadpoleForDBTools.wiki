@@ -11,7 +11,7 @@
 6. ERD는 정렬 알고리즘이 개선되었습니다.
 7. 기타 버그 패치 및 기능 개선이 되었습니다.
 
-![real-db-editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1360587827259/others/real-db.png)
+![real-db-editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1360591201947/others/real-db.png)
 
 ## SR10 (2013.01.27)
 0. MongoDB는 디비 정보 창에서 기존 Collection정보만 보여주던 것을, 디비, Replica 정보등을 보여 주도록 확장 했습니다.
