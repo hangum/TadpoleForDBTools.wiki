@@ -28,13 +28,13 @@
 
 ![mongodb-erd](https://sites.google.com/site/tadpoleimage/others/mongodb-erd.png?attredirects=0)
 
-## SR9
+## SR9 (2012.12.22)
 0. 시스템 버전관리 기능이 추가 되었습니다.  Application, DB 양쪽 다 추가되었구요.  다음버전 부터는 이전 버전 사용자 정보를 읽어 자동업그레이드 기능이 가능하겠습니다.
 1. 코드 정렬시 column명을 자동으로 소문자로 맞추어 검색이 안되는 오류 수정되었습니다.
 2. 속도 향상 및 UI를 좀더 편하게 수정했고, 기타 잘잘한 버그가 수정되었습니다.
 3. 이전 디비 사용자는 현재 디비에 사용을 할 수가 없습니다.
 
-## SR8
+## SR8 (2012.11.26)
 0. MySQL 캐릭터 셋 설정시 연결 오류 수정.
 1. MSSQL 인스턴스로 접근오류 수정
 2. RDB to MongoDB 데이터 임포트 오류.
@@ -45,7 +45,7 @@ ps) SR6~ 이상은 올챙이 시스템 디비를 재사용 가능합니다.
 height=321&width=400)
 
 
-## SR7
+## SR7 (2012.11.19)
 0. 올챙이가 지원하는 디비(CUBRID, MySQL, Oracle, SQLite, PostgreSQL, MSSQL)를 MongoDB로 Import 가능합니다.
  테이블, 쿼리를 이용하여 작업하도록 반영되었습니다.
 1. MongoDB Driver를 기존 mongo-2.8.0.jar에서  mongo-2.9.3.jar 로 수정하였습니다.
