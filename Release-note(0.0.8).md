@@ -1,5 +1,6 @@
 ## SR11 (2013.02.11)
 0. DB등록시(운영, 개발, 기타) 를 입력 받도록 하였습니다.(어드민 값으로는 프로파일 유무, 쿼리실행시 YES, NO묻기)
+2. Connection Manager에 [D][R][O] 라는 약어로 디비의 상태를 표시합니다.
 1. 운영디비의 경우 에디터 상에 빨간태두리가 보이도록 하였습니다.
 2. 쿼리 실행시 쿼리, 쿼리 실행시간이 디비에 기록됩니다.
 3. 유저타입에 DBA 타입을 추가했습니다. 올챙이는 4가지(유저, 관리자, DBA, ADMIN) 유형의 유저를 갖습니다.
@@ -10,7 +11,7 @@
 6. ERD는 정렬 알고리즘이 추가 되었습니다.
 7. 기타 버그 패치 및 기능 개선이 되었습니다.
 
-![real-db-editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1360587827259/others/real-db.png?height=217&width=400)
+![real-db-editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1360587827259/others/real-db.png)
 
 ## SR10 (2013.01.27)
 0. MongoDB는 디비 정보 창에서 기존 Collection정보만 보여주던 것을, 디비, Replica 정보등을 보여 주도록 확장 했습니다.
