@@ -11,6 +11,8 @@
 6. ERD는 정렬 알고리즘이 개선되었습니다.
 7. 기타 버그 패치 및 기능 개선이 되었습니다.
 
+[demo video](http://www.youtube.com/watch?v=8l-os0lpbGI)
+
 ![real-db-editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1360591201947/others/real-db.png)
 
 ## SR10 (2013.01.27)
