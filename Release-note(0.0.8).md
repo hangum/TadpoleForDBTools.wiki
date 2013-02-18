@@ -1,8 +1,8 @@
 ## SR12 (2013.02.18)
 0. Eclipse RAP 2.0과 Eclispe 4.2 SR1으로 플렛폼을 전체 교체 했습니다.
-앞으로 실행할 때는 데스크톱 모드에서는 http://localhost:10081/tadpole 로 실행해야 합니다.  기존 URL은 사용할수가 없습니다. 예를 들어 톰켓도 다음과 같이 실행 해야합니다. http://localhost:8080/tadpole/tadpole 로 실행 해야 합니다.
-
-
+1. 실행할 때는 데스크톱 모드에서는 http://localhost:10081/tadpole 로 실행해야 합니다.  기존 URL은 사용할수가 없습니다. 예를 들어 톰켓도 다음과 같이 실행 해야합니다. http://localhost:8080/tadpole/tadpole 로 실행 해야 합니다.
+2. 또는 첨부된 TadpoleForDBToolsStartup 링크 파일을 사용하여 실행 할 수 있습니다.
+3. 안정감과 속도는 빨리 진것을 느끼실 수 있을것으로 생각됩니다. 
 
 ## SR11 (2013.02.11)
 0. DB등록시(운영, 개발, 기타) 를 입력 받도록 하였습니다.(어드민 값으로는 프로파일 유무, 쿼리실행시 YES, NO묻기)
