@@ -24,11 +24,11 @@ Tadpole lets you creatively focus on your project by simply the amount of work n
 1. Install tadpole-for-db-tools\tadpole-standalone.exe.
 2. After install, automatically Install a web-browser(OR you can install the TadpoleForDBToolsStartup by double click).
 It will happen to you when you first start that you can't find the page to the web-browser cause engine is starting. Don't freak out. Let's click F5(Refresh).
-3. Open the web-browser and start 'http://127.0.0.1:10081/db?startup=tadpole'
+3. Open the web-browser and start 'http://127.0.0.1:10081/tadpole'
 
 ### Install Tomcat
 1. The WAR file should be in the webapp directory path. And Tomcat should be installed and running.
-2. If the context root is tadpole, start http://127.0.0.1:8080/tadpole/db?startup=tadpole in the web-browser.
+2. If the context root is tadpole, start http://127.0.0.1:8080/tadpole/tadpole in the web-browser.
 
 ## Login
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
