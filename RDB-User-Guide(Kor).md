@@ -22,11 +22,11 @@
 ### 독립 실행
 1. tadpole-for-db-tools\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
 2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 리프레쉬 하세요.
-3. 브라우저를 열고  http://127.0.0.1:10081/db?startup=tadpole 시작 하세요.
+3. 브라우저를 열고  http://127.0.0.1:10081/tadpole 시작 하세요.
 
 ### Tomcat 실행
 1. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
-2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole/db?startup=tadpole 시작하세요.
+2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole 시작하세요.
 
 ## 로그인
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
