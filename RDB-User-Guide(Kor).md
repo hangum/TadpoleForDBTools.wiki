@@ -26,7 +26,7 @@
 
 ### Tomcat 실행
 1. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
-2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole 시작하세요.
+2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole/tadpole 시작하세요.
 
 ## 로그인
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
