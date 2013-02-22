@@ -5,6 +5,7 @@
 3. Standalone 모드일 경우 시작시 splash 화면이 로딩되도록 수정했습니다.(권민혁님 작업)
 4. 이제 개별화면(뷰, 에디터)가 전체 화면이 지원됩니다.
 5. 프레임웍 및 에디터의 안정감과 속도는 빨리 진것을 느끼실 수 있을것으로 생각됩니다. 
+6. MariaDB는 MySQL로 연결하여 사용하시면 되겠습니다.
 
 ![splash](https://sites.google.com/site/tadpoleimage/_/rsrc/1361441394098/others/splash.bmp)
 
