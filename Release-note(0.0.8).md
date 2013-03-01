@@ -1,4 +1,4 @@
-## SR12-RC3 (2013.02.21)
+## SR12 (2013.03.01)
 1. Eclipse RAP 2.0과 Eclispe 4.2 SR1으로 플렛폼을 전체 교체 했습니다.
  - 실행할 때는 데스크톱 모드에서는 http://localhost:10081/tadpole 로 실행해야 합니다.  
  - 또는 첨부된 TadpoleForDBToolsStartup 링크 파일을 사용하여 실행 할 수 있습니다.
