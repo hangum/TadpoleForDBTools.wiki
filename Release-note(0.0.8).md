@@ -1,12 +1,12 @@
 ## SR12-RC3 (2013.02.21)
-0. Eclipse RAP 2.0과 Eclispe 4.2 SR1으로 플렛폼을 전체 교체 했습니다.
-1. 실행할 때는 데스크톱 모드에서는 http://localhost:10081/tadpole 로 실행해야 합니다.  
-2. 또는 첨부된 TadpoleForDBToolsStartup 링크 파일을 사용하여 실행 할 수 있습니다.
-3. Standalone 모드일 경우 시작시 splash 화면이 로딩되도록 수정했습니다.(권민혁님 작업)
-4. 이제 개별화면(뷰, 에디터)가 전체 화면이 지원됩니다.
-5. 프레임웍 및 에디터의 안정감과 속도는 빨리 진것을 느끼실 수 있을것으로 생각됩니다. 
-6. MariaDB는 MySQL로 연결하여 사용하시면 되겠습니다.
-7. 쿼리 포멧터 개선
+1. Eclipse RAP 2.0과 Eclispe 4.2 SR1으로 플렛폼을 전체 교체 했습니다.
+ - 실행할 때는 데스크톱 모드에서는 http://localhost:10081/tadpole 로 실행해야 합니다.  
+ - 또는 첨부된 TadpoleForDBToolsStartup 링크 파일을 사용하여 실행 할 수 있습니다.
+ - Standalone 모드일 경우 시작시 splash 화면이 로딩되도록 수정했습니다.(권민혁님 작업)
+2. 이제 개별화면(뷰, 에디터)가 전체 화면이 지원됩니다.
+3. 프레임웍 및 에디터의 안정감과 속도는 빨리 진것을 느끼실 수 있을것으로 생각됩니다. 
+4. MariaDB는 MySQL로 연결하여 사용하시면 되겠습니다.
+5. 쿼리 포멧터 개선
 
 ![splash](https://sites.google.com/site/tadpoleimage/_/rsrc/1361441394098/others/splash.bmp)
 ![sqlformatting](https://sites.google.com/site/tadpoleimage/_/rsrc/1362102455762/others/sqlformatting.png)
