@@ -9,7 +9,7 @@
 5. 쿼리 포멧터 전면 개선
 
 ![splash](https://sites.google.com/site/tadpoleimage/_/rsrc/1361441394098/others/splash.bmp)
-![sqlformatting](https://sites.google.com/site/tadpoleimage/_/rsrc/1362102455762/others/sqlformatting.png)
+![sqlformatting](https://sites.google.com/site/tadpoleimage/_/rsrc/1362102455762/others/sqlformatting.png?height=421&width=500)
 
 ## SR11 (2013.02.11)
 0. DB등록시(운영, 개발, 기타) 를 입력 받도록 하였습니다.(어드민 값으로는 프로파일 유무, 쿼리실행시 YES, NO묻기)
@@ -26,7 +26,7 @@
 
 [demo video](http://www.youtube.com/watch?v=8l-os0lpbGI)
 
-![real-db-editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1360591201947/others/real-db.png)
+![real-db-editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1360591201947/others/real-db.png?height=421&width=500)
 
 ## SR10 (2013.01.27)
 0. MongoDB는 디비 정보 창에서 기존 Collection정보만 보여주던 것을, 디비, Replica 정보등을 보여 주도록 확장 했습니다.
@@ -41,7 +41,7 @@
 8. 디폴트 페이지에 플래정보기술 홈과 올챙이 홈을 랜덤하게 출력하도록 수정했습니다. 하단에는 도네이션 회사명을 뿌려주었구요.
 7. 기타 잘잘한 버그와 사용자 편의를 위한 기능들이 다수 추가되었습니다.
 
-![mongodb-erd](https://sites.google.com/site/tadpoleimage/others/mongodb-erd.png?attredirects=0)
+![mongodb-erd](https://sites.google.com/site/tadpoleimage/others/mongodb-erd.png?height=421&width=500)
 
 ## SR9 (2012.12.22)
 0. 시스템 버전관리 기능이 추가 되었습니다.  Application, DB 양쪽 다 추가되었구요.  다음버전 부터는 이전 버전 사용자 정보를 읽어 자동업그레이드 기능이 가능하겠습니다.
@@ -72,13 +72,13 @@ _기존 SR6 쓰시는 분들은 사용자 디비를 그대로 가져다 쓰시�
 _가져오는 법은 Tomcat인 경우(work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db) 독립모드인경우 (Tadpole-SR6/configuration/tadpole/db/tadpole-system.db) 를 SR7에 덮으시면 됩니다._
 
 ![shortcut](https://sites.google.com/site/tadpoleimage/_/rsrc/1353245858595/others/import-table.png?
-height=321&width=400)
+height=421&width=500)
 
-![shortcut](https://sites.google.com/site/tadpoleimage/_/rsrc/1353245838614/others/import-query.png?height=321&width=400)
+![shortcut](https://sites.google.com/site/tadpoleimage/_/rsrc/1353245838614/others/import-query.png?height=421&width=500)
 
 ## SR6 (2012.11.01)
 1. Connection Manager는 기존 DB별로 그룹핑하였던 것을 Group 별로 정렬합니다.  기존 디비를 사용하시는 분들은 시스템 디비 user_db테이블에 group_name 컬럼이 추가되었습니다. (DB위치는 /Tadpole-SR6/configuration/tadpole/db/tadpole-system.db 에 존재합니다.)
 2. 쿼리 에디터의 단축키를 사용 할 수 있습니다. 단축키가 궁금하시면 에디터에서 (Ctrl + Shift + l)을 누르세요.
 3. 기타 소소하고 잉여 스러운 버그들이 상당히 수정되었습니다.
 
-![shortcut](https://sites.google.com/site/tadpoleimage/_/rsrc/1351765380091/others/today%20working.png?height=312&width=388)
+![shortcut](https://sites.google.com/site/tadpoleimage/_/rsrc/1351765380091/others/today%20working.png?height=421&width=500)
