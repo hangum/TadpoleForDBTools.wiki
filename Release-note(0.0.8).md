@@ -8,7 +8,7 @@
 4. MariaDB는 MySQL로 연결하여 사용하시면 되겠습니다.
 5. 쿼리 포멧터 전면 개선
 
-![splash](https://sites.google.com/site/tadpoleimage/_/rsrc/1361441394098/others/splash.bmp)
+![splash](https://sites.google.com/site/tadpoleimage/_/rsrc/1361441394098/others/splash.bmp?height=321&width=400)
 ![sqlformatting](https://sites.google.com/site/tadpoleimage/_/rsrc/1362102455762/others/sqlformatting.png?height=421&width=500)
 
 ## SR11 (2013.02.11)
