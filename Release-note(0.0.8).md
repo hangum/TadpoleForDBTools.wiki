@@ -9,6 +9,7 @@
 7. 쿼리 포멧터 개선
 
 ![splash](https://sites.google.com/site/tadpoleimage/_/rsrc/1361441394098/others/splash.bmp)
+![sqlformatting](https://sites.google.com/site/tadpoleimage/_/rsrc/1362102455762/others/sqlformatting.png)
 
 ## SR11 (2013.02.11)
 0. DB등록시(운영, 개발, 기타) 를 입력 받도록 하였습니다.(어드민 값으로는 프로파일 유무, 쿼리실행시 YES, NO묻기)
