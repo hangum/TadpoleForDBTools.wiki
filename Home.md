@@ -1,8 +1,8 @@
-Tadpole For DB Tools
+Tadpole DB Hub
 ==
 **We start new version.** [future 1.0](http://www.slideshare.net/hangum/tadpole-db-hub-100)
 
-Tadpole for DB Tools is Unified infrastructure tool, various environment based interface for managing <b>CUBRID, MariaDB, MySQL, Oracle, SQLite, MSSQL, PostgreSQL and MongoDB</b> databases. 
+Tadpole DB Hub is Unified infrastructure tool, various environment based interface for managing <b>CUBRID, MariaDB, MySQL, Oracle, SQLite, MSSQL, PostgreSQL and MongoDB</b> databases. 
 It enables you to handle typical DB over the World Wide Web
 ![screenshot](https://sites.google.com/site/tadpolefordbtoolsen/_/rsrc/1366283867080/home/TadpoleDBHub.png?height=359&width=420)
 
@@ -78,7 +78,7 @@ Download
  
 License
 -
-* EPL(Eclipse Public License)
+* LGPL
 
 Contacts
 -
