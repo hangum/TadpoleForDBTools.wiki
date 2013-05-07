@@ -88,9 +88,9 @@ Contacts
 
 Contributor
 -
-* jeongjaehong@gmail.com
-* suhyunjun@gmail.com
-* hangum@gmail.com 
+* nilriri (jeongjaehong@gmail.com)
+* 디벨로 (suhyunjun@gmail.com)
+* hangum (hangum@gmail.com)
 * darkcanol@gmail.com
 
 Donation
