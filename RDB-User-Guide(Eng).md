@@ -16,7 +16,7 @@ Tadpole lets you creatively focus on your project by simply the amount of work n
 ## System Requirements
 1. Java 6+ 
 2. LINUX, MAC, WINDOW, Tomcat 6.x
-3. Download - https://github.com/hangum/TadpoleForDBTools/downloads
+3. Download - https://code.google.com/p/tadpole-for-db-tools/downloads/list
 
 ## Getting Started
 
