@@ -4,3 +4,4 @@
 2. Jan 9, 2013  - **(주)오픈소스컨설팅** (www.osci.kr) - $100
 3. Apr 30, 2013 - **xenonix** (http://www.xenonix.com/) - $200
 4. Jun 25, 2013 - **김인범님(InBum Kim)** - $35
+5. Jun 28, 2013 - **소광진님(KwangJin So)** - $1000
