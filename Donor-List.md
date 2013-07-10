@@ -6,4 +6,4 @@
 4. Jun 25, 2013 - **김인범님(InBum Kim)** - $35
 5. Jun 28, 2013 - **소광진님(KwangJin So)** - $1,000
 6. Jun 28, 2013 - **Jpub 제이펍 출판사** (http://www.jpub.kr) - 토즈 상품권 20만원
-7. Jun 28, 2013 - **정재홍(Jeong JaeHong)** - $158
+7. Jun 28, 2013 - **정재홍님(Jeong JaeHong)** - $158
