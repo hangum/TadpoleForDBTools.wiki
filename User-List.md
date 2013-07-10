@@ -1,0 +1,1 @@
+Date/Company Name/Team Name/Project size(Persone)/Comment
