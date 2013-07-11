@@ -1,0 +1,12 @@
+### Alpha 2 (2013.07.11)
+- System 엔진 디비 전면 교체
+- 신규 디비 추가(MariaDB, AmazonRDS)
+- DB 연결시 Readonly connection 타입추가(select 만 되는 연결)
+- Auto commit기능 추가
+- Table, Collection Filter 기능 추가
+- SQL Profiler 기능 추가
+- select 문 이외의 문장 실행시 질문 기능 추가
+- MySQL, MariaDB 세션 모니티렁 기능 추가
+- 오브젝트 소스 보기 추가(SQLite, Oracle, MSSQL)
+- SQL, Collection Assist 기능 추가
+- 실행한 쿼리 관리 기능 추가
