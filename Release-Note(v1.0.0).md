@@ -10,3 +10,4 @@
 - 오브젝트 소스 보기 추가(SQLite, Oracle, MSSQL)
 - SQL, Collection Assist 기능 추가
 - 실행한 쿼리 관리 기능 추가
+- OS별 단축키 정의 및 표시
