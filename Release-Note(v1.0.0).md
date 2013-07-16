@@ -1,4 +1,4 @@
-### Alpha 2 (2013.07.11)
+### Alpha 3 (2013.07.16)
 - 다운로드는 [https://code.google.com/p/tadpole-for-db-tools/downloads/list](https://code.google.com/p/tadpole-for-db-tools/downloads/list)
 - Mac의 경우 Java 1.7 이상, 다른 OS는 Java 1.6 이상 설치 되어 있어야 합니다.
 - 신규 디비 추가(MariaDB, AmazonRDS)
