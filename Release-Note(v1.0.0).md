@@ -1,5 +1,4 @@
 ### Alpha 2 (2013.07.11)
-- System 엔진 디비 전면 교체
 - 신규 디비 추가(MariaDB, AmazonRDS)
 - DB 연결시 Readonly connection 타입추가(select 만 되는 연결)
 - Auto commit기능 추가
@@ -9,5 +8,15 @@
 - MySQL, MariaDB 세션 모니티렁 기능 추가
 - 오브젝트 소스 보기 추가(SQLite, Oracle, MSSQL)
 - SQL, Collection Assist 기능 추가
+
+![SQL assist](https://sites.google.com/site/tadpoleimage/_/rsrc/1373950661667/others/sqlassist.png?height=332&width=400)
+
 - 실행한 쿼리 관리 기능 추가
 - OS별 단축키 정의 및 표시
+
+![Windowns  shortcut](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-prn2/p200x200/970390_542196172483328_1507076712_n.jpg)
+![Mac shortcut](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-ash4/p200x200/1044822_542196155816663_1457031402_n.jpg)
+
+- System 엔진 디비 전면 교체
+
+![tadpole system erd](https://sites.google.com/site/tadpoleimage/_/rsrc/1373950294295/others/tadpole-system-erd.png?height=532&width=600)
