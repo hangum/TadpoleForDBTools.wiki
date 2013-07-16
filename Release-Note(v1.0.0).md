@@ -1,5 +1,5 @@
 ### Alpha 2 (2013.07.11)
-- Mac의 경우 Java 1.7 이상, 다른 OS는 Java 1.6이상 설치 되어 있어야 합니다.
+- Mac의 경우 Java 1.7 이상, 다른 OS는 Java 1.6 이상 설치 되어 있어야 합니다.
 - 신규 디비 추가(MariaDB, AmazonRDS)
 - DB 연결시 Readonly connection 타입추가(select 만 되는 연결)
 - Auto commit기능 추가
