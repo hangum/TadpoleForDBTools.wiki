@@ -1,7 +1,7 @@
 ### Alpha 4 (2013.07.25)
-1. Oracle, MSSQL, MySQL DDL Script 보이도록 작업완료.
-2. Oracle Procedure 실행 기능 추가
-3. 기타 잘잘한 오류 수정
+1. Oracle, MSSQL, MySQL DDL Script 보는 기능 완료.
+2. Oracle Procedure 실행 기능 추가.
+3. 기타 잘잘한 오류 수정.
 
 ### Alpha 3 (2013.07.16)
 - 다운로드는 [https://code.google.com/p/tadpole-for-db-tools/downloads/list](https://code.google.com/p/tadpole-for-db-tools/downloads/list)
