@@ -1,6 +1,11 @@
 ### Beta (2013.07.25)
 1. Oracle, MSSQL, MariaDB, MySQL DDL Script 보는 기능 완료.
+
+![view ddl](https://sites.google.com/site/tadpoleimage/_/rsrc/1374756596421/others/viewddl.png?height=400&width=348)
+
 2. Oracle, MSSQL, MySQL, MariaDB Procedure 실행 기능 추가.
+
+![exe pro](https://sites.google.com/site/tadpoleimage/_/rsrc/1374756745955/others/procedureexec.png?height=266&width=400)
 3. Oracle, MSSQL, MySQL, MariaDB의 경우 Comment가 보이도록 추가.
 5. 기타 잘잘한 오류 수정.
 
