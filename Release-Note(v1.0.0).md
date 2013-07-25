@@ -2,7 +2,7 @@
 1. Oracle, MSSQL, MariaDB, MySQL DDL Script 보는 기능 완료.
 2. Oracle, MSSQL, MySQL, MariaDB Procedure 실행 기능 추가.
 3. Oracle, MSSQL, MySQL, MariaDB의 경우 Comment가 보이도록 추가.
-3. 기타 잘잘한 오류 수정.
+5. 기타 잘잘한 오류 수정.
 
 ### Alpha 3 (2013.07.16)
 - 다운로드는 [https://code.google.com/p/tadpole-for-db-tools/downloads/list](https://code.google.com/p/tadpole-for-db-tools/downloads/list)
