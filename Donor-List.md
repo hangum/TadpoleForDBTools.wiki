@@ -8,3 +8,4 @@
 6. Jun 28, 2013 - **Jpub 제이펍 출판사** (http://www.jpub.kr) - 토즈 상품권 20만원
 7. Jun 28, 2013 - **정재홍님(Jeong JaeHong)** - $158
 8. July 26, 2013 - **공용준님(Andrew Yongjoon Kong)** - $100
+9. Aug 1, 2013 - **장지윤님(jiyun jang)** - $200
