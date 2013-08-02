@@ -64,17 +64,19 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 ## 디비 등록 및 활용
 DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다. 
 
-1. 디비등록 : 툴바의 ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) 버튼을 누르세요. 
+#### 디비등록 : 툴바의 ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) 버튼을 누르세요. 
 
 ![connection dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375457280529/commons/dbConnectDialog.png?height=400&width=339)
 
 1. 연결하고자 하는 DB 목록 입니다.
 2. 올챙이에서 관리 하는 시스템 정보 입니다.
  - 운영 타입 : 입력하려는 DB의 운영 타입을 입력합니다. 
- -- Production Server : 운영 DB를 등록합니다.  운영 DB 일경우 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있습니다. 에디터 또한 빨간색 테두리로 표시되어 구별 됩니다.
- -- Developer Server : 입력하려는 DB가 개발자용 DB입니다.  권한에 상관없이 모든것이 가능합니다.
- -- Others Server : 입력하려는 DB가 기타 용도 DB이빈다. 권한에 상관없이 모든것이 가능합니다.
-3. 1.에서 선택 된 데이터 베이스 정보 입니다.
+    - Production Server : 운영 DB를 등록합니다.  운영 DB 일경우 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있습니다. 에디터 또한 빨간색 테두리로 표시되어 구별 됩니다.
+    - Developer Server : 입력하려는 DB가 개발자용 DB입니다.  권한에 상관없이 모든것이 가능합니다.
+    - Others Server : 입력하려는 DB가 기타 용도 DB이빈다. 권한에 상관없이 모든것이 가능합니다.
+ - 그룹 : DB의 그룹을 입력합니다.  입력 하려는 디비를 그룹별로 관리 할 때 유용합니다. 업무명 혹은 디비의 용도에 따른 그룹 이름을 정하고 사용합니다.
+ - 이름 : DB가 데이터베이스 탐색기에서 보여질 이름을 입력합니다. 
+3. 1.에서 선택 된 데이터 베이스 정보를 입력합니다.
 4. 2.에 연결된 정보의 부가 정보 입니다.
  - Readonly Connection : 연결된 디비는 삭제, 수정 조작명령을 할 수 없습니다.  SQL Editor에서 SELECT 명령만 가능한 연결을 합니다.
  - Auto Commit : SQL Editor에서 Auto Commit 형식으로 작동합니다.  즉, INSERT, UPDATE, DELETE 명령이 바로 적용됩니다.
@@ -89,17 +91,24 @@ DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다.
 
 주의) SQLite 인 경우 Tadpole DB Hub가 설치 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 바랍니다.  
 
-디비가 연결되면 Connection Manager에 등록 한 디비가 표시 됩니다.
+#### 연결된 DB
+DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 DB가 표시됩니다. 또한, DB의 SQL Editor창이 열립니다.
 
-![connection-2](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041971437/connection-manager/connectijonManager-2.png)
+![connection-2](https://sites.google.com/site/tadpole10image/_/rsrc/1375460036358/commons/DatabaseManagement.png)
 
-1. 디비를 선택하면, Object Explorer에 디비의 테이블 정보가 출력 됩니다. 
-2. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다. 
+1. DB는 'DB아이콘 [D] 등록이름 (개정정보)' 표시 됩니다.  ![DB name tag](https://sites.google.com/site/tadpole10image/_/rsrc/1375460505246/commons/DBNameTag.png)
+ - 첫 번째는 DB의 종류입니다.
+ - [D]는 Developer Server의 약어입니다. Production Server는 [P]로 표시되면 Others Server는 [O]로 표시됩니다.
+ - 등록했던 이름이입니다.
+ - 등록했던 DB의 계정 정보입니다. 
+2. DB를 선택하면, '오브젝트 탐색기'에 Object 가 표시됩니다.(ex. Tables, Views, Indexs, Procedures, Functions, Trigger등)
+3. DB를 더블클릭하면 SQL Editor창이 열립니다.
+4. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다. 
  - Edit SQL을 클릭하면 에디트 창이 오픈됩니다.
  - Disconnect Database를 클릭하면 해당 디비가 닫힙니다.  삭제는 Connection Dialog에서 가능합니다.
  - ERD를 클릭하면 모든 디비를 ERD로 보거나 테이블 단위로 ERD를 볼수 있는 기능이 있습니다.
  - Create DML은 CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 에디터 창에 표시합니다.
-3. 디비를 더블 클릭하면 메인화면에 에디트 창이 오픈되어 쿼리 등을 실행 할수 있습니다.
+5. 디비를 더블 클릭하면 메인화면에 에디트 창이 오픈되어 쿼리 등을 실행 할수 있습니다.
 
 ## Object Explorer
 Connection Manager에서 디비가 선택되면, Object Explorer의 DB의 Table, View, Indexes 정보등이 표시됩니다. 
