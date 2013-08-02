@@ -1,32 +1,38 @@
-# Tadpole for DB Tools 사용자 가이드
-올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 현재 CUBRID, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, [MongoDB](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-Tutorial(%ED%95%9C%EA%B8%80))를 지원합니다. 
+# Tadpole DB HUB 사용자 가이드
+올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 
+현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, [MongoDB](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-Tutorial(%ED%95%9C%EA%B8%80))를 지원합니다. 
 각 Database는 다음버전으로 테스트 되었습니다.
+ - Amazon RDS : All Support
  - CUBRID : 8.4.x ~
  - Oracle : 10g ~
  - MySQL : 5.4.x ~ 
+ - MariaDB : 5.5.x ~
  - MSSQL : 2000 ~
  - PostgreSQL : 9.1.x ~
  - SQLite : 3.7.2 ~
  - MongoDB : 2.0.5(java driver 2.8.0) ~
-
 본 문서는 RDB 위주로 설명합니다. 
 
 ## 설치
-1. java 1.6.x 이상이 설치 되어 있어야 합니다.
-2. 지원시스템 : 데스크톱(linux, mac, windown), Tomcat 6.x
+1. java 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
+2. 지원시스템 : 데스크톱(Linux, Mac, Windows), Tomcat 6.x
 3. [다운로드](https://code.google.com/p/tadpole-for-db-tools/downloads/list) 받아서 적당한 디렉토리에 압축을 풉니다.
 4. [사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오.](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
 
 ## 시작
 
 ### 독립 실행
-1. tadpole-for-db-tools\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
-2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 리프레쉬 하세요.
+1. TadpoleDBHub1.x.x\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
+2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블 클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 리프레쉬 하세요.
 3. 브라우저를 열고  http://127.0.0.1:10081/tadpole 시작 하세요.
 
 ### Tomcat 실행
-1. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
-2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole/tadpole 시작하세요.
+1. 기존에 올챙이를 실행했던 적이 있다면 apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db 파일을 백업받으세요.
+1.1 apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
+2. TadpoleDBHub1.x.x-tadpole.war의 이름을 tadpole.war로 바꾸세요.
+3. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
+4. 브라우저에서 http://127.0.0.1:8080/tadpole/tadpole 시작하세요.
+ps) 기존 디비의 데이터를 업그레이드 하려면 1에서 백업받은 디비를 놓아두세요.
 
 ## 로그인
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
