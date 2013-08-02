@@ -53,17 +53,17 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 
 ![Tadpole part](https://sites.google.com/site/tadpole10image/_/rsrc/1375451755331/commons/all%20position.png)
 
-1. 툴바 : 신규 디비연결, 저장, 권한설정(메니저, 어드민 권한일 경우), 환경 설정 등을 합니다.
-2. 데이터베이스 목록 : 신규 디비의 등록, 삭제, 사용자 쿼리, erd등을 관리 합니다.
-3. 오브젝트 탐색기기 :  Connection Manager에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
+1. 툴바 : DB 연결, 저장, 권한 설정(관리자, DBA, 어드민 권한의 사용자일 경우 보여짐), 환경 설정 등을 합니다.
+2. 데이터베이스 목록 : 신규 DB의 등록, 삭제, 사용자 공유데이터가 있습니다.
+3. 오브젝트 탐색기기 : 데이터베이스 목록에서 선택된 DB의 Object(Table, View)등의 목록을 보여 줍니다. 
 4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
 
 # 데이터베이스 목록
-연결된 데이터베이스 목록이 있습니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
+연결된 DB목록이 있습니다.  등록된 디비는 모든 그룹원이 공유하여 사용 합니다.  
 
 ## 디비 등록 및 활용
-툴바의 제일 첫번째 버튼을 누르세요. 또는, 데이터베이스를 더블 클릭하세요.
-혹은 디비 선택 -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
+1. 디비등록 : 툴바의 ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) 버튼을 누르세요. 
+2. 디비가 연결되어 있다면 더블클릭하십시오. 
 
 ![connection manager](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041948069/connection-manager/connectijonManager-1.png)
 
