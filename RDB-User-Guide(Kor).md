@@ -32,45 +32,34 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 2. TadpoleDBHub1.x.x-tadpole.war의 이름을 tadpole.war로 바꾸세요.
 3. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
 4. 브라우저에서 http://127.0.0.1:8080/tadpole/tadpole 시작하세요.
-ps) 기존 디비의 데이터를 업그레이드 하려면 1에서 백업받은 위치에 디비파일을 놓아두세요.
+5. 기존 디비의 데이터를 업그레이드 하려면 1에서 백업받은 위치에 디비파일을 놓아두세요.
 
 ## 로그인
-![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
+![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png)
 
-
-
-1. 사용자의 권한은 Administrator, Manager, DBA, User 타입이 있습니다. 처음 기본 유저를 만들어 놓았습니다.
-- Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
+1. 프로그램을 테스트 모드로 동작시키면 다음과 같은 화면이 나타납니다. 
+2. 시스템은 기본 유저를 만들어 놓았습니다.  어드민(adi.tadpole@gmail.com/admin), 관리자(manager.tadpole@gmail.com/manager), 개발자(guest.tadpole@gmail.com/guest)이며 로그인 창에 타이핑하여 로그인 할 수 있습니다. 
+3. 테스트 모드로 동작할 때는 이메일,패스워드를 타이핑 하지 않아도 시스템을 테스트 해 볼수 있도록 버튼을 만들어 놓았습니다.
+메니져 로그인, 개발자 로그인 버튼이 그것입니다. 버튼을 누르면 해당 권한으로 시스템을 사용해 볼 수가 있습니다. 
 
 ### 권한
-1. Admin은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 볼수 있으면 관리 합니다.
-2. Manager로 사용자 그룹을 관리 합니다. Manager는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
-3. User는 실제 사용자 입니다. User는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
-4. 로그인을 하면 Toolbar에 버튼으로 사용자를 정보 및 디비 정보를 조절 할 수 있습니다.(**그룹 혹은 신규 사용자가 등록되면 Manager는 user의 권한을 허용해 주어야 사용가능합니다. **)
-
-![toolbar-1](https://sites.google.com/site/tadpoleimage/home/toolbar-authority.png?attredirects=0)
-
-![authority-1](https://sites.google.com/site/tadpoleimage/_/rsrc/1347823433345/home/user-authority.png?height=207&width=320)
-
-### 신규 유저 등록
-1. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
-
-![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
-
-사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
-신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
+1. 어드민은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 관리 합니다.
+2. 관리자는 사용자 그룹을 관리 합니다. 사용자들과 DB, 리소스등을 공유하면 함께 사용 합니다.  처음 관리자를 만드실때는 프로젝트 그룹
+   처음등록시 어드민의 허락이 필요합니다. DB를 등록 삭제 할 수 있습니다. 사용자는 디비를 등록 할 수 없습니다. 
+3. DBA는 사용자 리스트 디비를 볼 수 있으면, 사용자가 실행 쿼리를 관리할 수 있습니다.
+4. 사용자는 실제 사용자 입니다. 사용자는 특정 그룹에 소속 되어야 하며 관리자의 허락이 필요합니다. 관리자가 등록해 놓은 디비를 사용할 수 있으며, 쿼리등을 다른 사용자와 공유할 수있습니다.
 
 ### 올챙이 전체 화면은 다음과 같습니다.
 
-![Tadpole part](https://sites.google.com/site/tadpoleimage/_/rsrc/1348040599312/home/tadpole%20all%20part.png?height=327&width=400)
+![Tadpole part](https://sites.google.com/site/tadpole10image/_/rsrc/1375451755331/commons/all%20position.png)
 
-1. Toolbar : 프로그램 실행시 디비연결, 저장, 권한설정(메니저, 어드민 권한일 경우), 환경 설정등을 합니다.
-2. Connection Manager : 신규 디비의 등록, 삭제, 사용자 쿼리, erd등을 관리 합니다.
-3. Object Explorer :  Connection Manager에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
+1. 툴바 : 신규 디비연결, 저장, 권한설정(메니저, 어드민 권한일 경우), 환경 설정 등을 합니다.
+2. 데이터베이스 목록 : 신규 디비의 등록, 삭제, 사용자 쿼리, erd등을 관리 합니다.
+3. 오브젝트 탐색기기 :  Connection Manager에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
 4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
 
-# Connection Manager
-Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
+# 데이터베이스 목록
+연결된 데이터베이스 목록이 있습니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
 
 ## 디비 등록 및 활용
 툴바의 제일 첫번째 버튼을 누르세요. 또는, 데이터베이스를 더블 클릭하세요.
@@ -173,3 +162,12 @@ ERD는 Connection Manager에서 디비를 선택하고 툴바의 ERD를 선택�
 2. MongoDB 텝에서는 디폴트 Limit 카운트, Max Count 정보를 설정합니다.
 3. RDB 텝에서는 select 한도 값, page count 값등을 설정합니다.
 4. User 텝에서는 사용자 페스워드를 수정합니다.
+
+
+### 신규 유저 등록
+1. 로그인 화면에서 신규등록 버튼을 클릭하여 주십시오.
+
+![new user](https://sites.google.com/site/tadpole10image/_/rsrc/1375445819128/commons/NewUser-1.png) 
+
+사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
+신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
