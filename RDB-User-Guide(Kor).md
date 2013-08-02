@@ -59,23 +59,30 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
 
 # 데이터베이스 목록
-연결된 DB목록이 있습니다.  등록된 디비는 모든 그룹원이 공유하여 사용 합니다.  
+연결된 DB목록이 있습니다. DB를 관리합니다. 또한 등록된 디비는 모든 그룹원이 공유하여 사용 합니다.  
 
 ## 디비 등록 및 활용
+DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다. 
+
 1. 디비등록 : 툴바의 ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) 버튼을 누르세요. 
 
-![connection dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375456171702/commons/dbConnectDialog.png?height=400&width=339)
+![connection dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375457280529/commons/dbConnectDialog.png?height=400&width=339)
 
-1. 연결하고자 하는 데이터 베이스
-2. 1.에서 선택 된 데이터 베이스 정보
-3. 2.에 연결된 정보의 부가 정보
+1. 연결하고자 하는 DB 목록 입니다.
+2. 올챙이에서 관리 하는 시스템 정보 입니다.
+ - 운영 타입 : 입력하려는 DB의 운영 타입을 입력합니다. 
+ -- Production Server : 운영 DB를 등록합니다.  운영 DB 일경우 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있습니다. 에디터 또한 빨간색 테두리로 표시되어 구별 됩니다.
+ -- Developer Server : 입력하려는 DB가 개발자용 DB입니다.  권한에 상관없이 모든것이 가능합니다.
+ -- Others Server : 입력하려는 DB가 기타 용도 DB이빈다. 권한에 상관없이 모든것이 가능합니다.
+3. 1.에서 선택 된 데이터 베이스 정보 입니다.
+4. 2.에 연결된 정보의 부가 정보 입니다.
  - Readonly Connection : 연결된 디비는 삭제, 수정 조작명령을 할 수 없습니다.  SQL Editor에서 SELECT 명령만 가능한 연결을 합니다.
  - Auto Commit : SQL Editor에서 Auto Commit 형식으로 작동합니다.  즉, INSERT, UPDATE, DELETE 명령이 바로 적용됩니다.
  - Table Filters : 오브젝트 탐색기의 테이블 목록을 필터링 합니다. 즉, 보여주지 않아야 할 테이블 목록을 감출수 있습니다.
  - Profile : SQL Editor에서 사용자 쿼리를 저장 합니다.  저장시에는 쿼리, 총 시간, 성공유무 등을 저장합니다.
  - Show Tables : 오브젝트 탐색기의 테이블 목록을 보여줄지 여부를 설정합니다.  테이블 갯수가 1천개 이상이거나 할때 유묭합니다.
  - SELECT가 아닌SQL 문은 확인 후 실행 : SQL Editor에서 SELECT 문이 아닌 문장을 실행 할때 사용자가 에게 실행 해도 되는 지 묻습니다.
-4. 입력 된 DB를 테스트하, 저장, 취소합니다.
+5. 입력 된 DB를 테스트하, 저장, 취소합니다.
  - Test Connection : 2.에 입력한 정보가 올바른지 DB를 연결해서 결과를 보여 줍니다.
  - 확인 : DB를 등록합니다.
  - 취소 : DB 등록을 취소합니다.
