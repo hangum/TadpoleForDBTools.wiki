@@ -28,16 +28,18 @@
 
 ### Tomcat 실행
 1. 기존에 올챙이를 실행했던 적이 있다면 apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db 파일을 백업받으세요.
-1.1 apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
+apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 2. TadpoleDBHub1.x.x-tadpole.war의 이름을 tadpole.war로 바꾸세요.
 3. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
 4. 브라우저에서 http://127.0.0.1:8080/tadpole/tadpole 시작하세요.
-ps) 기존 디비의 데이터를 업그레이드 하려면 1에서 백업받은 디비를 놓아두세요.
+ps) 기존 디비의 데이터를 업그레이드 하려면 1에서 백업받은 위치에 디비파일을 놓아두세요.
 
 ## 로그인
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
 
-1. 올챙이는 크게 Admin, Manager, User 타입이 있습니다. 처음 디폴트 유저를 만들어 놓았습니다.
+
+
+1. 사용자의 권한은 Administrator, Manager, DBA, User 타입이 있습니다. 처음 기본 유저를 만들어 놓았습니다.
 - Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
 
 ### 권한
