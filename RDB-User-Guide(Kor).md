@@ -10,7 +10,7 @@
  - MSSQL : 2000 ~
  - PostgreSQL : 9.1.x ~
  - SQLite : 3.7.2 ~
- - MongoDB : 2.0.5(java driver 2.8.0) ~
+ - MongoDB : 2.0.5 ~
 본 문서는 RDB 위주로 설명합니다. 
 
 ## 설치
