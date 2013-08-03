@@ -6,7 +6,7 @@
  - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
  - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
  - 도네이션은 Paypal로 해주시면 감사하겠습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
- - 올챙이에 관련문의 : Tadpole(adi.tadpole@gmail.com)
+ - 올챙이에 관련문의 : TADPOLE(adi.tadpole@gmail.com)
 
 현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, MongoDB를 지원합니다. 
 각 Database는 다음버전으로 테스트 되었습니다.
@@ -172,12 +172,13 @@ Table을 선택하고 마우스 오른쪽 버튼을 누르면 다음과 같은 �
 - Table Data Editor :  해당 테이블 직접 수정 화면이 나와 테이블 데이터를 직접 수정할 수 있습니다.
 
 ## SQL Editor
-SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connection Manager에서 디비를 더블 클릭하거나, Object Explorer에서 쿼리 템플릿을 수행하여 실행될 수 있습니다.
+SQL Editor는 사용자가 실제 쿼리문을 실행하는 창입니다.  '데이터베이스 목록'에서 DB를 더블 클릭하거나, '오브젝트 탐색기'에서 테이블을 더블 클릭 하거나, 템플릿을 실행하면 SQL Editor창을 사용할 수 있습니다.
 
-![sqleditor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348118271804/sql-editor/sql%20editor.png?height=450&width=410)
+![sqleditor](https://sites.google.com/site/tadpole10image/_/rsrc/1375548583021/commons/SQLEditor-main.png?height=400&width=309)
 
-1. SQL Toolbar : Query 창에 명령을 내립니다.
-실행결과는 환경 설정 창에서 설정된 기준으로 출력됩니다. 예를 들어 한번 쿼리 결과 로우수의 설정이나 페이지에 표시 하는 로우 수를 설정합니다.
+1. SQL Toolbar : 2.의 Query 창에서 자주 실행하는 명령을 모아 놓았습니다. 
+![SQLEditorToolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375548703667/commons/SQLEditor-Toolbar.png)
+Toolbar는 순서대로 다음과 같은 기능을 가지고 있습니다. 
  - Execute : Query 창의 쿼리를 실행합니다.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
  - Execute ALL : Query 창에 있는 모든 쿼리를 실행하여 SQL결과 창에 표시합니다.
  - Execute Plan : Query 창의 쿼리 실행 플랜을 실행하여 SQL결과 창에 표시합니다.
