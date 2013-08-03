@@ -1,6 +1,6 @@
 # Tadpole DB HUB 사용자 가이드
-작성일 : 2013.08.04
-작성자 : Cho HyunJong(hangum@gmail.com)
+- 작성일 : 2013.08.04
+- 작성자 : Cho HyunJong(hangum@gmail.com)
 
 올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 다양한 DB를 웹브라우저에서 접속하여 사용하고 정보를 공유하거나 제한하여 사용하도록 하는 DB의 허브가 목표 입니다. 
  - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
