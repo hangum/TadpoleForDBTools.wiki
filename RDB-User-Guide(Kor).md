@@ -181,7 +181,7 @@ SQL Editor 창에서 Ctrl + Space(Mac은 Command + Space)를 누르면 테이블
 1. SQL Toolbar : 2.의 Query 창에서 자주 실행하는 명령을 모아 놓았습니다. 
 ![SQLEditorToolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375548703667/commons/SQLEditor-Toolbar.png)
 
-Toolbar는 순서대로 다음과 같은 기능을 가지고 있습니다. 
+1. Toolbar는 순서대로 다음과 같은 기능을 가지고 있습니다. 
  - SQL Editor창이 연결되 DB 정보가 보여집니다.
  - SQL Editor의 쿼리를 실행합니다.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
  - SQL Editor의 쿼리를 모두 실행합니다. 많은 쿼리를 한꺼번에 실행해야 할때 유용합니다.
@@ -196,7 +196,7 @@ Toolbar는 순서대로 다음과 같은 기능을 가지고 있습니다.
 2. Query 창 : DML, DDL문을  적어 쿼리를 실행합니다.
  - 실행 할 쿼리를 적고 마지막에 ;를 적어 줍니다. 만약에 ; 문자가 없을 경우 올챙이는 에디터의 모든 쿼리를 하나로 실행할 것입니다.
  - 에디터는 특정 쿼리에 블럭이 있으면 그것또한 하나로 봅니다.
-3. 단축키 목록은 다음과 같습니다.(Windows, Ubuntu는 Ctrl, Mac은 Command 기준입니다.)
+3. 단축키 목록은 다음과 같습니다.(Windows, Ubuntu는 Ctrl, Mac은 Command 입니다.)
  - 단축키 도움말은 이클립스 처럼 Ctrl + Shift + l 입니다. 
  - Save : Ctrl + S
  - Execute Query : Ctrl + enter
@@ -213,19 +213,19 @@ Toolbar는 순서대로 다음과 같은 기능을 가지고 있습니다.
  - Copy text : Ctrl + C
  - Past text : Ctrl + V
 4. SQL 결과 
- - Result Set : SQL 실행 결과가 표시 됩니다.  실행결과의 컬럼을 더블클릭하면 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 export합니다.
- - Query History : 실행 된 쿼리의 히스토리가 기록 됩니다.  SQL Load 버튼을 클릭하면 실행된 쿼리는 제 실행가능합니다. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
-- Tadpole Message : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
+ - 쿼리 결과 : SQL 실행 결과가 표시 됩니다.  실행결과의 컬럼을 더블클릭하면 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 export합니다.
+ - 실행 한 쿼리 : 실행 된 쿼리의 히스토리가 기록 됩니다.  SQL Load 버튼을 클릭하면 실행된 쿼리는 제 실행가능합니다. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
+- 메시지 : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
 
 ## ERD
-ERD는 Connection Manager에서 디비를 선택하고 툴바의 ERD를 선택하거나 ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), 디비 선택후 마우스 오른쪽 버튼을 눌러서 ![erd-popup](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150869437/dg/erd-popupmenu.png?height=88&width=400) 실행 할 수가 있습니다.
+ERD는 '데이터베이스 목록'에서 디비를 선택하고 툴바의 ERD를 선택하거나 ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), 디비 선택후 마우스 오른쪽 버튼을 눌러서 ![erd-popup](https://sites.google.com/site/tadpole10image/_/rsrc/1375555360165/commons/ConnectionManager-ERD.png?height=242&width=400) 실행 할 수가 있습니다.
 
-1. All Table ERD : 해당 디비의 모든 테이블을 ERD 에디터에 배치합니다.
-2. Create ERD Diagram : 사용자가 원하는 테이블 만 ERD로 배치 할 수 있도록 ERD 에디터가 열립니다.  사용자는 원하는 테이블을 Object Explorer의 Tables에서 마우스로 선택하여 에디터 창으로 끌어 오면 됩니다.
+1. 모든 테이블을 ERD : 해당 DB의 모든 테이블을 ERD 에디터에 배치합니다.
+2. ERD 기본창 생성 : 사용자가 원하는 테이블 만 ERD로 배치 할 수 있도록 ERD 에디터가 열립니다.  사용자는 원하는 테이블을 '오브젝트 탐색기'의 Tables에서 마우스로 선택하여 에디터 창으로 끌어 오면 됩니다.
 
-![erd](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150584512/dg/erd.png?height=367&width=400)
+![erd](https://sites.google.com/site/tadpole10image/_/rsrc/1375555608111/commons/ERD-MAIN.png?height=367&width=400)
 
-테이블 자동 정렬은 에디터 창에서 마우스 오른쪽 버튼을 누르면 팝업이 뜨는데 'Tree Auto Layout' 을 클릭하면 사용자가 좀더 편하게 정렬이 됩니다.
+테이블 자동 정렬은 에디터 창에서 마우스 오른쪽 버튼을 누르면 팝업이 뜨는데 '트리형식으로 자동레이아웃' 을 클릭하면 사용자가 좀더 편하게 정렬이 됩니다.
 
 # 환경설정
 ![preference](https://sites.google.com/site/tadpoleimage/_/rsrc/1348126851235/preference/preference.png?height=344&width=400)
