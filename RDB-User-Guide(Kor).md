@@ -1,6 +1,14 @@
 # Tadpole DB HUB 사용자 가이드
-올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 
-현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, [MongoDB](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-Tutorial(%ED%95%9C%EA%B8%80))를 지원합니다. 
+작성일 : 2013.08.04
+작성자 : Cho HyunJong(hangum@gmail.com)
+
+올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 다양한 DB를 웹브라우저에서 접속하여 사용하고 정보를 공유하거나 제한하여 사용하도록 하는 DB의 허브가 목표 입니다. 
+ - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
+ - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
+ - 도네이션은 Paypal로 해주시면 감사하겠습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
+ - 관련문의 : adi.tadpole@gmail.com
+
+현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, MongoDB를 지원합니다. 
 각 Database는 다음버전으로 테스트 되었습니다.
  - Amazon RDS : aws-java-sdk-1.4.7
  - CUBRID : 8.4.x ~
@@ -13,6 +21,10 @@
  - MongoDB : 2.0.5 ~
 
 본 문서는 RDB 위주로 설명합니다. 
+
+올챙이는 몇가지 사용자 메뉴얼을 준비 되어 있습니다.
+ - MongoDB는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide(KOR))을 참조하세요.
+ - 오픈소스인 올챙이를 확장 개발하려면 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide(kor))을 참조하세요. 
 
 ## 설치
 1. java 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
@@ -159,15 +171,6 @@ Table을 선택하고 마우스 오른쪽 버튼을 누르면 다음과 같은 �
 - View DDL : 선택된 Table의 DDL 문이 SQL Editor에 생성됩니다.
 - Table Data Editor :  해당 테이블 직접 수정 화면이 나와 테이블 데이터를 직접 수정할 수 있습니다.
 
-### Table Data Editor는 다음과 같은 기능을 가지고 있습니다. 
- - 테이블의 primary key가 있는 경우만 수정 가능합니다.
- - where는 테이블을 디비에서 다시 조회합니다.
- - filter는 현재 화면에서 필터링합니다.
- - 데이터 수정은 수정하려는 컬럼을 더블클릭하면 에디트 상태로 변경됩니다.
- - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
-
-![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
-
 ## SQL Editor
 SQL Editor는 사용자가 실제 쿼리를 수행하는 창입니다.  Connection Manager에서 디비를 더블 클릭하거나, Object Explorer에서 쿼리 템플릿을 수행하여 실행될 수 있습니다.
 
@@ -232,3 +235,12 @@ ERD는 Connection Manager에서 디비를 선택하고 툴바의 ERD를 선택�
 
 사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
 신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
+
+### Table Data Editor는 다음과 같은 기능을 가지고 있습니다. 
+ - 테이블의 primary key가 있는 경우만 수정 가능합니다.
+ - where는 테이블을 디비에서 다시 조회합니다.
+ - filter는 현재 화면에서 필터링합니다.
+ - 데이터 수정은 수정하려는 컬럼을 더블클릭하면 에디트 상태로 변경됩니다.
+ - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
+
+![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
