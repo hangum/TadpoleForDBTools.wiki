@@ -6,7 +6,7 @@
  - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
  - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
  - 도네이션은 Paypal로 해주시면 감사하겠습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
- - 관련문의 : adi.tadpole@gmail.com
+ - 올챙이에 관련문의 : Tadpole(adi.tadpole@gmail.com)
 
 현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, MongoDB를 지원합니다. 
 각 Database는 다음버전으로 테스트 되었습니다.
