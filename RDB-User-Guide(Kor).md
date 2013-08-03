@@ -139,15 +139,27 @@ DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시
 ![objectExplorer](https://sites.google.com/site/tadpole10image/_/rsrc/1375544684382/commons/ObjectExplorer.png?height=400&width=195)
 
 다음의 설명은 Tables을 예로 설명하며 다른(Views, Indexes, Procedures..) Object에도 동일하게 적용됩니다.
+
 1. Table 이름등을 검색합니다. 검색하려는 Object 이름을 타이핑 후에 엔터를 치세요.
-2. Table 이름, 설명을 보여줍니다.
+2. Table 이름, 설명을 보여줍니다. Table이름을 클릭하면 3.에 컬럼리스트를 보여 줍니다.
+ - Table 이름을 더블 클릭하면 테이블의 Select 문이 SQL Editor창에 보여줍니다.
 3. 2에서 선택 된 Table의 Column정보를 보여줍니다. 
 
-1. Table이 선택되면 테이블의 컬럼 정보가 표시 됩니다.
-2. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Create를 누르면 Create table문이 자동으로 생성됩니다.
-3. Table을 선택하고 마우스 오른쪽 버튼을 누르면 table Drop할 것인지 선택합니다.
-4. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Select, Insert, Update, Delete 문이 SQL Editor창에 자동으로 생성됩니다.
-5. Table을 더블클릭하면 해당 테이블 직접 수정 화면이 나와 테이블 데이터를 직접 수정할 수 있습니다.
+Table을 선택하고 마우스 오른쪽 버튼을 누르면 다음과 같은 기능이 있습니다. 
+
+![Object Explorer popup](https://sites.google.com/site/tadpole10image/_/rsrc/1375546666057/commons/object-explorer-popup.png)
+
+- Create Table : Template에 있는 테이블 생성 문이 SQL Editor에 생성됩니다.
+- Drop Table : 선택된 Table을 삭제합니다.
+- Refresh Table : Table 목록을 최신으로 갱신합니다.
+- Generate Statement : Select : 선택된 Table의 Select문이 SQL Editor에 생성됩니다.
+- Generate Statement : Insert : 선택된 Table의 Insert문이 SQL Editor에 생성됩니다.
+- Generate Statement : Update : 선택된 Table의 Update문이 SQL Editor에 생성됩니다.
+- Generate Statement : Delete : 선택된 Table의 Delete문이 SQL Editor에 생성됩니다.
+- View DDL : 선택된 Table의 DDL 문이 SQL Editor에 생성됩니다.
+- Table Data Editor :  해당 테이블 직접 수정 화면이 나와 테이블 데이터를 직접 수정할 수 있습니다.
+
+### Table Data Editor는 다음과 같은 기능을 가지고 있습니다. 
  - 테이블의 primary key가 있는 경우만 수정 가능합니다.
  - where는 테이블을 디비에서 다시 조회합니다.
  - filter는 현재 화면에서 필터링합니다.
