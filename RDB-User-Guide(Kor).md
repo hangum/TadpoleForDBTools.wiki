@@ -2,7 +2,7 @@
 올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 
 현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, [MongoDB](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-Tutorial(%ED%95%9C%EA%B8%80))를 지원합니다. 
 각 Database는 다음버전으로 테스트 되었습니다.
- - Amazon RDS : All Support
+ - Amazon RDS : aws-java-sdk-1.4.7
  - CUBRID : 8.4.x ~
  - Oracle : 10g ~
  - MySQL : 5.4.x ~ 
@@ -11,20 +11,22 @@
  - PostgreSQL : 9.1.x ~
  - SQLite : 3.7.2 ~
  - MongoDB : 2.0.5 ~
+
 본 문서는 RDB 위주로 설명합니다. 
 
 ## 설치
 1. java 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
-2. 지원시스템 : 데스크톱(Linux, Mac, Windows), Tomcat 6.x
+2. 지원시스템 : 데스크톱(Linux, Mac, Windows(포함되지 않는 시스템은 요청하세요)), Tomcat 6.x
 3. [다운로드](https://code.google.com/p/tadpole-for-db-tools/downloads/list) 받아서 적당한 디렉토리에 압축을 풉니다.
 4. [사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오.](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
 
 ## 시작
 
 ### 독립 실행
-1. TadpoleDBHub1.x.x\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
+1. TadpoleDBHub-1.x.x\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
 2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블 클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 리프레쉬 하세요.
 3. 브라우저를 열고  http://127.0.0.1:10081/tadpole 시작 하세요.
+ps) 올챙이의 DB는 TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system.db 입니다.  새로운 버전을 설치하시어 백업하시면 됩니다.
 
 ### Tomcat 실행
 1. 기존에 올챙이를 실행했던 적이 있다면 apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db 파일을 백업받으세요.
@@ -71,9 +73,9 @@ DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다.
 1. 연결하고자 하는 DB 목록 입니다.
 2. 올챙이에서 관리 하는 시스템 정보 입니다.
  - 운영 타입 : 입력하려는 DB의 운영 타입을 입력합니다. 
-    - Production Server : 운영 DB를 등록합니다.  운영 DB 일경우 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있습니다. 에디터 또한 빨간색 테두리로 표시되어 구별 됩니다.
-    - Developer Server : 입력하려는 DB가 개발자용 DB입니다.  권한에 상관없이 모든것이 가능합니다.
-    - Others Server : 입력하려는 DB가 기타 용도 DB이빈다. 권한에 상관없이 모든것이 가능합니다.
+ - 운영 타입 -> Production Server : 운영 DB를 등록합니다.  운영 DB 일경우 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있습니다. 에디터 또한 빨간색 테두리로 표시되어 구별 됩니다.
+ - 운영 타입 -> Developer Server : 입력하려는 DB가 개발자용 DB입니다.  권한에 상관없이 모든것이 가능합니다.
+ - 운영 타입 -> Others Server : 입력하려는 DB가 기타 용도 DB이빈다. 권한에 상관없이 모든것이 가능합니다.
  - 그룹 : DB의 그룹을 입력합니다.  입력 하려는 디비를 그룹별로 관리 할 때 유용합니다. 업무명 혹은 디비의 용도에 따른 그룹 이름을 정하고 사용합니다.
  - 이름 : DB가 데이터베이스 탐색기에서 보여질 이름을 입력합니다. 
 3. 1.에서 선택 된 데이터 베이스 정보를 입력합니다.
@@ -89,26 +91,29 @@ DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다.
  - 확인 : DB를 등록합니다.
  - 취소 : DB 등록을 취소합니다.
 
-주의) SQLite 인 경우 Tadpole DB Hub가 설치 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 바랍니다.  
+주의) SQLite 인 경우 Tadpole DB Hub가 설치 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 해야 합니다.  
 
 #### 연결된 DB
-DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 DB가 표시됩니다. 또한, DB의 SQL Editor창이 열립니다.
+DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시됩니다. 또한, DB의 SQL Editor창이 열립니다.
 
 ![connection-2](https://sites.google.com/site/tadpole10image/_/rsrc/1375460036358/commons/DatabaseManagement.png)
 
 1. DB는 'DB아이콘 [D] 등록이름 (개정정보)' 표시 됩니다.  ![DB name tag](https://sites.google.com/site/tadpole10image/_/rsrc/1375460505246/commons/DBNameTag.png)
  - 첫 번째는 DB의 종류입니다.
  - [D]는 Developer Server의 약어입니다. Production Server는 [P]로 표시되면 Others Server는 [O]로 표시됩니다.
- - 등록했던 이름이입니다.
- - 등록했던 DB의 계정 정보입니다. 
-2. DB를 선택하면, '오브젝트 탐색기'에 Object 가 표시됩니다.(ex. Tables, Views, Indexs, Procedures, Functions, Trigger등)
+ - 등록했던 이름 입니다.
+ - 등록했던 DB의 계정 정보입니다. (사용자 권한의 유저는 보이지 않습니다)
+2. DB를 선택하면, '오브젝트 탐색기'에 Object 가 표시됩니다.(예를 들어. 선택된 DB의 Tables, Views, Indexes, Procedures, Functions, Trigger 등을 관리합니다.)
 3. DB를 더블클릭하면 SQL Editor창이 열립니다.
-4. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다. 
- - Edit SQL을 클릭하면 에디트 창이 오픈됩니다.
- - Disconnect Database를 클릭하면 해당 디비가 닫힙니다.  삭제는 Connection Dialog에서 가능합니다.
+4. DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한의 엑션이 표시 됩니다. 
+ - Refresh : '데이터베이스 목록'창을 최신 정보로 갱신합니다.
+ - SQL 쿼리 창 : SQL Editor 창이 열립니다.
+ - Administer -> Session List : DB의 Session List를 보여줍니다. 
+ - Administer -> Delete Database : 
+Disconnect Database를 클릭하면 해당 디비가 닫힙니다.  삭제는 Connection Dialog에서 가능합니다.
  - ERD를 클릭하면 모든 디비를 ERD로 보거나 테이블 단위로 ERD를 볼수 있는 기능이 있습니다.
  - Create DML은 CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 에디터 창에 표시합니다.
-5. 디비를 더블 클릭하면 메인화면에 에디트 창이 오픈되어 쿼리 등을 실행 할수 있습니다.
+
 
 ## Object Explorer
 Connection Manager에서 디비가 선택되면, Object Explorer의 DB의 Table, View, Indexes 정보등이 표시됩니다. 
