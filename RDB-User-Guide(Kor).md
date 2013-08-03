@@ -60,10 +60,29 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 3. 오브젝트 탐색기기 : 데이터베이스 목록에서 선택된 DB의 Object(Table, View)등의 목록을 보여 줍니다. 
 4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
 
-# 데이터베이스 목록
+### 툴바
+사용자가 빠른 명령을 실행 할 수 있도록 자주 사용하는 기능을 모아 놓았습니다. 사용자 툴바는 권한에 따라 기능이 제한 됩니다.
+'관리자'인 경우 모든 기능이 가능하지만, '사용자'의 경우는 DB 생성, 삭제, 프로파일 기능은 사용할 수가 없습니다.
+
+![toolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375543100420/commons/toolbar.png)
+
+위의 이미지는 툴바 전체 기능이며 순서 대로 다음과 같습니다.
+- DB연결 창을 엽니다.
+- SQL Editor 창에 열린 데이터를 저장 합니다.
+- '데이터베이스 목록'창에서 선택된 DB의 SQL Editor창을 엽니다.
+- '데이터베이스 목록'창에서 선택된 DB의 ERD Editor창을 엽니다.
+- '데이터베이스 목록'창에서 선택된 DB의 공유 자원을 삭제 합니다.
+- 사용자, DB 정보를 엽니다.
+- 모든 DB의 Query 정보 히스토리 정보를 엽니다.
+- 환경 정보 창을 엽니다.
+- 버그, 기능개선을 제한 창을 엽니다.(Github 계정이 있어야 합니다)
+- 시스템 정보 창을 엽니다.
+- 종료 버튼입니다.(Tomcat에서 실행하면, 로그 아웃합니다. 독립실행이면 프로그램을 종료합니다.)
+
+### 데이터베이스 목록
 연결된 DB목록이 있습니다. DB를 관리합니다. 또한 등록된 디비는 모든 그룹원이 공유하여 사용 합니다.  
 
-## 디비 등록 및 활용
+#### 디비 등록 및 활용
 DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다. 
 
 #### 디비등록 : 툴바의 ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) 버튼을 누르세요. 
@@ -103,7 +122,7 @@ DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시
  - [D]는 Developer Server의 약어입니다. Production Server는 [P]로 표시되면 Others Server는 [O]로 표시됩니다.
  - 등록했던 이름 입니다.
  - 등록했던 DB의 계정 정보입니다. (사용자 권한의 유저는 보이지 않습니다)
-2. DB를 선택하면, '오브젝트 탐색기'에 Object 가 표시됩니다.(예를 들어. 선택된 DB의 Tables, Views, Indexes, Procedures, Functions, Trigger 등을 관리합니다.)
+2. DB를 선택하면, '오브젝트 탐색기'에 Object(예를 들어. 선택된 DB의 Tables, Views, Indexes, Procedures, Functions, Trigger 등을 관리합니다.)가 표시됩니다.
 3. DB를 더블클릭하면 SQL Editor창이 열립니다.
 4. DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한의 엑션이 표시 됩니다. 
  - Refresh : '데이터베이스 목록'창을 최신 정보로 갱신합니다.
@@ -114,11 +133,15 @@ DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시
  - ERD -> ERD 기본창 생성 : ERD을 그릴 수 있는 창이 생성 됩니다.  사용자는 '오브젝트 탐색기'에서 테이블들을 가져다 놓을수 있습니다.
  - DML 생성 : CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 SQL Editor에 표시합니다.
 
+## 오브젝트 탐색기
+'데이터베이스 목록'에서 DB가 선택되면, Table, View, Indexes, Procedures, Functions, Triggers가 표시됩니다. (DB마다 틀립니다)
 
-## Object Explorer
-Connection Manager에서 디비가 선택되면, Object Explorer의 DB의 Table, View, Indexes 정보등이 표시됩니다. 
+![objectExplorer](https://sites.google.com/site/tadpole10image/_/rsrc/1375544684382/commons/ObjectExplorer.png?height=400&width=195)
 
-![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
+다음의 설명은 Tables을 예로 설명하며 다른(Views, Indexes, Procedures..) Object에도 동일하게 적용됩니다.
+1. Table 이름등을 검색합니다. 검색하려는 Object 이름을 타이핑 후에 엔터를 치세요.
+2. Table 이름, 설명을 보여줍니다.
+3. 2에서 선택 된 Table의 Column정보를 보여줍니다. 
 
 1. Table이 선택되면 테이블의 컬럼 정보가 표시 됩니다.
 2. Table을 선택하고 마우스 오른쪽 버튼을 누르면 Create를 누르면 Create table문이 자동으로 생성됩니다.
