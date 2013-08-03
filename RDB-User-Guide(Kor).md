@@ -173,40 +173,49 @@ Table을 선택하고 마우스 오른쪽 버튼을 누르면 다음과 같은 �
 
 ## SQL Editor
 SQL Editor는 사용자가 실제 쿼리문을 실행하는 창입니다.  '데이터베이스 목록'에서 DB를 더블 클릭하거나, '오브젝트 탐색기'에서 테이블을 더블 클릭 하거나, 템플릿을 실행하면 SQL Editor창을 사용할 수 있습니다.
+SQL Editor 창에서는 Query를 구분하는 단위는 ;입니다. Procedure를 생성하면 ;가 여러개 생성되어 규칙에 위배 되는데, 이런 경우는 마우스로 블럭을 지정하여 실행 합니다.
+SQL Editor 창에서 Ctrl + Space(Mac은 Command + Space)를 누르면 테이블 목록이 나옵니다.
 
 ![sqleditor](https://sites.google.com/site/tadpole10image/_/rsrc/1375548583021/commons/SQLEditor-main.png?height=400&width=309)
 
 1. SQL Toolbar : 2.의 Query 창에서 자주 실행하는 명령을 모아 놓았습니다. 
 ![SQLEditorToolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375548703667/commons/SQLEditor-Toolbar.png)
+
 Toolbar는 순서대로 다음과 같은 기능을 가지고 있습니다. 
- - Execute : Query 창의 쿼리를 실행합니다.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
- - Execute ALL : Query 창에 있는 모든 쿼리를 실행하여 SQL결과 창에 표시합니다.
+ - SQL Editor창이 연결되 DB 정보가 보여집니다.
+ - SQL Editor의 쿼리를 실행합니다.  Query창에 블럭이 되어 있다면 블럭된 쿼리를 실행하여 SQL결과 창에 표시합니다.
+ - SQL Editor의 쿼리를 모두 실행합니다. 많은 쿼리를 한꺼번에 실행해야 할때 유용합니다.
  - Execute Plan : Query 창의 쿼리 실행 플랜을 실행하여 SQL결과 창에 표시합니다.
  - Format SQL : SQL 쿼리를 사용자가 보기 좋게 정렬합니다.
  - SQL to Application : 사용자 쿼리를 Java또는 PHP 문법으로 변화 합니다.
  - Download SQL : SQL 창의 쿼리를 로컬 파일로 다운로드 합니다.
+ - Auto Commit : DDL문을 Auto Commit 모드로 실행합니다. 
+ - Commit : AutoCommit을 실행 했던 이후의 쿼리를 DB에 반영합니다.
+ - Rollback : AutoCommit을 실행 했던 이후의 쿼리를 취소 합니다. 
+ - 에디터 창의 도움말 을 보여줍니다. 
 2. Query 창 : DML, DDL문을  적어 쿼리를 실행합니다.
- - 쿼리는 ;또는, 마우스로 드레그 하거나 하여 블럭을 설정하면 하나의 쿼리로 설정됩니다.
-3. SQL 결과 
+ - 실행 할 쿼리를 적고 마지막에 ;를 적어 줍니다. 만약에 ; 문자가 없을 경우 올챙이는 에디터의 모든 쿼리를 하나로 실행할 것입니다.
+ - 에디터는 특정 쿼리에 블럭이 있으면 그것또한 하나로 봅니다.
+3. 단축키 목록은 다음과 같습니다.(Windows, Ubuntu는 Ctrl, Mac은 Command 기준입니다.)
+ - 단축키 도움말은 이클립스 처럼 Ctrl + Shift + l 입니다. 
+ - Save : Ctrl + S
+ - Execute Query : Ctrl + enter
+ - Execute Query : F5
+ - Execute Plan : Ctrl + E
+ - Query Format : Ctrl + Shift + F
+ - Query History: Ctrl + H
+ - To Lower case: Ctrl + Shift + Y
+ - To Upper case: Ctrl + Shift + X
+ - Shortcut Help: Ctrl + Shift + L
+ - Clear page : F7
+ - Select All : Ctrl + A
+ - Go to Line : Ctrl + L
+ - Copy text : Ctrl + C
+ - Past text : Ctrl + V
+4. SQL 결과 
  - Result Set : SQL 실행 결과가 표시 됩니다.  실행결과의 컬럼을 더블클릭하면 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 export합니다.
  - Query History : 실행 된 쿼리의 히스토리가 기록 됩니다.  SQL Load 버튼을 클릭하면 실행된 쿼리는 제 실행가능합니다. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
 - Tadpole Message : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
-4. 단축키 목록은 다음과 같습니다.
- - 단축키 도움말은 이클립스 처럼 Ctrl + Shift + l 이구요. 창은 esc 키를 누르면 닫아지구요.
- - Save, Ctrl + S
- - Execute Query, Ctrl + enter
- - Execute Query, F5
- - Execute Plan, Ctrl + E
- - Query Format, Ctrl + Shift + F
- - Query History, Ctrl + H
- - To Lower case, Ctrl + Shift + Y
- - To Upper case, Ctrl + Shift + X
- - Shortcut Help, Ctrl + Shift + L
- - Clear page, F7
- - Select All, Ctrl + A
- - Go to Line, Ctrl + L
- - Copy text, Ctrl + C
- - Past text, Ctrl + V
 
 ## ERD
 ERD는 Connection Manager에서 디비를 선택하고 툴바의 ERD를 선택하거나 ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), 디비 선택후 마우스 오른쪽 버튼을 눌러서 ![erd-popup](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150869437/dg/erd-popupmenu.png?height=88&width=400) 실행 할 수가 있습니다.
