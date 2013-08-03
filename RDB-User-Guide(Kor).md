@@ -109,10 +109,10 @@ DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시
  - Refresh : '데이터베이스 목록'창을 최신 정보로 갱신합니다.
  - SQL 쿼리 창 : SQL Editor 창이 열립니다.
  - Administer -> Session List : DB의 Session List를 보여줍니다. 
- - Administer -> Delete Database : 
-Disconnect Database를 클릭하면 해당 디비가 닫힙니다.  삭제는 Connection Dialog에서 가능합니다.
- - ERD를 클릭하면 모든 디비를 ERD로 보거나 테이블 단위로 ERD를 볼수 있는 기능이 있습니다.
- - Create DML은 CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 에디터 창에 표시합니다.
+ - Administer -> Delete Database : DB를 삭제합니다. 모든 사용자의 DB가 삭제되니 신중하게 선택해야 합니다.
+ - ERD -> 모든 테이블 ERD : DB의 모든 테이블의 관계를 보여줍니다.
+ - ERD -> ERD 기본창 생성 : ERD을 그릴 수 있는 창이 생성 됩니다.  사용자는 '오브젝트 탐색기'에서 테이블들을 가져다 놓을수 있습니다.
+ - DML 생성 : CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 SQL Editor에 표시합니다.
 
 
 ## Object Explorer
