@@ -67,7 +67,7 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 
 ### 올챙이 전체 화면은 다음과 같습니다.
 
-![Tadpole part](https://sites.google.com/site/tadpole10image/_/rsrc/1375451755331/commons/all%20position.png?height=306&width=400))
+![Tadpole part](https://sites.google.com/site/tadpole10image/_/rsrc/1375451755331/commons/all%20position.png?height=406&width=500))
 
 1. 툴바 : DB 연결, 저장, 권한 설정(관리자, DBA, 어드민 권한의 사용자일 경우 보여짐), 환경 설정 등을 합니다.
 2. 데이터베이스 목록 : 신규 DB의 등록, 삭제, 사용자 공유데이터가 있습니다.
@@ -225,9 +225,12 @@ SQL Editor 창에서 Ctrl + Space(Mac은 Command + Space)를 누르면 테이블
  - 테이블 목록 보기 : Ctrl + Space
  - 커서가 위치한 라인 지우기 : Ctrl + D
 4. SQL 결과 
- - 쿼리 결과 : SQL 실행 결과가 표시 됩니다.  결과 테이블의 컬럼을 더블 클릭하면 해당 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 로컬 파일로 떨어 트립니다.
- - 실행 한 쿼리 : 실행 된 쿼리의 히스토리가 기록 됩니다.  SQL Load 버튼을 클릭하면 실행된 쿼리는 제 실행가능합니다. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
-- 메시지 : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
+ - 쿼리 결과 : SQL 실행 결과가 표시 됩니다.  결과 테이블의 컬럼을 더블 클릭하면 해당 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 로컬 파일로 떨어 트립니다. 아래 그림에서보면 city=r이라고 검색하면 city컬럼에 r이라고 들어간 모든 항목을 검색합니다. 컬럼명을 입력하지 않으면 전체 컬럼을 검색합니다.
+ ![QueryResult](https://sites.google.com/site/tadpole10image/_/rsrc/1375600696861/commons/QueryResult.png?height=105&width=400)
+ - 실행 한 쿼리 : 현재 창에서 실행 된 쿼리와 쿼리 결과 정보가 표시 됩니다. SQL 불러오기를 클릭하거나, 쿼리를 더블 클릭하면 쿼리가 SQL Editor에 들어 갑니다. '자세하게 보기'는 쿼리를 다이얼로그화면에 보여줍니다. '내보내기'는 실행한 쿼리 데이터를 로컬 파일로 저장할 수 있습니다. '지우기'는 쿼리 데이터를 지웁니다. 'Refresh'버튼은 이전에 쿼리를 실행 한 모든 쿼리에 대해 검색하고 가져옵니다.
+![ResultQueryHistory](https://sites.google.com/site/tadpole10image/_/rsrc/1375600924073/commons/ResultQueryHistory.png?height=105&width=400)
+- 메시지 : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다. 데이터를 내보내거나 더블클릭하면 자세한 항목을 볼 수 있습니다.
+![result-message](https://sites.google.com/site/tadpole10image/_/rsrc/1375601268370/commons/ResultMessage.png?height=104&width=400)
 
 ## ERD
 ERD는 '데이터베이스 목록'에서 디비를 선택하고 툴바의 ERD를 선택하거나 ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), 디비 선택후 마우스 오른쪽 버튼을 눌러서 ![erd-popup](https://sites.google.com/site/tadpole10image/_/rsrc/1375555360165/commons/ConnectionManager-ERD.png?height=242&width=400) 실행 할 수가 있습니다.
@@ -253,7 +256,7 @@ ERD는 '데이터베이스 목록'에서 디비를 선택하고 툴바의 ERD를
 ### 신규 유저 등록
 1. 로그인 화면에서 신규등록 버튼을 클릭하여 주십시오.
 
-![new user](https://sites.google.com/site/tadpole10image/_/rsrc/1375445819128/commons/NewUser-1.png) 
+![new user](https://sites.google.com/site/tadpole10image/_/rsrc/1375445819128/commons/NewUser-1.png?height=152&width=400) 
 
 사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
 신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
@@ -269,14 +272,18 @@ ERD는 '데이터베이스 목록'에서 디비를 선택하고 툴바의 ERD를
 
 ### Procedure 실행 창
 - **Oracle, MariaDB, MySQL, MSSQL**은 Procedure를 실행할 수 있습니다.
+
 ![procedure-info-view](https://sites.google.com/site/tadpole10image/_/rsrc/1375599325487/commons/Procedure_info.png?height=400&width=313)
+
 - Procedure는 파란색 아이콘이 나오면 정상이며, 노란색 아이콘은 비 정상적인 상태 입니다.
 - 더블클릭을 누르거나 파업 창 'Execute Procedure'를 누르면 실행 창이 나옵니다.
 ![procedure-execute-dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375599349237/commons/Procedure-execute-dialog.png?height=266&width=400)
 
 ### Session List
 - **MariaDB, MySQL**은 Session List를 볼수 있습니다.
+
 ![session-list](https://sites.google.com/site/tadpole10image/_/rsrc/1375599995606/commons/SessionList.png?height=306&width=400)
+
 Session List는 DB에서 실행 중인 Session 목록이 나옵니다. 장시간 실행 중인 쿼리나 비정상적인 쿼리를 종료 할수 있습니다.
 1. Session List에서 실행할수 있는 기능을 모아 놓았습니다.
 2. 현재실행 중인 쿼리 목록 입니다. 
