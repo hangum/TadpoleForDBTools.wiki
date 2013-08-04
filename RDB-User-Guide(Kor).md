@@ -295,3 +295,15 @@ Session List는 DB에서 실행 중인 Session 목록이 나옵니다. 장시간
 1. Session List에서 실행할수 있는 기능을 모아 놓았습니다.
 2. 현재실행 중인 쿼리 목록 입니다. 
 3. 2.번의 쿼리를 선택하면, 어떤 쿼리가 실행 중인지 디테일한 쿼리가 보여집니다.
+
+### User Management
+ 그룹에 사용자 리스트와, DB 리스트를 관리 합니다. 이 화면에서는 사용자를 추가하거나, 중지 할 수 있습니다.  혹은, 사용자가 실행 했던 쿼리화면을 열수 있습니다. 이 기능은 관리자, DBA만 사용 할 수 있습니다.
+ 
+![UserManagement](https://sites.google.com/site/tadpole10image/_/rsrc/1375620010695/commons/userManagement.png?height=297&width=400)
+
+전체 사용자 리스트가 나옵니다.  사용자를 더블클릭하면 'Executed SQL Management' 화면이 나옵니다.  이 화면은 사용자가 실행했던 쿼리를 실행할 수 있습니다. 
+
+### Executed SQL Management
+ 사용자가 과거에 실행했던 쿼리를 검색할 수 있습니다. 쿼리가 검색 되어 더블클릭하면 SQL Editor에 쿼리가 붙어 테스트해 볼 수 있습니다.
+
+![ExecutedSQLManagement](https://sites.google.com/site/tadpole10image/_/rsrc/1375621676333/commons/ExecutedSQLManagement.png?height=297&width=400)
