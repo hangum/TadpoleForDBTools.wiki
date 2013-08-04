@@ -38,6 +38,7 @@
 1. TadpoleDBHub-1.x.x\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
 2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블 클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 리프레쉬 하세요.
 3. 브라우저를 열고  http://127.0.0.1:10081/tadpole 시작 하세요.
+
 ps) 올챙이의 DB는 TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system.db 입니다.  새로운 버전을 설치하시어 백업하시면 됩니다.
 
 ### Tomcat 실행
@@ -46,7 +47,7 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 2. TadpoleDBHub1.x.x-tadpole.war의 이름을 tadpole.war로 바꾸세요.
 3. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
 4. 브라우저에서 http://127.0.0.1:8080/tadpole/tadpole 시작하세요.
-5. 기존 디비의 데이터를 업그레이드 하려면 1에서 백업받은 위치에 디비파일을 놓아두세요.
+5. 기존 디비의 데이터를 업그레이드 하려면 1.에서 백업받은 위치에 디비파일을 놓아두세요.
 
 ## 로그인
 ![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png?height=152&width=400)
@@ -55,6 +56,7 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 2. 시스템은 기본 유저를 만들어 놓았습니다.  어드민(adi.tadpole@gmail.com/admin), 관리자(manager.tadpole@gmail.com/manager), 개발자(guest.tadpole@gmail.com/guest)이며 로그인 창에 타이핑하여 로그인 할 수 있습니다. 
 3. 테스트 모드로 동작할 때는 이메일,패스워드를 타이핑 하지 않아도 시스템을 테스트 해 볼수 있도록 버튼을 만들어 놓았습니다.
 메니져 로그인, 개발자 로그인 버튼이 그것입니다. 버튼을 누르면 해당 권한으로 시스템을 사용해 볼 수가 있습니다. 
+4. 신규등록은 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%EC%8B%A0%EA%B7%9C-%EC%9C%A0%EC%A0%80-%EB%93%B1%EB%A1%9D)을 참고하세요.
 
 ### 권한
 1. 어드민은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 관리 합니다.
@@ -67,10 +69,10 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 
 ![Tadpole part](https://sites.google.com/site/tadpole10image/_/rsrc/1375451755331/commons/all%20position.png?height=406&width=500))
 
-1. 툴바 : DB 연결, 저장, 권한 설정(관리자, DBA, 어드민 권한의 사용자일 경우 보여짐), 환경 설정 등을 합니다.
-2. 데이터베이스 목록 : 신규 DB의 등록, 삭제, 사용자 공유데이터가 있습니다.
-3. 오브젝트 탐색기기 : 데이터베이스 목록에서 선택된 DB의 Object(Table, View)등의 목록을 보여 줍니다. 
-4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
+1. [툴바](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%ED%88%B4%EB%B0%94) : DB 연결, 저장, 권한 설정(관리자, DBA, 어드민 권한의 사용자일 경우 보여짐), 환경 설정 등을 합니다.
+2. [데이터베이스 목록](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%AA%A9%EB%A1%9D) : 신규 DB의 등록, 삭제, 사용자 공유데이터가 있습니다.
+3. [오브젝트 탐색기기](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%EC%98%A4%EB%B8%8C%EC%A0%9D%ED%8A%B8-%ED%83%90%EC%83%89%EA%B8%B0) : 데이터베이스 목록에서 선택된 DB의 Object(Table, View)등의 목록을 보여 줍니다. 
+4. [메인화면](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#sql-editor) : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
 
 ### 툴바
 사용자가 빠른 명령을 실행 할 수 있도록 자주 사용하는 기능을 모아 놓았습니다. 사용자 툴바는 권한에 따라 기능이 제한 됩니다.
@@ -225,7 +227,7 @@ SQL Editor 창에서 Ctrl + Space(Mac은 Command + Space)를 누르면 테이블
 4. SQL 결과 
  - 쿼리 결과 : SQL 실행 결과가 표시 됩니다.  결과 테이블의 컬럼을 더블 클릭하면 해당 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 로컬 파일로 떨어 트립니다. 아래 그림에서보면 city=r이라고 검색하면 city컬럼에 r이라고 들어간 모든 항목을 검색합니다. 컬럼명을 입력하지 않으면 전체 컬럼을 검색합니다.
  ![QueryResult](https://sites.google.com/site/tadpole10image/_/rsrc/1375600696861/commons/QueryResult.png?height=105&width=400)
- - 실행 한 쿼리 : 현재 창에서 실행 된 쿼리와 쿼리 결과 정보가 표시 됩니다. SQL 불러오기를 클릭하거나, 쿼리를 더블 클릭하면 쿼리가 SQL Editor에 들어 갑니다. '자세하게 보기'는 쿼리를 다이얼로그화면에 보여줍니다. '내보내기'는 실행한 쿼리 데이터를 로컬 파일로 저장할 수 있습니다. '지우기'는 쿼리 데이터를 지웁니다. 'Refresh'버튼은 이전에 쿼리를 실행 한 모든 쿼리에 대해 검색하고 가져옵니다.
+ - 실행 한 쿼리 : 현재 창에서 실행 된 쿼리와 쿼리 결과 정보가 표시 됩니다. SQL 불러오기를 클릭하거나, 쿼리를 더블 클릭하면 쿼리가 SQL Editor에 들어 갑니다. '자세하게 보기'는 쿼리를 다이얼로그화면에 보여줍니다. '내보내기'는 실행한 쿼리 데이터를 로컬 파일로 저장할 수 있습니다. '지우기'는 쿼리 데이터를 지웁니다. 'Refresh'버튼은 이전에 쿼리를 실행 한 모든 쿼리에 대해 검색하고 가져옵니다. 
 ![ResultQueryHistory](https://sites.google.com/site/tadpole10image/_/rsrc/1375600924073/commons/ResultQueryHistory.png?height=105&width=400)
 - 메시지 : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다. 데이터를 내보내거나 더블클릭하면 자세한 항목을 볼 수 있습니다.
 ![result-message](https://sites.google.com/site/tadpole10image/_/rsrc/1375601268370/commons/ResultMessage.png?height=104&width=400)
