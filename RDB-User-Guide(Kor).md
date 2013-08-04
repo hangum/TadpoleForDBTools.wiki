@@ -1,11 +1,9 @@
 # Tadpole DB HUB 사용자 가이드
-- 작성일 : 2013.08.04
-- 작성자 : Cho HyunJong(hangum@gmail.com)
 
-올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 다양한 DB를 웹브라우저에서 접속하여 사용하고 정보를 공유하거나 제한하여 사용하도록 하는 DB의 허브가 목표 입니다. 
+올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 다양한 DB를 웹브라우저에서 접속하여 사용하고 정보를 공유하거나 제한하여 사용하도록 합니다.  올챙이의 최종 목표는 DB의 HUB 입니다. 
  - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
  - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
- - 도네이션은 Paypal로 해주시면 감사하겠습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
+ - 기부는 Paypal로 받고 있습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
  - 올챙이에 관련문의 : TADPOLE(adi.tadpole@gmail.com)
 
 현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, MongoDB를 지원합니다. 
@@ -28,7 +26,8 @@
 
 ## 설치
 1. java 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
-2. 지원시스템 : 데스크톱(Linux, Mac, Windows(포함되지 않는 시스템은 요청하세요)), Tomcat 6.x
+2. 지원시스템 : 데스크톱(Linux, Mac, Windows), Tomcat 6.x
+ - 자신의 시스템이 보이지 않는다면 어드민(adi.tadpole@gmail.com)에 문의 하여 주십시오.
 3. [다운로드](https://code.google.com/p/tadpole-for-db-tools/downloads/list) 받아서 적당한 디렉토리에 압축을 풉니다.
 4. [사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오.](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
 
@@ -119,7 +118,7 @@ DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다.
  - SELECT가 아닌SQL 문은 확인 후 실행 : SQL Editor에서 SELECT 문이 아닌 문장을 실행 할때 사용자가 에게 실행 해도 되는 지 묻습니다.
 5. 입력 된 DB를 테스트하, 저장, 취소합니다.
  - Test Connection : 2.에 입력한 정보가 올바른지 DB를 연결해서 결과를 보여 줍니다.
- - 확인 : DB를 등록합니다.
+ - 확인 : DB를 등록 합니다.
  - 취소 : DB 등록을 취소합니다.
 
 주의) SQLite 인 경우 Tadpole DB Hub가 설치 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 해야 합니다.  
@@ -135,7 +134,7 @@ DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시
  - 등록했던 이름 입니다.
  - 등록했던 DB의 계정 정보입니다. (사용자 권한의 유저는 보이지 않습니다)
 2. DB를 선택하면, '오브젝트 탐색기'에 Object(예를 들어. 선택된 DB의 Tables, Views, Indexes, Procedures, Functions, Trigger 등을 관리합니다.)가 표시됩니다.
-3. DB를 더블클릭하면 SQL Editor창이 열립니다.
+3. DB를 더블 클릭하면 SQL Editor창이 열립니다.
 4. DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한의 엑션이 표시 됩니다. 
  - Refresh : '데이터베이스 목록'창을 최신 정보로 갱신합니다.
  - SQL 쿼리 창 : SQL Editor 창이 열립니다.
@@ -194,26 +193,29 @@ SQL Editor 창에서 Ctrl + Space(Mac은 Command + Space)를 누르면 테이블
  - Rollback : AutoCommit을 실행 했던 이후의 쿼리를 취소 합니다. 
  - 에디터 창의 도움말 을 보여줍니다. 
 2. Query 창 : DML, DDL문을  적어 쿼리를 실행합니다.
- - 실행 할 쿼리를 적고 마지막에 ;를 적어 줍니다. 만약에 ; 문자가 없을 경우 올챙이는 에디터의 모든 쿼리를 하나로 실행할 것입니다.
- - 에디터는 특정 쿼리에 블럭이 있으면 그것또한 하나로 봅니다.
-3. 단축키 목록은 다음과 같습니다.(Windows, Ubuntu는 Ctrl, Mac은 Command 입니다.)
+ - 실행 할 쿼리를 적고 마지막에 ;를 적어 줍니다. 만약에 ; 문자가 없을 경우 올챙이는 ;문자를 만나거나 ;문자가 없다면, 에디터의 모든 쿼리를 하나로 실행할 것입니다.
+ - 에디터에 블럭으로 선택하고 실행 하면, 올챙이는 블럭의 시작부터 종료까지 하나의 쿼리로 실행합니다. 이것은 Procedure 생성 같은 경우에 유용하게 적용됩니다. 또는, 쿼리 중간에 있는 부분 쿼리를 수행할때도 유용합니다.
+![SQLEditor blockquery](https://sites.google.com/site/tadpole10image/_/rsrc/1375587994577/commons/SQLEditor-Block-query.png)
+3. SQL Editor에서 지원되는 단축키는 다음과 같습니다.
+ - **Windows, Linux 계열은 Ctrl키, Mac은 Command키 입니다.(아래 단축키는 편의상 원도우 기준으로 설명합니다.)**
  - 단축키 도움말은 이클립스 처럼 Ctrl + Shift + l 입니다. 
- - Save : Ctrl + S
- - Execute Query : Ctrl + enter
- - Execute Query : F5
- - Execute Plan : Ctrl + E
- - Query Format : Ctrl + Shift + F
- - Query History: Ctrl + H
- - To Lower case: Ctrl + Shift + Y
- - To Upper case: Ctrl + Shift + X
- - Shortcut Help: Ctrl + Shift + L
- - Clear page : F7
- - Select All : Ctrl + A
- - Go to Line : Ctrl + L
- - Copy text : Ctrl + C
- - Past text : Ctrl + V
+ - 저장 : Ctrl + S
+ - 쿼리실행 : Ctrl + enter, F5
+ - 실행플랜 : Ctrl + E
+ - 쿼리 정렬 : Ctrl + Shift + F
+ - 실행한 쿼리창 이동: Ctrl + H
+ - 블럭 지정한 부분을 소문자로 변환 : Ctrl + Shift + Y
+ - 블럭 지정한 부분을 대문자로 변환 : Ctrl + Shift + X
+ - 단축키 도움말 창 보기      : Ctrl + Shift + L
+ - 에디터의 모든 내용 지우기   : F7
+ - 에디터의 모든 내용 선택    : Ctrl + A
+ - 에디터의 특정 라인으로 이동 : Ctrl + L
+ - 블럭 지정한 부분을 복사 : Ctrl + C
+ - Ctrl + C했던 부분을 붙여넣기 : Ctrl + V
+ - 테이블 목록 보기 : Ctrl + Space
+ - 커서가 위치한 라인 지우기 : Ctrl + D
 4. SQL 결과 
- - 쿼리 결과 : SQL 실행 결과가 표시 됩니다.  실행결과의 컬럼을 더블클릭하면 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 export합니다.
+ - 쿼리 결과 : SQL 실행 결과가 표시 됩니다.  결과 테이블의 컬럼을 더블 클릭하면 해당 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 로컬 파일로 떨어 트립니다.
  - 실행 한 쿼리 : 실행 된 쿼리의 히스토리가 기록 됩니다.  SQL Load 버튼을 클릭하면 실행된 쿼리는 제 실행가능합니다. Export Recall Data를 클릭하면 히스토리 데이터를 로컬 파일로 저장할 수 있습니다.
 - 메시지 : 쿼리 실행 중에 오류가 나면 이 창에 표시가 됩니다.
 
@@ -254,3 +256,7 @@ ERD는 '데이터베이스 목록'에서 디비를 선택하고 툴바의 ERD를
  - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
 
 ![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
+
+--------------------
+- 작성일 : 2013.08.04
+- 작성자 : Cho HyunJong(hangum@gmail.com)
