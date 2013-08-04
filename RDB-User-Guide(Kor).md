@@ -258,8 +258,14 @@ ERD는 '데이터베이스 목록'에서 디비를 선택하고 툴바의 ERD를
 
 ![new user](https://sites.google.com/site/tadpole10image/_/rsrc/1375445819128/commons/NewUser-1.png?height=152&width=400) 
 
-사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
-신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
+![AddUser](https://sites.google.com/site/tadpole10image/_/rsrc/1375616450033/commons/AddUser.png?height=267&width=400)
+
+사용자는 특정 그룹에 속해 있어야 합니다.  
+ - 유저타입 : 메니져 : 사용자 그룹을 생성 합니다. 생성자가 메니져 권한을 갖게됩니다. 메니져는 DB, 사용자의 추가, 삭제를 할 수 있습니다. 추간 될 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.  메니져는 어드민의 허락이 있어야 시스템 사용이 가능합니다.(시스템이 test 모드일 경우 자동 허락 됩니다)
+ - 유저타입 : DBA : 그룹의 DBA 사용자 입니다. DBA는 DB의 생성 삭제 이외의 모든 기능을 할 수 있습니다.
+ - 유저타입 : 유저 : 일반 사용자를 등록합니다. 사용자는 일부 기능 제약이 있습니다. 
+
+모든 사용자는 자신의 윗 사용자의 허락이 있어야 정상 사용가능합니다.
 
 ### Table Data Editor는 다음과 같은 기능을 가지고 있습니다. 
  - 테이블의 primary key가 있는 경우만 수정 가능합니다.
@@ -285,6 +291,7 @@ ERD는 '데이터베이스 목록'에서 디비를 선택하고 툴바의 ERD를
 ![session-list](https://sites.google.com/site/tadpole10image/_/rsrc/1375599995606/commons/SessionList.png?height=306&width=400)
 
 Session List는 DB에서 실행 중인 Session 목록이 나옵니다. 장시간 실행 중인 쿼리나 비정상적인 쿼리를 종료 할수 있습니다.
+
 1. Session List에서 실행할수 있는 기능을 모아 놓았습니다.
 2. 현재실행 중인 쿼리 목록 입니다. 
 3. 2.번의 쿼리를 선택하면, 어떤 쿼리가 실행 중인지 디테일한 쿼리가 보여집니다.
