@@ -51,7 +51,7 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 5. 기존 디비의 데이터를 업그레이드 하려면 1에서 백업받은 위치에 디비파일을 놓아두세요.
 
 ## 로그인
-![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png)
+![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png?height=152&width=400)
 
 1. 프로그램을 테스트 모드로 동작시키면 다음과 같은 화면이 나타납니다. 
 2. 시스템은 기본 유저를 만들어 놓았습니다.  어드민(adi.tadpole@gmail.com/admin), 관리자(manager.tadpole@gmail.com/manager), 개발자(guest.tadpole@gmail.com/guest)이며 로그인 창에 타이핑하여 로그인 할 수 있습니다. 
@@ -67,7 +67,7 @@ apache-tomcat-6.x.x/work의 디렉토리르 삭제하세요.
 
 ### 올챙이 전체 화면은 다음과 같습니다.
 
-![Tadpole part](https://sites.google.com/site/tadpole10image/_/rsrc/1375451755331/commons/all%20position.png)
+![Tadpole part](https://sites.google.com/site/tadpole10image/_/rsrc/1375451755331/commons/all%20position.png?height=306&width=400))
 
 1. 툴바 : DB 연결, 저장, 권한 설정(관리자, DBA, 어드민 권한의 사용자일 경우 보여짐), 환경 설정 등을 합니다.
 2. 데이터베이스 목록 : 신규 DB의 등록, 삭제, 사용자 공유데이터가 있습니다.
@@ -154,18 +154,25 @@ DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시
 
 다음의 설명은 Tables을 예로 설명하며 다른(Views, Indexes, Procedures..) Object에도 동일하게 적용됩니다.
 
-1. Table 이름등을 검색합니다. 검색하려는 Object 이름을 타이핑 후에 엔터를 치세요.
+1. Table 이름을 검색합니다. 
+ - 검색하려는 Object 이름을 타이핑 후에 엔터를 치면 검색합니다. 
+ - 대소문자 구분하지 않고 검색합니다.
 2. Table 이름, 설명을 보여줍니다. Table이름을 클릭하면 3.에 컬럼리스트를 보여 줍니다.
  - Table 이름을 더블 클릭하면 테이블의 Select 문이 SQL Editor창에 보여줍니다.
+ - Table 이름에 마우스를 대고 있으면 코멘트가 툴팁으로 표시 됩니다.
+ - Oracle, MSSQL DB는 Comment를 수정 하실수 있습니다.
 3. 2에서 선택 된 Table의 Column정보를 보여줍니다. 
+ - Oracle, MSSQL DB는 Comment를 수정 하실수 있습니다.
+4. Procedure는 Procedure 실행 버튼이 존재 합니다. [다음]
 
-Table을 선택하고 마우스 오른쪽 버튼을 누르면 다음과 같은 기능이 있습니다. 
+Table을 선택하고 마우스 오른쪽 버튼을 누르면 다음과 같은 기능이 있습니다. (사용자의 권한에 따라 사용할 수 있는 동작이 틀려집니다)
 
 ![Object Explorer popup](https://sites.google.com/site/tadpole10image/_/rsrc/1375546666057/commons/object-explorer-popup.png)
 
 - Create Table : Template에 있는 테이블 생성 문이 SQL Editor에 생성됩니다.
 - Drop Table : 선택된 Table을 삭제합니다.
 - Refresh Table : Table 목록을 최신으로 갱신합니다.
+- Generate Sample Data : Oracle인 경우 선택된 Table에 셈플 데이터를 입력하는 다이얼로그가 생성됩니다.
 - Generate Statement : Select : 선택된 Table의 Select문이 SQL Editor에 생성됩니다.
 - Generate Statement : Insert : 선택된 Table의 Insert문이 SQL Editor에 생성됩니다.
 - Generate Statement : Update : 선택된 Table의 Update문이 SQL Editor에 생성됩니다.
@@ -255,7 +262,22 @@ ERD는 '데이터베이스 목록'에서 디비를 선택하고 툴바의 ERD를
  - 테이블의 primary key가 있는 경우만 수정 가능합니다.
  - where는 테이블을 디비에서 다시 조회합니다.
  - filter는 현재 화면에서 필터링합니다.
- - 데이터 수정은 수정하려는 컬럼을 더블클릭하면 에디트 상태로 변경됩니다.
+ - 데이터 수정은 수정하려는 컬럼을 클릭하면 에디트 상태로 변경됩니다.
  - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
 
 ![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
+
+### Procedure 실행 창
+- **Oracle, MariaDB, MySQL, MSSQL**은 Procedure를 실행할 수 있습니다.
+![procedure-info-view](https://sites.google.com/site/tadpole10image/_/rsrc/1375599325487/commons/Procedure_info.png?height=400&width=313)
+- Procedure는 파란색 아이콘이 나오면 정상이며, 노란색 아이콘은 비 정상적인 상태 입니다.
+- 더블클릭을 누르거나 파업 창 'Execute Procedure'를 누르면 실행 창이 나옵니다.
+![procedure-execute-dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375599349237/commons/Procedure-execute-dialog.png?height=266&width=400)
+
+### Session List
+- **MariaDB, MySQL**은 Session List를 볼수 있습니다.
+![session-list](https://sites.google.com/site/tadpole10image/_/rsrc/1375599995606/commons/SessionList.png?height=306&width=400)
+Session List는 DB에서 실행 중인 Session 목록이 나옵니다. 장시간 실행 중인 쿼리나 비정상적인 쿼리를 종료 할수 있습니다.
+1. Session List에서 실행할수 있는 기능을 모아 놓았습니다.
+2. 현재실행 중인 쿼리 목록 입니다. 
+3. 2.번의 쿼리를 선택하면, 어떤 쿼리가 실행 중인지 디테일한 쿼리가 보여집니다.
