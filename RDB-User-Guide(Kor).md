@@ -23,14 +23,12 @@
 
 본 문서는 RDB 위주로 설명합니다. 
 
-올챙이는 몇가지 사용자 메뉴얼을 준비 되어 있습니다.
- - MongoDB는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide(KOR))을 참조하세요.
- - 오픈소스인 올챙이를 확장 개발하려면 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide(kor))을 참조하세요. 
+올챙이는 몇가지 사용자 메뉴얼을 준비 되어 있습니다.[다음](https://github.com/hangum/TadpoleForDBTools/wiki/_pages)
 
 ## 설치
-1. java 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
+1. JAVA 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
 2. 지원시스템 : 데스크톱(Linux, Mac, Windows), Tomcat 6.x
- - 자신의 시스템이 보이지 않는다면 어드민(adi.tadpole@gmail.com)에 문의 하여 주십시오.
+ - 사용하려는 시스템이 보이지 않는다면 문의(adi.tadpole@gmail.com)하여 주십시오.
 3. [다운로드](https://code.google.com/p/tadpole-for-db-tools/downloads/list) 받아서 적당한 디렉토리에 압축을 풉니다.
 4. [사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오.](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
 
