@@ -1,14 +1,14 @@
 ## 개발 환경 소스 내려 받기.
-1. 개발 툴은 Eclipse RCP and RAP Developers (http://eclipse.org/downloads/) 4.2 JUNO를 사용합니다.
+1. 개발 툴은 Eclipse RCP and RAP Developers (http://eclipse.org/downloads/) 4.3 Kepler를 사용합니다.
 2. 소스는 github의 다음(https://github.com/hangum/TadpoleForDBTools/) 위치에 존재 합니다.
 3. 이클립스 워크스페이스 encoding 타입을 UTF-8로 수정하세요.(Window -> Preference -> General -> Workspace -> UTF-8)
-4. 소스를 로컬에 내려 받으세요.
+4. Master Branch 소스를 로컬에 내려 받으세요.
 
 _현재 사용하는 플러그인 EGit, Log4E, WindowBuilder, Subclipse, ResourceBundle Editor 등입니다._
 
 ##  Target Platform 설정합니다.  
-1. Git 홈을 이클립스 변수로 등록합니다. Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 저는 C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win32\eclipse\workspace-tadpole\TadpoleForDBTools 로 설정 되어 있습니다.
-2. 올챙이 타겟 파일은 ${workspace}/targetProject/tadpole-rap-1.5.0-emf-standalone.target을 입니다. 
+1. Git 홈을 이클립스 변수로 등록합니다. Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 저는 C:\dev\eclipse-SDK-4.3\eclipse\workspace-tadpole\TadpoleDBHub 로 설정 되어 있습니다.
+2. 올챙이 타겟 파일은 ${workspace}/targetProject/tadpolea-rap-2.0.0-emf-standalone.target을 입니다. 
 해당 파일을 더블 클릭하십시오. 오른쪽 상당 Set as Target Platform을 클릭합니다. 
 3. API Baselines을 설정합니다. Window -> Preference -> Plug-in Development -> API Baselines를 클릭합니다.  
 Add Baseline..을 클릭한 후 적당한  이름을 입력하고 Reset을 누르고 Finish을 누릅니다.
@@ -78,9 +78,11 @@ _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/
 ## 엔진에서 사용하는 Database 별 쿼리는 다음과 같습니다.
 Database의 기본 기능은 iBatis Framework(http://ibatis.apache.org/)을 사용했습니다. iBatis 에 매핑하는 DAO의 기준은 MySQL입니다.
 
+0. Amazon RDS:
 1. Cubrid : 8.4.1.2032 기준으로 작업 (http://goo.gl/NAAXL)
-2. MsSQL  : 2008 R2 기준으로 작업 (http://goo.gl/IIlzJ)
-3. MySQL  : 5.x로 기준으로 작업 (http://goo.gl/iMjyx)
+2. MsSQL  : 2000 기준으로 작업 (http://goo.gl/IIlzJ)
+3. MySQL  : 5.4.x로 기준으로 작업 (http://goo.gl/iMjyx)
+4. MariaDB: 5.5.x기준으로 작업.
 4. Oracle : 10g - 11g로 기준으로 작업 (http://goo.gl/rLUan)
 5. Postgre: 9.1 기준으로 작업 (http://goo.gl/sw6Gp)
 6. SQLite : 3.7.2 기준으로 작업 (http://goo.gl/ai6G7)
