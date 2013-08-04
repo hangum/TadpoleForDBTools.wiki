@@ -1,5 +1,8 @@
 # Tadpole DB HUB 사용자 가이드
 
+- 작성일 : 2013.08.04
+- 작성자 : Cho HyunJong(hangum@gmail.com)
+
 올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 다양한 DB를 웹브라우저에서 접속하여 사용하고 정보를 공유하거나 제한하여 사용하도록 합니다.  올챙이의 최종 목표는 DB의 HUB 입니다. 
  - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
  - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
@@ -256,7 +259,3 @@ ERD는 '데이터베이스 목록'에서 디비를 선택하고 툴바의 ERD를
  - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
 
 ![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
-
---------------------
-- 작성일 : 2013.08.04
-- 작성자 : Cho HyunJong(hangum@gmail.com)
