@@ -21,11 +21,10 @@
  - SQLite : 3.7.2 ~
  - MongoDB : 2.0.5 ~
 
-본 문서는 RDB 위주로 설명합니다. 
-
 올챙이는 몇가지 사용자 메뉴얼을 준비 되어 있습니다.
  - [MongoDB 사용자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor)
  - [개발자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor)
+본 문서는 RDB 위주로 설명합니다. 
 
 ## 설치
 1. JAVA 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
