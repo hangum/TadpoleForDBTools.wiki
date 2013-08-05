@@ -44,22 +44,26 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 * com.hangum.tadpole.rdb.core : Database 리스트와 Table, Column 리스트 화면 및 RDB 메인 에디터 창 부분
 * com.hangum.tadpole.application : 퍼스팩티브 설정 및 로그인 화면 부분
 * com.hangum.tadpole.commons.libs : 공통 라이브러리 정의
-* com.hangum.tadpole.commons.sql : sql관련 공통 코드 정의(엔진과 업부 공통)
+* com.hangum.tadpole.commons.sql : SQL관련 공통 코드 정의(엔진과 업부 공통)
 * com.hangum.tadpole.commons.sql.test : com.hangum.db.commons.sql 관련 테스트 플러그인
-* com.hangum.tadpole.rap.commons : 공통 코드 유틸
-* com.hangum.tadpole.sql.parser2 : sql formatter를 위한 파서
+* com.hangum.tadpole.commons : 공통 코드 유틸
+* com.hangum.tadpole.editor.core : Editor 관련 공통 코드 정의
+* com.hangum.tadpole.sql.parser : SQL Parser, Formatter 관련 코드
 * com.hangum.tadpole.build.war : WAR로 배포하기위한 플러그인
-* com.hangum.tadpole.erd.core  : ERD 부분
+* com.hangum.tadpole.rdb.model : RDB 모델 정의(현재는 ERD 프로젝트에서만 사용)
+* com.hangum.tadpole.rdb.erd.core  : RDB ERD 부분
 * com.hangum.tadpole.feature   : 올챙이 feature
 * com.hangum.tadpole.feature.site : buckminster관련 코드 포함된 feature
 * com.hangum.tadpole.manager.core : 유저 관리 코드
-* com.hangum.tadpole.model : 올챙이 모델 정의(현재는 ERD 프로젝트에서만 사용)
 * com.hangum.tadpole.mongodb.core : 몽고디비 관련 메인(디비 및 콜렉션 리스트는  rap.core에서 사용)
-* com.hangum.tadpole.mongodb.core.ext : 몽고디비 확장(모니터링, 프로세스 리스트 등)
 * com.hangum.tadpole.mongodb.core.test : 몽고디비 테스트 코드
+* com.hangum.tadpole.mongodb.model : Mongodb 모델 정의(현재는 ERD 프로젝트에서만 사용)
+* com.hangum.tadpole.mongodb.erd.core : Mongodb ERD
 * com.hangum.tadpole.preference : 프리퍼런스 코드
-* com.hangum.tadpole.rdb.core.ext : RDB 확장 코드
 * com.hangum.tadpole.secret.util : 올챙이 확장을 위한 코드
+* com.hangum.tadpole.importdb : Data Import 관련 코드
+* com.hangum.tadpole.cipher.core : Data 보안관련 코드
+* com.hangum.tadpole.aws.rds.commons.core : Amazon rDS 관련 코드
 * targetProject : target platform 관련 코드 및 도큐 먼트
 
 ![dependience](https://lh5.googleusercontent.com/-RmjVRSIXH3c/UDuxzyjOxXI/AAAAAAAAGaA/y6UikTrj488/w986-h291-n-k/Plug-in%2Bdependience2.png)
