@@ -1,5 +1,16 @@
+# Tadpole DB HUB 개발자 가이드
+
+- 작성일 : 2013.08.04
+- 작성자 : Cho HyunJong(hangum@gmail.com)
+
+올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 다양한 DB를 웹브라우저에서 접속하여 사용하고 정보를 공유하거나 제한하여 사용하도록 합니다.  올챙이의 최종 목표는 DB의 HUB 입니다. 
+ - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
+ - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
+ - 기부는 Paypal로 받고 있습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
+ - 올챙이에 관련문의 : TADPOLE(adi.tadpole@gmail.com)
+
 ## 개발 환경 소스 내려 받기.
-1. 개발 툴은 Eclipse RCP and RAP Developers (http://eclipse.org/downloads/) 4.3 Kepler를 사용합니다.
+1. 개발 툴은 4.3 Kepler 버전 [Eclipse RCP and RAP Developers](http://eclipse.org/downloads/)를 사용합니다.
 2. 소스는 github의 다음(https://github.com/hangum/TadpoleForDBTools/) 위치에 존재 합니다.
 3. 이클립스 워크스페이스 encoding 타입을 UTF-8로 수정하세요.(Window -> Preference -> General -> Workspace -> UTF-8)
 4. Master Branch 소스를 로컬에 내려 받으세요.
