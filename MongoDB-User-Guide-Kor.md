@@ -3,7 +3,7 @@
 - 작성일 : 2013.08.04
 - 작성자 : Cho HyunJong(hangum@gmail.com)
 
-올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 다양한 DB를 웹브라우저에서 접속하여 사용하고 정보를 공유하거나 제한하여 사용하도록 합니다.  올챙이의 최종 목표는 DB의 HUB 입니다. 
+올챙이는 웹 기반 DB 관리 도구입니다. 웹 브라우저에서 올챙이를 통해 다양한 DB로 접속할 수 있고, 정보의 개방성을 조절할 수 있습니다. 올챙이의 최종 지향은 DB HUB 입니다.
  - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
  - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
  - 기부는 Paypal로 받고 있습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
@@ -30,7 +30,7 @@
 ## 설치
 1. JAVA 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
 2. 지원시스템 : 데스크톱(Linux, Mac, Windows), Tomcat 6.x
- - 사용하려는 시스템이 보이지 않는다면 문의(adi.tadpole@gmail.com)하여 주십시오.
+ - 정의된 시스템 이외의 시스템은 문의(adi.tadpole@gmail.com)하여 주십시오.
 3. [다운로드](https://code.google.com/p/tadpole-for-db-tools/downloads/list) 받아서 적당한 디렉토리에 압축을 풉니다.
 4. 사용하시다가 문제나 궁금하신 부분은 [이슈](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)시스템을 이용하여 주십시오.
 
