@@ -1,13 +1,29 @@
-# Tadpole for DB Tools 사용자 가이드
-올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 현재 [CUBRID, Oracle, MySQL, MSSQL, PostgreSQL, SQLite](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide(Kor), [MongoDB](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-Tutorial(%ED%95%9C%EA%B8%80))를 지원합니다. 
+# Tadpole DB HUB 사용자 가이드
+
+- 작성일 : 2013.08.04
+- 작성자 : Cho HyunJong(hangum@gmail.com)
+
+올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 다양한 DB를 웹브라우저에서 접속하여 사용하고 정보를 공유하거나 제한하여 사용하도록 합니다.  올챙이의 최종 목표는 DB의 HUB 입니다. 
+ - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
+ - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
+ - 기부는 Paypal로 받고 있습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
+ - 올챙이에 관련문의 : TADPOLE(adi.tadpole@gmail.com)
+
+현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, MongoDB를 지원합니다. 
 각 Database는 다음버전으로 테스트 되었습니다.
+ - Amazon RDS : aws-java-sdk-1.4.7
  - CUBRID : 8.4.x ~
  - Oracle : 10g ~
  - MySQL : 5.4.x ~ 
+ - MariaDB : 5.5.x ~
  - MSSQL : 2000 ~
  - PostgreSQL : 9.1.x ~
  - SQLite : 3.7.2 ~
- - MongoDB : 2.0.5(java driver 2.8.0) ~
+ - MongoDB : 2.0.5 ~
+
+올챙이는 몇가지 사용자 메뉴얼을 준비 되어 있습니다.
+- [RDB 사용자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor)
+- [개발자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor)
 
 본 문서는 MongoDB 위주로 설명합니다.
 
