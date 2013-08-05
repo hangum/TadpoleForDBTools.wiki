@@ -13,3 +13,4 @@
 7. Jun 28, 2013 - **정재홍님(Jeong JaeHong)** - $158
 8. July 26, 2013 - **공용준님(Andrew Yongjoon Kong)** - $100
 9. Aug 1, 2013 - **장지윤님(jiyun jang)** - $200
+10. Aub 5, 2013 - **junnn kim** - $100
