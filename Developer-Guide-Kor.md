@@ -74,13 +74,22 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/hangum/TadpoleForDBTools/blob/master/targetProject/docs/engine%20argument%20options.txt_
 
 ## 엔진 디비
-1. user_group : 유저 그룹
-2. users : 유저 목록
-3. user_db : 유저의 디비
-4. ext_account : 외부 어카운트 디비 
-5. user_db_resource : 디비의 리소스(sql, erd 저장)
-6. user_db_resource_data : 디비 리소스의 디테일 데이터
-7. user_info_data : 유저의 프러퍼런스 데이터(쿼리한도 값등)
+1. data_security : 컬럼 암호화 정보
+2. executed_sql_resource
+3. executed_sql_resource_data
+4. security_class : 암호화 알고리즘 정보
+5. account_ext : 외부 계정 추가 정보
+6. ssh_info : ssh 연결정보
+7. tadpole_system : 시스템 기본정보
+8. user : 사용자 정보
+9. user_db : 데이터 베이스
+10. user_db_ext : 데이터 베이스 확장 정보
+11. user_db_filter : 데이터 베이스 정보 필터
+12. user_db_resource : 사용자 리소스 헤더
+13. user_db_resource_data : 사용자 리소스 데이터
+14. user_group : 사용자 그룹
+15. user_info_data : 사용자 데이터
+16. user_role : 사용자 권한 
 
 디비의 스크립트는 https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.tadpole.commons.sql/src/com/hangum/tadpole/commons/sql/query/internal/system/Tadpole-System-Common.xml 를 참고합니다.
 
