@@ -87,7 +87,7 @@ _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/
 ![EngineERD](https://sites.google.com/site/tadpole10image/_/rsrc/1375672003265/commons/SystemERD.png)
 
 ## 엔진에서 사용하는 Database 별 쿼리는 다음과 같습니다.
-Database의 기본 기능은 iBatis Framework(http://ibatis.apache.org/)을 사용했습니다. iBatis 에 매핑하는 DAO의 기준은 MySQL입니다. 올챙이는 다음 DB를 지원합니다. 각 DB에 대한 Query는 [다음](https://github.com/hangum/TadpoleForDBTools/tree/master/com.hangum.tadpole.commons.sql/src/com/hangum/tadpole/commons/sql/query)을 참고하세요.
+Database의 기본 기능은 iBatis Framework(http://ibatis.apache.org/)을 사용했습니다. iBatis 에 매핑하는 DAO의 기준은 MySQL입니다. 올챙이는 다음 DB를 지원합니다. 각 DB에 대한 시스템 Query는 [다음](https://github.com/hangum/TadpoleForDBTools/tree/master/com.hangum.tadpole.commons.sql/src/com/hangum/tadpole/commons/sql/query)을 참고하세요.
 
 0. Amazon RDS:
 1. Cubrid : 8.4.1.2032 기준으로 작업.
