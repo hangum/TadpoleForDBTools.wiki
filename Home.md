@@ -15,7 +15,7 @@ It enables you to handle typical DB over the World Wide Web
 * SQL Syntax Highlighting
 * SQL Formatting
 * SQL Statement <-> Java, PHP String Literal Each Convert
-* Content Assist
+* SQL Assist
 * Execute SQL Statement
 * SQL Result Set to CSV
 * SQL History And Export text
@@ -34,6 +34,7 @@ It enables you to handle typical DB over the World Wide Web
 * Download query result 
 * GridFS(Insert, Delete, Download) 
 * Server Status
+* Collection Assist
 * Top
 * Web Console
 * Current, Kill Operation
