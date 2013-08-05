@@ -30,98 +30,130 @@
 ## 설치
 1. JAVA 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
 2. 지원시스템 : 데스크톱(Linux, Mac, Windows), Tomcat 6.x
- - 정의된 시스템 이외의 시스템은 문의(adi.tadpole@gmail.com)하여 주십시오.
+ - 사용하려는 시스템이 보이지 않는다면 문의(adi.tadpole@gmail.com)하여 주십시오.
 3. [다운로드](https://code.google.com/p/tadpole-for-db-tools/downloads/list) 받아서 적당한 디렉토리에 압축을 풉니다.
-4. 사용하시다가 문제나 궁금하신 부분은 [이슈](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)시스템을 이용하여 주십시오.
+4. [사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오.](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
 
 ## 시작
 
 ### 독립 실행
-1. tadpole-for-db-tools\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
-2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 리프레쉬 하세요.
-3. 브라우저를 열고  http://127.0.0.1:10081/db?startup=tadpole 시작 하세요.
+1. TadpoleDBHub-1.x.x\tadpole-standalone.exe 파일을 더블 클릭하여 실행합니다.
+2. 실행 후에 브라우저가 자동으로 실행됩니다.(혹은, TadpoleForDBToolsStartup 파일을 더블 클릭 하여 실행 하실 수 있습니다) 제일 처음 시작 할 때, 엔진이 구동 중이라 웹브라우저에서 페이지를 찾을 수 없다고 나올수도 있습니다. 새로고침 하십시오.
+3. 브라우저를 열고  http://127.0.0.1:10081/tadpole 를 입력하여 시작 하십시오.
+
+ps) 올챙이의 DB는 TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system.db 입니다.  새로운 버전을 설치하고 백업하십시오.
 
 ### Tomcat 실행
-1. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
-2. context root가 tadpole일 경우에 브라우저에서 http://127.0.0.1:8080/tadpole/db?startup=tadpole 시작하세요.
+1. 기존에 올챙이를 실행했던 적이 있다면 apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db 파일을 백업받으세요.
+apache-tomcat-6.x.x/work의 디렉토리를 삭제하세요.
+2. TadpoleDBHub1.x.x-tadpole.war의 이름을 tadpole.war로 바꾸세요.
+3. WAR파일을 webapp 디렉토리에 두고, 톰켓을 시작하십시오. 
+4. 브라우저에서 http://127.0.0.1:8080/tadpole/tadpole 시작하세요.
+5. 기존 디비의 데이터를 업그레이드 하려면 1.에서 백업받은 위치에 백업받은 tadpole-system.db 파일을 놓아두세요.
 
 ## 로그인
-![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
+![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png?height=152&width=400)
 
-1. 올챙이는 크게 Admin, Manager, User 타입이 있습니다. 처음 디폴트 유저를 만들어 놓았습니다.
-- Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest)로 로그인 하십시오.
+1. 프로그램을 테스트 모드로 동작시키면 다음과 같은 화면이 나타납니다. 
+2. 시스템은 기본 유저를 만들어 놓았습니다.  어드민(adi.tadpole@gmail.com/admin), 관리자(manager.tadpole@gmail.com/manager), 개발자(guest.tadpole@gmail.com/guest)이며 로그인 창에 타이핑하여 로그인 할 수 있습니다. 
+3. 테스트 모드로 동작할 때는 이메일,패스워드를 타이핑 하지 않아도 시스템을 테스트 해 볼수 있도록 버튼을 만들어 놓았습니다.
+메니져 로그인, 개발자 로그인 버튼이 그것입니다. 버튼을 누르면 해당 권한으로 시스템을 사용해 볼 수가 있습니다. 
+4. 신규등록은 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%EC%8B%A0%EA%B7%9C-%EC%9C%A0%EC%A0%80-%EB%93%B1%EB%A1%9D)을 참고하세요.
 
 ### 권한
-1. Admin은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 볼수 있으면 관리 합니다.
-2. Manager로 사용자 그룹을 관리 합니다. Manager는 사용자 그룹 1;1로 그룹핑되며, 처음등록시 Admin의 허락이 필요합니다.
-3. User는 실제 사용자 입니다. User는 특정 그룹에 소속 되어야 하며 등록시 Manager의 허락이 필요합니다.
-4. 로그인을 하면 Toolbar에 버튼으로 사용자를 정보 및 디비 정보를 조절 할 수 있습니다.(**그룹 혹은 신규 사용자가 등록되면 Manager는 user의 권한을 허용해 주어야 사용가능합니다. **)
-
-![toolbar-1](https://sites.google.com/site/tadpoleimage/home/toolbar-authority.png?attredirects=0)
-
-![authority-1](https://sites.google.com/site/tadpoleimage/_/rsrc/1347823433345/home/user-authority.png?height=207&width=320)
-
-### 신규 유저 등록
-1. 로그인 화면에서 New 버튼을 클릭하여 주십시오.
-
-![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
-
-사용자는 특정 그룹에 속해 있어야 합니다.  그룹은 그룹 구성원들과 디비 및 사용자 쿼리, ERD 등을 공유 하여 사용합니다.
-신규 사용자를 정상 등록하면, 그룹 메니저가 허락해 주어야 사용가능합니다.(바로 위 권한 부분을 살펴 보세요)
+1. 어드민은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 관리 합니다.
+2. 관리자는 사용자 그룹을 관리 합니다. 사용자들과 DB, 리소스등을 공유하며 함께 사용 합니다.  처음 관리자를 만드실때는 프로젝트 그룹
+   처음등록시 어드민의 허락이 필요합니다. DB를 등록 삭제 할 수 있습니다. 사용자는 디비를 등록 할 수 없습니다. 
+3. DBA는 사용자 리스트와 디비를 볼 수 있으며, 사용자가 실행한 쿼리를 관리할 수 있습니다.
+4. 사용자는 실제 사용자 입니다. 사용자는 특정 그룹에 소속 되어야 하며 관리자의 승인 후 로그인 가능합니다. 관리자가 등록해 놓은 디비를 사용할 수 있으며, 쿼리등을 다른 사용자와 공유할 수 있습니다.
 
 ### 올챙이 전체 화면은 다음과 같습니다.
 
-![Tadpole part](https://sites.google.com/site/tadpoleimage/_/rsrc/1348040599312/home/tadpole%20all%20part.png?height=327&width=400)
+![Tadpole part](https://sites.google.com/site/tadpole10image/_/rsrc/1375451755331/commons/all%20position.png?height=406&width=500)
 
-1. Toolbar : 프로그램 실행시 디비연결, 저장, 권한설정(메니저, 어드민 권한일 경우), 환경 설정등을 합니다.
-2. Connection Manager : 신규 디비의 등록, 삭제, 사용자 쿼리, erd등을 관리 합니다.
-3. Object Explorer :  Connection Manager에서 선택된 디비의 Object를 리스트를 보여 줍니다. 
-4. 메인화면 : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
+1. [툴바](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%ED%88%B4%EB%B0%94) : DB 연결, 저장, 권한 설정(관리자, DBA, 어드민 권한의 사용자일 경우 보여짐), 환경 설정 등을 합니다.
+2. [데이터베이스 목록](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%AA%A9%EB%A1%9D) : 신규 DB의 등록, 삭제, 사용자 공유데이터가 있습니다.
+3. [오브젝트 탐색기기](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%EC%98%A4%EB%B8%8C%EC%A0%9D%ED%8A%B8-%ED%83%90%EC%83%89%EA%B8%B0) : 데이터베이스 목록에서 선택된 DB의 Object(Table, View)등의 목록을 보여 줍니다. 
+4. [메인화면](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#sql-editor) : 디비의 쿼리 에디터, 몽고디비의 프로파일 화면등  주용 작업화면이 표시 됩니다.
 
-# Connection Manager
-Connection Manager는 디비의 등록 삭제 등 모든 작업의 시작이 됩니다.  Connection Manager의 등록된 디비는 모든 그룹원이 공유하여 사용가능 합니다.  
+### 툴바
+사용자가 빠른 명령을 실행 할 수 있도록 자주 사용하는 기능을 모아 놓았습니다. 사용자 툴바는 권한에 따라 기능이 제한 됩니다.
+'관리자'인 경우 모든 기능이 가능하지만, '사용자'의 경우는 DB 생성, 삭제, 프로파일 기능은 사용할 수가 없습니다.
 
-## 디비 등록 및 활용
-툴바의 제일 첫번째 버튼을 누르세요. 또는, 데이터베이스를 더블 클릭하세요.
-혹은 디비 선택 -> 마우스 오른쪽 버튼으로도 디비 연결화면이 나옵니다.
+![toolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375543100420/commons/toolbar.png)
 
-![mongodb connection](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428460629/mongodb/mongodb-connection.png?height=400&width=335)
+위의 이미지는 툴바 전체 기능이며 순서 대로 다음과 같습니다.
+- DB연결 창을 엽니다.
+- SQL Editor 창에 열린 데이터를 저장 합니다.
+- '데이터베이스 목록'창에서 선택된 DB의 SQL Editor창을 표시합니다.
+- '데이터베이스 목록'창에서 선택된 DB의 ERD Editor창을 표시합니다.
+- '데이터베이스 목록'창에서 선택된 DB의 공유 자원을 삭제 합니다.
+- 사용자, DB 정보를 화면에 표시합니다.
+- 모든 DB의 Query 정보 히스토리 정보를 표시합니다.
+- 환경 정보 창을 표시합니다.
+- 버그, 기능개선 제안 등록 창을 표시합니다.(Github 계정이 있어야 합니다)
+- 시스템 정보 창을 표시합니다.
+- 종료 버튼입니다.(Tomcat에서 실행하면, 로그 아웃합니다. 독립실행이면 프로그램을 종료합니다.)
 
-1. Group Name : 연결 될 디비의 그룹 정보를 입력합니다. 예를 들어 테스트디비 그룹, 운영디비 그룹등으로 나눌수있습니다.
-2. Display Name : 화면에 표시될 디비 이름을 입력합니다.
-3. Host : 몽고디비 IP를 입력합니다.
-4. Port : 몽고디비 Port 정보를 입력합니다.
-4. Replica Set으로 등록할 경우 ip:port,ip:port형식으로 디비정보를 입력하여 주십시오.
-5. Database : 몽고디비 데이터 베이스 이름을 입력합니다.
-5. Replica Set: Replica Set이 설정되어 있을 경우 ip:port,ip:port 형식의 데이터를 입력합니다. 설정되어 있지 않다면 공백으로 놔둡니다.
-6. User : 몽고디비 유저 ID를 입력합니다.
-7. Password : 몽고디비 유저 Password를 입력합니다.
-8. Ping Test : 몽고디비의 Host, Port 정보를 ping 테스트 합니다.
-9. Database List : 기존 연결되디비 정보를 관리합니다.
-10. Delete Database : Database List에 선택된 디비를 삭제합니다.
-11. Ok : 입력된 정보로 디비를 연결합니다.
-12. Cancel : 디비 연결 화면을 닫습니다.
+### 데이터베이스 목록
+연결된 DB목록이 있습니다. DB를 관리합니다. 또한 등록된 디비는 모든 그룹원이 공유하여 사용 합니다.  
 
-디비가 연결되면 Connection Manager에 등록 한 디비가 표시 됩니다.
+#### 디비 등록 및 활용
+DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다. 
 
-![mongodb connection detail](https://sites.google.com/site/tadpoleimage/_/rsrc/1356156466298/mongodb/mongodb-connection-manager.png?height=320&width=268)
+#### 디비등록 : 툴바의 ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) 버튼을 누르세요. 
 
-0. 디비를 더블 클릭하면 몽고디비 전체 컬렉션 정보등의 요약 정보 화면이 오픈됩니다.
-1. 디비를 선택하면 Object Explorer에 디비의 Collection list정보가 출력됩니다.
-2. 디비를 선택 후 마우스 오른쪽 버튼을 클릭하면 해당 디비로 작업을 할 수 있는 엑션이 표시 됩니다.
- - Refresh : Connection Manager 정보를 리프레쉬 합니다.
- - Connection Database : Connection Dialog 창을 엽니다.
- - User Manager : 사용자 디비 관리 창을 엽니다.
- - GridFS : GridFS 관리 창을 엽니다.
- - Server Status : Server Status 관리 창을 엽니다.
- - Top : Top 관리 창을 엽니다.
- - Web Console : MongoDB Web Console 창을 엽니다.
- - Current Operation : Current operation 창을 엽니다.
- - Profilling : Profilling 창을 엽니다.
- - Import : 기존에 연결되어 있는 RDB의 데이터를 몽고디비로 가져옵니다.
- - ERD : 몽고디비 ERD를 엽니다.
+![connection dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375457280529/commons/dbConnectDialog.png?height=400&width=339)
 
-## Object Explorer
+1. 연결하고자 하는 DB 목록 입니다.
+2. 올챙이에서 관리 하는 시스템 정보 입니다.
+ - 운영 타입 : 입력하려는 DB의 운영 타입을 입력합니다. 
+ - 운영 타입 -> Production Server : 운영 DB를 등록합니다.  운영 DB 일경우 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있으며, 에디터의 테두리를 빨간색으로 표시하여 식별이 용이하도록 하였습니다.
+ - 운영 타입 -> Developer Server : 입력하려는 DB가 개발자용 DB이며 권한에 상관없이 모든것이 가능합니다.
+ - 운영 타입 -> Others Server : 입력하려는 DB가 기타 용도 DB이며 권한에 상관없이 모든것이 가능합니다.
+ - 그룹 : DB의 컨넥션 정보의 그룹을 입력합니다.  등록 하려는 디비를 그룹별로 관리 할 때 유용하며 업무명 혹은 디비의 용도에 따른 그룹 이름을 지정하여 사용할 수 있습니다.
+ - 이름 : DB가 데이터베이스 탐색기에서 표시될 이름을 입력합니다. 
+3. 1.에서 선택 된 데이터 베이스 정보를 입력합니다.
+4. 2.에 연결된 정보의 부가 정보 입니다.
+ - Readonly Connection : 연결된 디비는 삭제, 수정 조작명령을 할 수 없습니다.  SQL Editor에서 SELECT 명령만 가능한 연결을 합니다.
+ - Auto Commit : SQL Editor에서 Auto Commit 형식으로 작동합니다.  즉, INSERT, UPDATE, DELETE 명령이 바로 적용됩니다.
+ - Table Filters : 오브젝트 탐색기의 테이블 목록을 필터링 합니다. 즉, 보여주지 않아야 할 테이블 목록을 감출수 있습니다.
+ - Profile : SQL Editor에서 사용자 쿼리를 저장 합니다.  저장시에는 쿼리, 총 시간, 성공유무 등을 저장합니다.
+ - Show Tables : 오브젝트 탐색기의 테이블 목록을 보여줄지 여부를 설정합니다.  테이블 갯수가 1천개 이상이거나 할때 유묭합니다.
+ - SELECT가 아닌SQL 문은 확인 후 실행 : SQL Editor에서 SELECT 문이 아닌 문장을 실행 할때 사용자가 에게 실행 해도 되는 지 묻습니다.
+5. 입력 된 DB를 테스트, 저장, 취소합니다.
+ - Test Connection : 2.에 입력한 정보가 올바른지 DB를 연결해서 결과를 보여 줍니다.
+ - 확인 : DB를 등록 합니다.
+ - 취소 : DB 등록을 취소합니다.
+
+주의) SQLite 인 경우 Tadpole DB Hub가 설치 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 해야 합니다.  
+
+#### 연결된 DB
+DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시됩니다. 또한, DB의 SQL Editor창이 열립니다.
+
+![connection-2](https://sites.google.com/site/tadpole10image/_/rsrc/1375460036358/commons/DatabaseManagement.png)
+
+1. DB는 'DB아이콘 [D] 등록이름 (개정정보)' 표시 됩니다.  ![DB name tag](https://sites.google.com/site/tadpole10image/_/rsrc/1375460505246/commons/DBNameTag.png)
+ - 첫 번째는 DB의 종류입니다.
+ - [D]는 Developer Server의 약어입니다. Production Server는 [P]로 표시되면 Others Server는 [O]로 표시됩니다.
+ - 등록했던 이름 입니다.
+ - 등록했던 DB의 계정 정보입니다. (사용자 권한의 유저는 보이지 않습니다)
+2. DB를 선택하면, '오브젝트 탐색기'에 Object(예를 들어. 선택된 DB의 Tables, Views, Indexes, Procedures, Functions, Trigger 등을 관리합니다.)가 표시됩니다.
+3. DB를 더블 클릭하면 SQL Editor창이 열립니다.
+4. DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한의 엑션이 표시 됩니다. 
+ - Refresh : '데이터베이스 목록'창을 최신 정보로 갱신합니다.
+ - SQL 쿼리 창 : SQL Editor 창이 열립니다.
+ - Administer -> Session List : DB의 Session List를 보여줍니다. 
+ - Administer -> Delete Database : DB를 삭제합니다. 모든 사용자의 DB가 삭제되니 신중하게 선택해야 합니다.
+ - ERD -> 모든 테이블 ERD : DB의 모든 테이블의 관계를 보여줍니다.
+ - ERD -> ERD 기본창 생성 : ERD을 그릴 수 있는 창이 생성 됩니다.  사용자는 '오브젝트 탐색기'에서 테이블들을 가져다 놓을수 있습니다.
+ - DML 생성 : CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 SQL Editor에 표시합니다.
+
+## 오브젝트 탐색기
+'데이터베이스 목록'에서 DB가 선택되면, Table, View, Indexes, Procedures, Functions, Triggers가 표시됩니다. (DB마다 틀립니다)
+
+![objectExplorer](https://sites.google.com/site/tadpole10image/_/rsrc/1375544684382/commons/ObjectExplorer.png?height=400&width=195)
+
 Connection Manager에서 디비가 선택되면, Object Explorer에는 DB의 Collection, Index, Server Side JavaScript 정보가 표시됩니다.
 
 ![mongo object ](https://sites.google.com/site/tadpoleimage/_/rsrc/1356156504860/mongodb/mongodb-object%20explorer.png?height=400&width=209)
