@@ -82,26 +82,26 @@ _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/
 6. user_db_resource_data : 디비 리소스의 디테일 데이터
 7. user_info_data : 유저의 프러퍼런스 데이터(쿼리한도 값등)
 
-디비의 스크립트는 https://github.com/hangum/TadpoleForDBTools/blob/sr6/com.hangum.db.commons.sql/src/com/hangum/tadpole/commons/sql/query/internal/system/Tadpole-System-SQLiteSQL.xml 를 참고합니다.
+디비의 스크립트는 https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.tadpole.commons.sql/src/com/hangum/tadpole/commons/sql/query/internal/system/Tadpole-System-Common.xml 를 참고합니다.
 
-![EngineERD](https://lh4.googleusercontent.com/-fb8JEwue9ps/UDw9o0CcaFI/AAAAAAAAGaQ/xCF2bd-85WU/w423-h319-n-k/Tadpole-erd.png)
+![EngineERD](https://sites.google.com/site/tadpole10image/_/rsrc/1375672003265/commons/SystemERD.png)
 
 ## 엔진에서 사용하는 Database 별 쿼리는 다음과 같습니다.
-Database의 기본 기능은 iBatis Framework(http://ibatis.apache.org/)을 사용했습니다. iBatis 에 매핑하는 DAO의 기준은 MySQL입니다.
+Database의 기본 기능은 iBatis Framework(http://ibatis.apache.org/)을 사용했습니다. iBatis 에 매핑하는 DAO의 기준은 MySQL입니다. 올챙이는 다음 DB를 지원합니다. 각 DB에 대한 Query는 [다음](https://github.com/hangum/TadpoleForDBTools/tree/master/com.hangum.tadpole.commons.sql/src/com/hangum/tadpole/commons/sql/query)을 참고하세요.
 
 0. Amazon RDS:
-1. Cubrid : 8.4.1.2032 기준으로 작업 (http://goo.gl/NAAXL)
-2. MsSQL  : 2000 기준으로 작업 (http://goo.gl/IIlzJ)
-3. MySQL  : 5.4.x로 기준으로 작업 (http://goo.gl/iMjyx)
+1. Cubrid : 8.4.1.2032 기준으로 작업.
+2. MsSQL  : 2000 기준으로 작업. 
+3. MySQL  : 5.4.x로 기준으로 작업.
 4. MariaDB: 5.5.x기준으로 작업.
-4. Oracle : 10g - 11g로 기준으로 작업 (http://goo.gl/rLUan)
-5. Postgre: 9.1 기준으로 작업 (http://goo.gl/sw6Gp)
-6. SQLite : 3.7.2 기준으로 작업 (http://goo.gl/ai6G7)
+4. Oracle : 10g - 11g로 기준으로 작업.
+5. Postgre: 9.1 기준으로 작업.
+6. SQLite : 3.7.2 기준으로 작업.
 7. MongoDB : 2.0.5 기준으로 작업
 
 ## 배포
 배포는 크게 Desktop Application 타입과 WAR타입 두가지 모드가 존재합니다.
 Buckminster(com.hangum.tadpole.feature.site)로 자동화 하는 작업이 있겠으나 수동으로 하는 방법을 설명합니다.
 
-1. Desktop Application : com.hangum.tadpole.browser.rap 프로젝트 안에 tadpole-standalone.product 을 선택합니다.  Eclipse Product export wizard를 클릭하여 배포 합니다.
+1. Desktop Application : com.hangum.tadpole.application 프로젝트 안에 tadpole-standalone.product 을 선택합니다.  Eclipse Product export wizard를 클릭하여 배포 합니다.
 2. WAR : com.hangum.tadpole.build.war 안에 tadpole.war.product.warproduct 를 선택합니다. Eclipse WAR Product export wizard를 선택하여 배포 합니다.
