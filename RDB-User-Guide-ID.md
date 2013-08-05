@@ -30,3 +30,20 @@ Selamat Datang di Tadpole! Ini adalah DB Query tool berbasis web. Sekarang kami 
 
 1. File WAR harus ada di `webapp` direktori. Tomcat harus terpasang dan berjalan dengan baik.
 2. Jika direktori utama adalah `tadpole`, buka `http://127.0.0.1:8080/tadpole/tadpole` di web-browser.
+
+## Login
+![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
+
+1. Tadpole memiliki **DEFAULT USER** pertama kali dibuat yaitu **Admin**, **Manajer** dan **Pengguna**.
+2. Mari kita login sebagai Admin (adi.tadpole@gmail.com/admin), Manajer (manager.tadpole@gmail.com/manajer), Pengguna (guest.tadpole@gmail.com/tamu).
+
+### Otorisasi
+1. **Admin** - Dapat melihat semua DB (kecuali password) dan DAFTAR PENGGUNA dalam sistem dan manajemen.
+2. **Manajer** - Manajemen kelompok pengguna. Manajer - 1:1 pemetaan kelompok pengguna dan perlu Admin menerima untuk pertama kalinya.
+3. **Pengguna** - Pengguna adalah pengguna nyata. Pengguna harus mendaftar sebagai anggota kelompok. Bila Anda mendaftar sebagai pengguna baru, manajer perlu menerima permintaan pendaftaraan Anda.
+4. Cobalah untuk login, Anda akan mendapatkan informasi tentang DB dan informasi kontrol pengguna dengan tombol Toolbar.
+(** Ketika membuat grup atau pengguna baru, manajer harus setuju untuk otoritas pengguna. Kemudian mereka dapat menggunakannya. **)
+
+![toolbar-1](https://sites.google.com/site/tadpoleimage/home/toolbar-authority.png?attredirects=0)
+
+![authority-1](https://sites.google.com/site/tadpoleimage/_/rsrc/1347823433345/home/user-authority.png?height=207&width=320)
