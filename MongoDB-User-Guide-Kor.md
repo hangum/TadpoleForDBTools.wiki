@@ -1,4 +1,4 @@
-# Tadpole DB HUB 사용자 가이드
+# Tadpole DB HUB(MongoDB) 사용자 가이드
 
 - 작성일 : 2013.08.04
 - 작성자 : Cho HyunJong(hangum@gmail.com)
@@ -25,7 +25,7 @@
 - [RDB 사용자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor)
 - [개발자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor)
 
-본 문서는 MongoDB 위주로 설명합니다.
+본 문서는 **MongoDB** 위주로 설명합니다.
 
 ## 설치
 1. JAVA 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
@@ -103,12 +103,12 @@ DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다.
 
 #### 디비등록 : 툴바의 ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) 버튼을 누르세요. 
 
-![connection dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375457280529/commons/dbConnectDialog.png?height=400&width=339)
+![connection dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375688657025/commons/Mongodb-dbConnectDialog.png?height=400&width=333)
 
 1. 연결하고자 하는 DB 목록 입니다.
 2. 올챙이에서 관리 하는 시스템 정보 입니다.
  - 운영 타입 : 입력하려는 DB의 운영 타입을 입력합니다. 
- - 운영 타입 -> Production Server : 운영 DB를 등록합니다.  운영 DB 일경우 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있으며, 에디터의 테두리를 빨간색으로 표시하여 식별이 용이하도록 하였습니다.
+ - 운영 타입 -> Production Server : 운영 DB를 등록합니다.  운영 DB 일경우 사용자 권한이 유저는 Collection을 삭제 할 수 없습니다.
  - 운영 타입 -> Developer Server : 입력하려는 DB가 개발자용 DB이며 권한에 상관없이 모든것이 가능합니다.
  - 운영 타입 -> Others Server : 입력하려는 DB가 기타 용도 DB이며 권한에 상관없이 모든것이 가능합니다.
  - 그룹 : DB의 컨넥션 정보의 그룹을 입력합니다.  등록 하려는 디비를 그룹별로 관리 할 때 유용하며 업무명 혹은 디비의 용도에 따른 그룹 이름을 지정하여 사용할 수 있습니다.
@@ -116,53 +116,56 @@ DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다.
 3. 1.에서 선택 된 데이터 베이스 정보를 입력합니다.
 4. 2.에 연결된 정보의 부가 정보 입니다.
  - Readonly Connection : 연결된 디비는 삭제, 수정 조작명령을 할 수 없습니다.  SQL Editor에서 SELECT 명령만 가능한 연결을 합니다.
- - Auto Commit : SQL Editor에서 Auto Commit 형식으로 작동합니다.  즉, INSERT, UPDATE, DELETE 명령이 바로 적용됩니다.
  - Table Filters : 오브젝트 탐색기의 테이블 목록을 필터링 합니다. 즉, 보여주지 않아야 할 테이블 목록을 감출수 있습니다.
- - Profile : SQL Editor에서 사용자 쿼리를 저장 합니다.  저장시에는 쿼리, 총 시간, 성공유무 등을 저장합니다.
  - Show Tables : 오브젝트 탐색기의 테이블 목록을 보여줄지 여부를 설정합니다.  테이블 갯수가 1천개 이상이거나 할때 유묭합니다.
- - SELECT가 아닌SQL 문은 확인 후 실행 : SQL Editor에서 SELECT 문이 아닌 문장을 실행 할때 사용자가 에게 실행 해도 되는 지 묻습니다.
 5. 입력 된 DB를 테스트, 저장, 취소합니다.
  - Test Connection : 2.에 입력한 정보가 올바른지 DB를 연결해서 결과를 보여 줍니다.
  - 확인 : DB를 등록 합니다.
  - 취소 : DB 등록을 취소합니다.
 
-주의) SQLite 인 경우 Tadpole DB Hub가 설치 된 곳의 로컬 디렉토리의 절대 패스입니다. 사용자 컴퓨터가 아니니 주의 해야 합니다.  
-
 #### 연결된 DB
-DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시됩니다. 또한, DB의 SQL Editor창이 열립니다.
+DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시됩니다.
 
-![connection-2](https://sites.google.com/site/tadpole10image/_/rsrc/1375460036358/commons/DatabaseManagement.png)
+![connection-2](https://sites.google.com/site/tadpole10image/_/rsrc/1375689106789/commons/Mongodb-ConnectionManager.png)
 
 1. DB는 'DB아이콘 [D] 등록이름 (개정정보)' 표시 됩니다.  ![DB name tag](https://sites.google.com/site/tadpole10image/_/rsrc/1375460505246/commons/DBNameTag.png)
  - 첫 번째는 DB의 종류입니다.
  - [D]는 Developer Server의 약어입니다. Production Server는 [P]로 표시되면 Others Server는 [O]로 표시됩니다.
  - 등록했던 이름 입니다.
  - 등록했던 DB의 계정 정보입니다. (사용자 권한의 유저는 보이지 않습니다)
-2. DB를 선택하면, '오브젝트 탐색기'에 Object(예를 들어. 선택된 DB의 Tables, Views, Indexes, Procedures, Functions, Trigger 등을 관리합니다.)가 표시됩니다.
-3. DB를 더블 클릭하면 SQL Editor창이 열립니다.
+2. DB를 선택하면, '오브젝트 탐색기'에 Object(예를 들어. 선택된 DB의 Collections, Indexes, JavaScript)가 표시됩니다.
+3. DB를 더블 클릭하면 DB의 인스턴스 정보, Collection 요약, 디비 락, 리플리카 셋, 샤딩 정보 창이 열립니다.
 4. DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한의 엑션이 표시 됩니다. 
  - Refresh : '데이터베이스 목록'창을 최신 정보로 갱신합니다.
- - SQL 쿼리 창 : SQL Editor 창이 열립니다.
- - Administer -> Session List : DB의 Session List를 보여줍니다. 
- - Administer -> Delete Database : DB를 삭제합니다. 모든 사용자의 DB가 삭제되니 신중하게 선택해야 합니다.
+ - 웹 콘솔 : MongoDB WebConsole 창이 열립니다.
+ - Server Status : DB 프로세스 사용정보 다이얼로그가 보여 집니다. 
+ - GridFS : GridFS 명령의 결과 다이얼로그가 보여집니다. 
+ - Top : DB 사용 정보 다이얼로그 오픈됩니다. 
  - ERD -> 모든 테이블 ERD : DB의 모든 테이블의 관계를 보여줍니다.
  - ERD -> ERD 기본창 생성 : ERD을 그릴 수 있는 창이 생성 됩니다.  사용자는 '오브젝트 탐색기'에서 테이블들을 가져다 놓을수 있습니다.
- - DML 생성 : CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 SQL Editor에 표시합니다.
+ - Administer -> 프로파일 : DB에서 실행 했던 쿼리 정보를 보여줍니다.
+ - Administer -> 사용자 관리 : DB 사용자 관리 다이얼로그가 오픈됩니다. 
+ - Administer -> DB Information : '오브젝트 탐색기'에 Object(예를 들어. 선택된 DB의 Collections, Indexes, JavaScript)가 표시됩니다.
+ - Administer -> Session List : DB에서 현재 실행 중인 Session 목록을 보여줍니다.
+ - Administer -> 임포트 : 올챙이에 연결된 DB의 데이터를 MongoDB로 데이터를 가져옵니다. 
+ - Administer -> Delete Database : DB를 삭제합니다. 모든 사용자의 DB가 삭제되니 신중하게 선택해야 합니다.
 
 ## 오브젝트 탐색기
-'데이터베이스 목록'에서 DB가 선택되면, Table, View, Indexes, Procedures, Functions, Triggers가 표시됩니다. (DB마다 틀립니다)
+'데이터베이스 목록'에서 DB가 선택되면, Collections, Indexes, JavaScript가 표시됩니다.
 
-![objectExplorer](https://sites.google.com/site/tadpole10image/_/rsrc/1375544684382/commons/ObjectExplorer.png?height=400&width=195)
+![mongo object ](https://sites.google.com/site/tadpole10image/_/rsrc/1375690370550/commons/mongodbObjectExplorer.png?height=400&width=196)
 
-Connection Manager에서 디비가 선택되면, Object Explorer에는 DB의 Collection, Index, Server Side JavaScript 정보가 표시됩니다.
-
-![mongo object ](https://sites.google.com/site/tadpoleimage/_/rsrc/1356156504860/mongodb/mongodb-object%20explorer.png?height=400&width=209)
-
-Filter : Collection 을 검색합니다
+Filter : Collection을 검색합니다
 
 1. Collection이 선택되면 Collection의 field정보가 표시됩니다.
 2. Collection을 더블클릭하면 Collection 조회 창이 나타납니다.
-3. Collection을 선택하고 마우스 오른쪽 버튼을 누르면 팝업 메뉴가 나타납니다(Create Table, Drop Table, Refresh Table, Generate SQL Statement : Insert, Rename Collection, ReIndex Collection )
+3. Collection을 선택하고 마우스 오른쪽 버튼을 누르면 팝업 메뉴가 나타납니다.
+ - Create Collection : Collection을 생성합니다.
+ - Drop Collection : Collection을 삭제합니다.
+ - Refresh Collection : 현재 창을 최신 정보로 갱신 합니다.
+ - Generate Statement : Collection : Collection에 새로운 row를 추가합니다.
+ - Rename Collection : Collection 이름을 수정합니다.
+ - ReIndex Collection : Connection의 인덱스를 새롭게 구성합니다. Collection에 데이터가 많은 경우 주의가 필요합니다.
 
 ## Dataabase Information 에디터
 연결된 몽고디비의 모든 Collection 정보를 보여 줍니다. 이 화면은 Connectection Manager에서 디비를 더블클릭하여 볼 수 있습니다.
@@ -175,22 +178,24 @@ Filter : Collection 을 검색합니다
  - 하단에는 DB의 summary정보가 출력됩니다.
 
 ## Find Collection
-Collection 정보를 검색합니다. 기본적으로 JSON 으로 검색 할 수 있는 창이 존재합니다. 기본적인 검색 결과를 Tree, Table, Text 형태로 보여줍니다.
+Collection 정보를 검색합니다. 기본적으로 JSON 으로 검색 할 수 있는 창이 존재합니다. 기본적인 검색 결과를 Tree, Table형태로 보여줍니다.
+에디터에서 Ctrl + Space를 누르면 Field정보가 표시 됩니다.
 
-  ![mongodb find collection](https://sites.google.com/site/tadpoleimage/_/rsrc/1356160307378/mongodb/mongodb-find.png?height=387&width=400)
+  ![mongodb find collection](https://sites.google.com/site/tadpole10image/_/rsrc/1375691695222/commons/MongoDBFindCollection.png?height=387&width=400)
 
 1. Collection 검색 창
+ - 조건은 다음과 같이 입력합니다. op field 가 query인 항목을 검색한다고 하면 다음과 같습니다. {op : 'query'}
  - Find : 검색 정보를 입력 합니다  예를 들어 위의 캡쳐화면에서는 item_id가 7인 정보를 검색하는 예제입니다.
  - Field : 위의 캡쳐화면에서 검색 결과 필드를 quantity를 보여줍니다. 만약에 모든 Field를 보여주려면 입력하지 않습니다.
  - Sort : 위의 캡쳐화면에서 필드 quantity를 내림차순으로 검색합니다. 
  - Skip : 검색 결과 중에 Skip합니다.
  - Limit : 검색 결과 중의 조건을 100건 만 표시합니다.
-2. Show Console 버튼 : 검색 조건과 query explain 정보를 다이얼로그 화면으로 오픈합니다.
- - Search 버튼 : 검색을 시작합니다.
+2. 쿼리 플랜 : 검색 조건의 query explain 정보를 다이얼로그 화면을 오픈합니다.
+ - 서버 메시지 : 검색 중에 서버에서 발생한 메시지 다이얼로그 화면을 오픈합니다.
+ - 검색 : 검색을 시작합니다.
 3. 검색 결과를 출력합니다.
- - Tree View : 검색 결과를 Tree 형태로 출력합니다.  Value클릭하여 값을 수정 할수 있습니다.
- - Table View : 검색 결과를 Table 형태로 출력합니다. row를 선택하면 디테일 정보 다이얼로그를 오픈합니다.
- - Text View : 검색 결과를 Text 형태로 출력합니다.
+ - Tree View : 검색 결과를 Tree 형태로 출력합니다.  Value클릭하여 값을 수정 할수 있습니다. 결과를 더블클릭하면 JSON형식으로 표시됩니다.
+ - Table View : 검색 결과를 Table 형태로 출력합니다. 결과를 더블클릭하면 TREE형식으로 표시됩니다.
  - Tadpole Message : 검색 실패시 정보를 출력합니다.
 4. 검색 결과에 따른 명령을 수행합니다.
 
