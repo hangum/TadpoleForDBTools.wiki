@@ -3,7 +3,7 @@
 - 작성일 : 2013.08.04
 - 작성자 : Cho HyunJong(hangum@gmail.com)
 
-올챙이는 웹브라우저를 이용하여 DB에 접속하여 사용하는 쿼리 툴입니다. 다양한 DB를 웹브라우저에서 접속하여 사용하고 정보를 공유하거나 제한하여 사용하도록 합니다.  올챙이의 최종 목표는 DB의 HUB 입니다. 
+올챙이는 웹 기반 DB 관리 도구입니다. 웹 브라우저에서 올챙이를 통해 다양한 DB로 접속할 수 있고, 정보의 개방성을 조절할 수 있습니다. 올챙이의 최종 지향은 DB HUB 입니다.
  - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
  - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
  - 기부는 Paypal로 받고 있습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
@@ -22,10 +22,10 @@
  - MongoDB : 2.0.5 ~
 
 올챙이는 몇가지 사용자 메뉴얼을 준비 되어 있습니다.
- - [MongoDB 사용자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor)
- - [개발자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor)
+- [RDB 사용자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor)
+- [개발자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor)
 
-본 문서는 RDB 위주로 설명합니다. 
+본 문서는 RDB 위주로 설명합니다.
 
 ## 설치
 1. JAVA 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
