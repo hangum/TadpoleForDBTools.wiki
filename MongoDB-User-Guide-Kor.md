@@ -28,10 +28,11 @@
 본 문서는 MongoDB 위주로 설명합니다.
 
 ## 설치
-1. java 1.6.x 이상이 설치 되어 있어야 합니다.
-2. 지원시스템 : 데스크톱(linux, mac, windown), Tomcat 6.x
+1. JAVA 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
+2. 지원시스템 : 데스크톱(Linux, Mac, Windows), Tomcat 6.x
+ - 사용하려는 시스템이 보이지 않는다면 문의(adi.tadpole@gmail.com)하여 주십시오.
 3. [다운로드](https://code.google.com/p/tadpole-for-db-tools/downloads/list) 받아서 적당한 디렉토리에 압축을 풉니다.
-4. [사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오. ](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
+4. 사용하시다가 문제나 궁금하신 부분은 [이슈](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)시스템을 이용하여 주십시오.
 
 ## 시작
 
