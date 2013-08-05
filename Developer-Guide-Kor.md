@@ -91,7 +91,9 @@ _시작시 아규먼트 설명은 다음을 참고합니다. https://github.com/
 15. user_info_data : 사용자 데이터
 16. user_role : 사용자 권한 
 
-디비의 스크립트는 https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.tadpole.commons.sql/src/com/hangum/tadpole/commons/sql/query/internal/system/Tadpole-System-Common.xml 를 참고합니다.
+디비의 스크립트는 
+- 시스템 DB 생성스크립트는 [다음](https://github.com/hangum/TadpoleForDBTools/tree/master/targetProject/docs/erd)을 참조하세요.
+- 시스템 DB 쿼리는 [다음](https://github.com/hangum/TadpoleForDBTools/blob/master/com.hangum.tadpole.commons.sql/src/com/hangum/tadpole/commons/sql/query/internal/system/Tadpole-System-Common.xml)을 참조하세요.
 
 ![EngineERD](https://sites.google.com/site/tadpole10image/_/rsrc/1375672003265/commons/SystemERD.png)
 
