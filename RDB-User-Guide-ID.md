@@ -39,7 +39,7 @@ Selamat Datang di Tadpole! Ini adalah DB Query tool berbasis web. Sekarang kami 
 
 ### Otorisasi
 1. **Admin** - Dapat melihat semua DB (kecuali password) dan DAFTAR PENGGUNA dalam sistem dan manajemen.
-2. **Manajer** - Manajemen kelompok pengguna. Manajer - 1:1 pemetaan kelompok pengguna dan perlu Admin menerima untuk pertama kalinya.
+2. **Manajer** - Manajemen anggota kelompok. Manajer - 1:1 pemetaan anggota kelompok dan perlu Admin menerima untuk pertama kalinya.
 3. **Pengguna** - Pengguna adalah pengguna nyata. Pengguna harus mendaftar sebagai anggota kelompok. Bila Anda mendaftar sebagai pengguna baru, manajer perlu menerima permintaan pendaftaraan Anda.
 4. Cobalah untuk login, Anda akan mendapatkan informasi tentang DB dan informasi kontrol pengguna dengan tombol Toolbar.
 (** Ketika membuat grup atau pengguna baru, manajer harus setuju untuk otoritas pengguna. Kemudian mereka dapat menggunakannya. **)
@@ -47,3 +47,11 @@ Selamat Datang di Tadpole! Ini adalah DB Query tool berbasis web. Sekarang kami 
 ![toolbar-1](https://sites.google.com/site/tadpoleimage/home/toolbar-authority.png?attredirects=0)
 
 ![authority-1](https://sites.google.com/site/tadpoleimage/_/rsrc/1347823433345/home/user-authority.png?height=207&width=320)
+
+### Membuat pengguna baru
+
+1. Klik tombol "New".
+
+![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
+
+Pengguna harus mendaftar sebagai anggota kelompok. Kelompok yang menggunakan berbagi "group member" dan "db", "user SQL statement", "ERD". Jika Anda mendaftar sebagai pengguna baru, menggunakan kemungkinan untuk menerima sebagai salah satu dari anggota kelompok.
