@@ -55,3 +55,13 @@ Selamat Datang di Tadpole! Ini adalah DB Query tool berbasis web. Sekarang kami 
 ![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
 
 Pengguna harus mendaftar sebagai anggota kelompok. Kelompok yang menggunakan berbagi "group member" dan "db", "user SQL statement", "ERD". Jika Anda mendaftar sebagai pengguna baru, menggunakan kemungkinan untuk menerima sebagai salah satu dari anggota kelompok.
+
+
+### Seluruh pandangan Tadpole
+
+![Tadpole part](https://sites.google.com/site/tadpoleimage/_/rsrc/1348040599312/home/tadpole%20all%20part.png?height=327&width=400)
+
+1. **Toolbar** : Koneksi DB, menyimpan, otoritas (jika itu adalah 'manajer' atau 'admin'), lingkungan dan sebagainya.
+2. **Connection Manager** : Buat DB baru, menghapus, permintaan pengguna, manajemen ERD.
+3. **Object Explorer** : Tampilkan daftar Obyek 'dari pilih ke Connection Manager.
+4. **Main UI** : Tampilkan DB QUREY EDITOR, MongoDB penampil profil dan penampil pekerjaan utama.
