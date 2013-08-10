@@ -65,3 +65,14 @@ Pengguna harus mendaftar sebagai anggota kelompok. Kelompok yang menggunakan ber
 2. **Connection Manager** : Buat DB baru, menghapus, permintaan pengguna, manajemen ERD.
 3. **Object Explorer** : Tampilkan daftar Obyek 'dari pilih ke Connection Manager.
 4. **Main UI** : Tampilkan DB QUREY EDITOR, MongoDB penampil profil dan penampil pekerjaan utama.
+
+
+# Koneksi Manajer
+Koneksi Manajer : Membuat dan menghapus dan semua pekerjaan.
+Database terdaftar pada Koneksi Manager: Hal ini dimungkinkan untuk berbagi dan menggunakan anggota kelompok.
+
+## Menambah DB and Menggunakannya
+Klik tombol pertama pada toolbar atau klik ganda pada database.
+Dan atau pilih database -> Lihat halaman koneksi database untuk klik kanan pada mouse.
+
+![connection manager](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041948069/connection-manager/connectijonManager-1.png)
