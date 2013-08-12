@@ -10,11 +10,11 @@ The goal is DB Hub for any DB. What a wonderful tool!
 
 Homepage : https://github.com/hangum/TadpoleForDBTools/wiki
 License : LGPL 
-
-기부는 Paypal로 받고 있습니다. 기부방법 및 기부자는 다음을 참조 하세요.
-올챙이에 관련문의 : TADPOLE(adi.tadpole@gmail.com)
-현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, MongoDB를 지원합니다. 각 Database는 다음버전으로 테스트 되었습니다.
-
+Donate through Paypal
+ 기부방법 및 기부자는 다음을 참조 하세요.
+Contact : TADPOLE(adi.tadpole@gmail.com)
+Now we are supporting - Amazon RDS, CUBRID, MarisDB, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB. 
+# Test version
 Amazon RDS : aws-java-sdk-1.4.7
 CUBRID : 8.4.x ~
 Oracle : 10g ~
