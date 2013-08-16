@@ -1,3 +1,12 @@
+### 1.0.1 (2013.08.17)
+1. 인도네시아 RDB메뉴얼이 작성되고 있습니다.(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID)
+2. 국제화 하기위한 transfex.com에 올챙이 사이트를 만들었습니다.(https://www.transifex.com/projects/p/tadpole-db-hub/)
+2. MongoDB 인스턴스 모니터링이 개발완료 되었습니다. 
+ ![mongodb-instance](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-prn2/1098063_553710577998554_2024921907_n.jpg)
+3. 올챙이 엔진 DB를 이제 MySQL(MariaDB)도 지원되도록 개발완료 되었습니다.
+4. 올챙이 엔진 DB를 export, import 하는 기능이 개발 되었습니다.(https://github.com/hangum/TadpoleForDBTools/issues/194)
+5. 기타 다양한 버그 픽스 및 기능 개선이 되었습니다.
+
 ### Beta (2013.07.25)
 1. Oracle, MSSQL, MariaDB, MySQL DDL Script 보는 기능 완료.
 
