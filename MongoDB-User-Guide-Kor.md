@@ -45,7 +45,7 @@
 - [ERD](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#erd)
 - [Import](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#import)
 - [Session List](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#session-list)
-- [User Management](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#user-management
+- [User Management](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#user-management)
 
 ## 설치
 1. JAVA 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
