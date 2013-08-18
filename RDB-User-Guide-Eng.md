@@ -110,190 +110,81 @@ A toolbar is a GUI widget on which on-screen buttons, icons, menus, or other inp
 - Show history information all DB.
 - Show environment information.
 - Show bug, request issues.(need to Github account)
-- Show system prefernces.
-- Close button.(If standalone, program shotdown, or run Tomcat, logout)
+- Show system preferences.
+- Close button.(If standalone, program shutdown, or run Tomcat, logout)
 
 ### Database List
-등록된 연결 가능한 DB목록이 표시되며 동일한 그룹에 속하는 사용자와 연결정보를 공유하여 사용 합니다.  
+Display DB list which do allow the connections. Use shared connection information to user in same groups. 
+#### Add DB and Use
+Only Manager permission user can add DB.
 
-#### 디비 등록 및 활용
-DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다. 
-
-#### 디비등록 : 툴바의 ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) 버튼을 누르세요. 
+#### Add DB : Toolbar ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) click.
 
 ![connection dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375457280529/commons/dbConnectDialog.png?height=400&width=339)
 
+1. 연결하고자 하는 DB 목록 입니다.
+2. 올챙이에서 관리 하는 시스템 정보 입니다.
+ - 운영 타입 : 입력하려는 DB의 운영 타입을 입력합니다. 
+ - 운영 타입 -> Production Server : 운영 DB로 등록하여 일반 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있으며, 에디터의 테두리를 빨간색으로 표시하여 식별이 용이하도록 하였습니다.
+ - 운영 타입 -> Developer Server : 개발용 DB로 등록하며 권한에 제약없이 모든작업이 가능합니다.
+ - 운영 타입 -> Others Server : 기타용도의 DB로 등록하며 권한에 제약없이 모든작업이 가능합니다.
+ - 그룹 : DB의 연결 정보를 사용 용도나 업무 연관성에 따라 그룹별로 등록하여 관리할 수 있습니다.
+ - 이름 : DB가 데이터베이스 탐색기에서 표시될 이름을 입력합니다. 
+3. 1번 항목에서 선택 된 데이터 베이스 정보를 입력합니다.
+4. 2번 항목에서 연결된 정보의 부가 정보 입니다.
+ - Readonly Connection : 연결된 디비는 삭제, 수정 조작명령을 할 수 없습니다.  SQL Editor에서 SELECT 명령만 가능한 연결을 합니다.
+ - Auto Commit : SQL Editor에서 INSERT, UPDATE, DELETE 쿼리 실행후 DBMS에 자동또는 수동 Commit 여부를 지정합니다.
+ - Table Filters : 오브젝트 탐색기에 목록을 표시하거나 숨길 테이블에 대한 필터링 대상을 등록하고 관리합니다.
+ - Profile : 사용자가 SQL Editor에 입력한 쿼리를 저장하며 쿼리내용, 실행소요시간, 정상처리여부 등을 저장합니다.
+ - Show Tables : 오브젝트 탐색기의 테이블 목록을 보여줄지 여부를 설정합니다. 단일 스키마에 대량의 테이블이 존재할때 해당 테이블을 표시하지 않도록 하여 사용자 화면의 반응속도가 과도하게 느려지는것을 방지할 수 있습니다. 
+ - SELECT가 아닌SQL 문은 확인 후 실행 : SQL Editor에서 SELECT 이외의 모든 쿼리는 실행 전에 사용자에게 확인 후 실행 하도록 합니다.
+5. 입력 된 DB를 테스트, 저장, 취소합니다.
+ - Test Connection : 2번 항목에 입력한 정보로 DB연결이 가능한지 확인 후 결과를 표시합니다.
+ - 확인 : 입력된 DB 연결정보를 등록 합니다.
+ - 취소 : DB 등록 작업을 취소하고 등록작업을 종료합니다.
 
-1. SQL Toolbar : Execute the SQL statement in the query editor. 
-Print SQL results by standard rules in the configuration window.
-For example, only once in query result, setting the row numbers and row numbers of page.
- - Execute : The shell command execute in the query editor. 
-If there is select the block with mouse in the query editor, execute the block query statement and display the result in the query editor.
- - Execute ALL : Displaying about executes all SQL statements in the query editor.
- - Execute Plan : Displaying about describes the SQL statements EXPLAIN PLAN, and explains how to interpret its output.
- - Format SQL : Sorting SQL statements formatter/beautifier.
- - SQL to Application : Converting SQL statements to Java or PHP.
- - Download SQL : Downloding SQL statements to local file.
-2. Query editor : Executing DML, DDL statements.
- - Query statements is ; or , or mouse drag or mouse blocks -> setting a SQL query.
-3. SQL Results 
- - Result Set : Displaying SQL execute result. If you double-click column of result, display the pop-up for data. And if you click the "Export CSV Data", export data.
+주의) SQLite 인 경우 Tadpole DB Hub가 실행중인 컴퓨터의 하드디스크의 절대경로입니다. 사용자가 접속한 컴퓨터의 로컬 경로가 아니므로 주의 해야 합니다.  
 
- - Query History : Saving all SQL statements and scripts executed. If you click "SQL Load", it is possible to re-execute. And if you click "Export Recall Data", you can save history datas to local file.
-- Tadpole Message : An error occurred while executing a query.
-4. List of shortcuts
- - Help shortcuts : Ctrl + Shift + l. Press "Esc" to close.
- - Save, Ctrl + S
- - Execute Query, Ctrl + enter
- - Execute Query, F5
- - Execute Plan, Ctrl + E
- - Query Format, Ctrl + Shift + F
- - Query History, Ctrl + H
- - To Lower case, Ctrl + Shift + Y
- - To Upper case, Ctrl + Shift + X
- - Shortcut Help, Ctrl + Shift + L
- - Clear page, F7
- - Select All, Ctrl + A
- - Go to Line, Ctrl + L
- - Copy text, Ctrl + C
- - Past text, Ctrl + V
+#### 연결된 DB
+DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시됩니다. 또한, DB의 SQL Editor창이 열립니다.
 
-------
+![connection-2](https://sites.google.com/site/tadpole10image/_/rsrc/1375460036358/commons/DatabaseManagement.png)
 
-
-### Authorization
-1. Admin - management all DB(except password) and users.
-2. Manager - management user groups. Shared DB and resource with users. Need to Admin accept for the first time and can create, delete DB. User can't create DB.
-3. DBA - can see all of DB(except password) and USER LIST and management execute query of users.
-4. User is real user. User must register as a group member. When you register as a new user, need to Manager accept. Shared users's query with the other users.
-
-![toolbar-1](https://sites.google.com/site/tadpoleimage/home/toolbar-authority.png?attredirects=0)
-
-![authority-1](https://sites.google.com/site/tadpoleimage/_/rsrc/1347823433345/home/user-authority.png?height=207&width=320)
-
-### Create a new user
-1. Click the New button in the login page.
-
-![new user](https://sites.google.com/site/tadpoleimage/_/rsrc/1347689207067/home/newuser.png?height=117&width=200) 
-Users must register as a group member. The group using share "group member" and "db", "user SQL statement", "ERD". If you register as a New User, using a possible to accept as a one of a group member. (Look at the grant page)
-
-### The whole view of Tadpole
-
-![Tadpole part](https://sites.google.com/site/tadpoleimage/_/rsrc/1348040599312/home/tadpole%20all%20part.png?height=327&width=400)
-
-1. Toolbar : Connection DB, save, authority(if it is a 'manager' or an 'admin' user), environment and so on.
-2. Connection Manager : Create new DB, delete, user query, ERD management. 
-3. Object Explorer :  Show the Object' list of select to the Connection Manager.
-4. Main UI : Show the DB QUREY EDITOR, MongoDB profile viewer and main job viewer. 
-
-# Connection Manager
-Connection Manager : It begin database' create and delete and of all the jobs.
-The database registered of Connection Manager : It is possible to share and using the group members.
-
-## Add DB and Use
-Click the first button of toolbar or double click database.
-And or database select -> See open database connections page to right-click on a mouse.
-
-![connection manager](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041948069/connection-manager/connectijonManager-1.png)
-
-
-**Database connection veiw -**
-![connection dialog](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041987073/connection-manager/connection%20dialog.png?height=400&width=336)
-
-1. Connections to a database
-2. Real database information
-3. Database lists of connected
-4. Delete, save button
-Notice) When you use the SQLite, this Tadpole For DB Tools is a absolute path of local directory by  installation area. Carefully! It is not USER's COMPUTER.  
-
-When connected to database, displays the database by added Connection Manager.
-
-![connection-2](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041971437/connection-manager/connectijonManager-2.png)
-
-1. If you select Database, show the database table information at the Object Explorer.
-2. After you select the Database and if you right click on a mouse, displays the action that you can do the database.
- - Open the edit window, when you click the Edit SQL.
- - Close the database, when you click the Disconnect Database. Delete is possible on the Connection Dialog.
- - If you click a ERD, you can see ERD for all databases and you can see ERD for unit tables. 
- - Create DML is on display in a edit window templet of CREATE TABLE, VIEW, Index, Procedure, Function, Trigger.
-3. When you double-click the database, a edit window is open and that(SQL and so on) can be executed.
-
+1. DB는 'DB아이콘 [D] 등록이름 (개정정보)' 표시 됩니다.  ![DB name tag](https://sites.google.com/site/tadpole10image/_/rsrc/1375460505246/commons/DBNameTag.png)
+ - 첫 번째는 DB의 종류입니다.
+ - [D]는 Developer Server의 약어입니다. Production Server는 [P]로 표시되면 Others Server는 [O]로 표시됩니다.
+ - 등록화면에서 입력했던 이름 입니다.
+ - 등록했던 DB의 계정 정보입니다. (일반사용자 권한의 유저는 보이지 않습니다)
+2. DB를 선택하면, '오브젝트 탐색기'에 Object(예를 들어. 선택된 DB의 Tables, Views, Indexes, Procedures, Functions, Trigger 등을 관리합니다.)가 표시됩니다.
+3. DB를 더블 클릭하면 SQL Editor창이 열립니다.
+4. DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한에 따라 실행 가능한 액션이 표시 됩니다. 
+ - Refresh : '데이터베이스 목록'창을 최신정보로 다시 조회합니다.
+ - SQL 쿼리 창 : SQL Editor 창이 열립니다.
+ - Administer -> Session List : DB의 Session List를 보여줍니다. 
+ - Administer -> Delete Database : DB를 삭제합니다. 모든 사용자의 DB 연결정보가 삭제되니 신중하게 선택해야 합니다.
+ - ERD -> 모든 테이블 ERD : DB의 모든 테이블의 참조무결성 제약조건을 기준으로 하여 관계를 표시합니다.
+ - ERD -> ERD 기본창 생성 : ERD을 그릴 수 있는 창이 표시 되며 '오브젝트 탐색기'에서 테이블들을 끌어다 놓을 수 있습니다.
+ - DML 생성 : CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 SQL Editor에 표시합니다.
 
 ## Object Explorer
-If database selected in the Connection Manager, display Table, View, Indexes information of Object Explorer'  DB.
+If database selected in the Database List, display Table, View, Indexes, Procedures, Functions, Triggers information of Object Explorer'.(Display current running objects)
 
-![objectExplorer](https://sites.google.com/site/tadpoleimage/_/rsrc/1348116981527/object/ObjectExplorer.png?height=400&width=273)
+![objectExplorer](https://sites.google.com/site/tadpole10image/_/rsrc/1375544684382/commons/ObjectExplorer.png?height=400&width=195)
+
+Explain table based and same the other object(Views, Indexes, Procedures..).
+
+1. Search table name. 
+ - Input Object name and command enter. 
+ - Don't care upper case and lower case.
+2. Dispaly table name, description. Dispaly column list of ③, when you click the table name.
+ - Double click Table name -> display select query in SQL Editor.
+ - Table 이름에 마우스 포인터를 올려 놓으면 코멘트가 툴팁으로 표시 됩니다.
+ - Oracle, MSSQL DB는 Comment를 그리드에서 직접 수정할 수 있습니다.
+3. ②에서 선택 된 Table의 Column정보를 표시합니다. 
+ - Oracle, MSSQL DB는 Comment를 그리드에서 직접 수정할 수 있습니다.
+4. Procedure는 Procedure 실행 버튼이 존재 합니다. [다음] 
 
 1. Display columns information from table when you select a table.
 2. Select Table > Right-click and select Create >  You can for instance create automatically scripts to create the table
 3. Select Table > Right-click and select Drop table
 4. Select Table > Right-click  and Automatically scripts to SELECT, INSERT, UPDATE, DELETE the table in the SQL Editor.
-
-5. To change the data of a table, double click the table.
- - But if you change a data, they need to primary key of a table.
- - WHERE : select table again in the table.
- - FILTER : filtering the page.
- - UPDATE :  To change edit mode, double click the column of a table.
- - If you finish the update, click the save button and save of datas.
-
-![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
-
-## SQL Editor
-SQL Editor is a database query editor window. Double click the database in the Connection Manager or executing SQL Queries using templet.
-
-![sqleditor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348118271804/sql-editor/sql%20editor.png?height=450&width=410)
-
-1. SQL Toolbar : Execute the SQL statement in the query editor. 
-Print SQL results by standard rules in the configuration window.
-For example, only once in query result, setting the row numbers and row numbers of page.
- - Execute : The shell command execute in the query editor. 
-If there is select the block with mouse in the query editor, execute the block query statement and display the result in the query editor.
- - Execute ALL : Displaying about executes all SQL statements in the query editor.
- - Execute Plan : Displaying about describes the SQL statements EXPLAIN PLAN, and explains how to interpret its output.
- - Format SQL : Sorting SQL statements formatter/beautifier.
- - SQL to Application : Converting SQL statements to Java or PHP.
- - Download SQL : Downloding SQL statements to local file.
-2. Query editor : Executing DML, DDL statements.
- - Query statements is ; or , or mouse drag or mouse blocks -> setting a SQL query.
-3. SQL Results 
- - Result Set : Displaying SQL execute result. If you double-click column of result, display the pop-up for data. And if you click the "Export CSV Data", export data.
-
- - Query History : Saving all SQL statements and scripts executed. If you click "SQL Load", it is possible to re-execute. And if you click "Export Recall Data", you can save history datas to local file.
-- Tadpole Message : An error occurred while executing a query.
-4. List of shortcuts
- - Help shortcuts : Ctrl + Shift + l. Press "Esc" to close.
- - Save, Ctrl + S
- - Execute Query, Ctrl + enter
- - Execute Query, F5
- - Execute Plan, Ctrl + E
- - Query Format, Ctrl + Shift + F
- - Query History, Ctrl + H
- - To Lower case, Ctrl + Shift + Y
- - To Upper case, Ctrl + Shift + X
- - Shortcut Help, Ctrl + Shift + L
- - Clear page, F7
- - Select All, Ctrl + A
- - Go to Line, Ctrl + L
- - Copy text, Ctrl + C
- - Past text, Ctrl + V
-
-## ERD
-ERD select a database in the Connection Manager and select the ERD of toolbar ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), after select database,
-click the right-button and you can execute ![erd-popup](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150869437/dg/erd-popupmenu.png?height=88&width=400).
-
-1. All Table ERD : Arrange all tables of the database in the ERD editor. 
-2. Create ERD Diagram : To open a ERD editor for ERD arrange user only wants tables
-Drag & drop SQL editer after select mouse on Tables of Object Explorer what users wants tables.
-
-![erd](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150584512/dg/erd.png?height=367&width=400)
-
-Table auto sort option : Open a popup window after a button right-click in the editor and click 'Tree Auto Layout'. So sorting user of user lists in a visually readable format.
-
-# Configuration
-![preference](https://sites.google.com/site/tadpoleimage/_/rsrc/1348126851235/preference/preference.png?height=344&width=400)
-
-Right-click and click 'Tree Auto Layout'  button > Sorting texts by readability
-1. General tab :  input separator when you try to Session and Export.
-2. MongoDB tab : Setting the default limit count and max count information.
-3. RDB tab : Setting the select limit value and page count value.
-4. User tab : Change user password.
