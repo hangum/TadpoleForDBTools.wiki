@@ -96,7 +96,69 @@ And delete apache-tomcat-6.x.x/work directory.
 4. Main UI(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#sql-editor) : Show the DB Query editor, MongoDB profile viewer and main job viewer. 
 
 
+### Toolbar
+A toolbar is a GUI widget on which on-screen buttons, icons, menus, or other input or output elements are placed. And limited permission. 'Manager' can user all function, 'User' can't create DB, delete, profile functions.
 
+![toolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375543100420/commons/toolbar.png)
+
+- Show connection DB window.
+- Save data in current SQL Editor.
+- Show SQL Editor selected 'Database List' window. 
+- Show ERD Editor selected 'Database List' window.
+- Delete shared resources selected 'Database List' window.
+- Show user, db information.
+- Show history information all DB.
+- Show environment information.
+- Show bug, request issues.(need to Github account)
+- Show system prefernces.
+- Close button.(If standalone, program shotdown, or run Tomcat, logout)
+
+### Database List
+등록된 연결 가능한 DB목록이 표시되며 동일한 그룹에 속하는 사용자와 연결정보를 공유하여 사용 합니다.  
+
+#### 디비 등록 및 활용
+DB의 등록은 관리자 권한을 가진 사용자만 할 수 있습니다. 
+
+#### 디비등록 : 툴바의 ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) 버튼을 누르세요. 
+
+![connection dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375457280529/commons/dbConnectDialog.png?height=400&width=339)
+
+
+1. SQL Toolbar : Execute the SQL statement in the query editor. 
+Print SQL results by standard rules in the configuration window.
+For example, only once in query result, setting the row numbers and row numbers of page.
+ - Execute : The shell command execute in the query editor. 
+If there is select the block with mouse in the query editor, execute the block query statement and display the result in the query editor.
+ - Execute ALL : Displaying about executes all SQL statements in the query editor.
+ - Execute Plan : Displaying about describes the SQL statements EXPLAIN PLAN, and explains how to interpret its output.
+ - Format SQL : Sorting SQL statements formatter/beautifier.
+ - SQL to Application : Converting SQL statements to Java or PHP.
+ - Download SQL : Downloding SQL statements to local file.
+2. Query editor : Executing DML, DDL statements.
+ - Query statements is ; or , or mouse drag or mouse blocks -> setting a SQL query.
+3. SQL Results 
+ - Result Set : Displaying SQL execute result. If you double-click column of result, display the pop-up for data. And if you click the "Export CSV Data", export data.
+
+ - Query History : Saving all SQL statements and scripts executed. If you click "SQL Load", it is possible to re-execute. And if you click "Export Recall Data", you can save history datas to local file.
+- Tadpole Message : An error occurred while executing a query.
+4. List of shortcuts
+ - Help shortcuts : Ctrl + Shift + l. Press "Esc" to close.
+ - Save, Ctrl + S
+ - Execute Query, Ctrl + enter
+ - Execute Query, F5
+ - Execute Plan, Ctrl + E
+ - Query Format, Ctrl + Shift + F
+ - Query History, Ctrl + H
+ - To Lower case, Ctrl + Shift + Y
+ - To Upper case, Ctrl + Shift + X
+ - Shortcut Help, Ctrl + Shift + L
+ - Clear page, F7
+ - Select All, Ctrl + A
+ - Go to Line, Ctrl + L
+ - Copy text, Ctrl + C
+ - Past text, Ctrl + V
+
+------
 
 
 ### Authorization
