@@ -201,9 +201,11 @@ Select Table > Right-click and select Create > Here is the functions.
 - View DDL : Display selected DDL table in SQL Editor.
 - Table Data Editor : Display data to grid for modify data of table.
 
+## SQL Editor
+SQL Editor is a database query editor window. Double click the database in the 'Database List' Manager or executing SQL Queries using templet. 'Object explore'
+SQL Editor는 사용자가 실제 쿼리문을 실행하는 창입니다.  '데이터베이스 목록'에서 DB를 더블 클릭하거나, '오브젝트 탐색기'에서 테이블을 더블 클릭 하거나, 템플릿을 실행하면 SQL Editor창을 사용할 수 있습니다.
+SQL Editor 창에서는 Query를 구분하는 단위는 세미콜론(;)입니다. Procedure를 생성하면 세미콜론(;)이 여러개 입력되어 작성규칙에 위배 되는데, 이런 경우는 마우스로 블럭을 지정하여 실행해야 합니다.
+SQL Editor 창에서 Ctrl + Space(Mac은 Command + Space)를 누르면 테이블 목록이 표시되며 표시된 목록에서 선택하여 쿼리를 작성할 수 있습니다.
 
+![sqleditor](https://sites.google.com/site/tadpole10image/_/rsrc/1375548583021/commons/SQLEditor-main.png?height=400&width=309)
 
-1. Display columns information from table when you select a table.
-2. Select Table > Right-click and select Create >  You can for instance create automatically scripts to create the table
-3. Select Table > Right-click and select Drop table
-4. Select Table > Right-click  and Automatically scripts to SELECT, INSERT, UPDATE, DELETE the table in the SQL Editor.
