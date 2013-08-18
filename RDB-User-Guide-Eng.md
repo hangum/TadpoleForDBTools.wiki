@@ -27,11 +27,6 @@ Tadpole lets you creatively focus on your project by simply the amount of work n
  - SQLite : 3.7.2 ~
  - MongoDB : 2.0.5 ~
 
-## System Requirements
-1. Java 6+ 
-2. LINUX, MAC, WINDOW, Tomcat 6.x
-3. Download - https://code.google.com/p/tadpole-for-db-tools/downloads/list
-
 ## Documentation
 - [RDB User guide](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor)
 - [Development guide](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor)
@@ -60,18 +55,33 @@ This is explain for RDBMS.
 - [Executed SQL Management](https://github.com/hangum/TadpoleForDBTools/wiki/_preview#executed-sql-management)
 
 
+## Install
+1. JAVA 1.6.x(Mac 1.7.x) 
+2. Linux, Mac, Windows, Tomcat 6.x (If you want to user the other O.S, connect me : **adi.tadpole@gmail.com**)
+3. Download - https://code.google.com/p/tadpole-for-db-tools/downloads/list
+4. Reference more : https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open
+
 
 ## Getting Started
 
-### Install independence
-1. Install tadpole-for-db-tools\tadpole-standalone.exe.
-2. After install, automatically Install a web-browser(OR you can install the TadpoleForDBToolsStartup by double click).
+### Standalone installation
+1. Execute TadpoleDBHub-1.x.x\tadpole-standalone.exe
+2. After install, automatically run a web-browser(OR you can install the TadpoleForDBToolsStartup by double click).
 It will happen to you when you first start that you can't find the page to the web-browser cause engine is starting. Don't freak out. Let's click F5(Refresh).
 3. Open the web-browser and start 'http://127.0.0.1:10081/tadpole'
+ps) Tadpole DB is TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system.db. Please install new version and backup.
 
 ### Install Tomcat
 1. The WAR file should be in the webapp directory path. And Tomcat should be installed and running.
 2. If the context root is tadpole, start http://127.0.0.1:8080/tadpole/tadpole in the web-browser.
+
+### Tomcat 실행
+1. Did you have installed Tadpole before? OK. Please backup a apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db file.
+And delete apache-tomcat-6.x.x/work directory.
+2. Change war name to tadpole.war from TadpoleDBHub1.x.x-tadpole.war.
+3. The WAR file should be in the webapp directory path. And Tomcat should be installed and running. 
+4. If the context root is tadpole, start http://127.0.0.1:8080/tadpole/tadpole in the web-browser.
+5. If you upgrade to datas of old data, copy to tadpole-system.db from a backup file(number1. apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db) in same directory.
 
 ## Login
 ![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
