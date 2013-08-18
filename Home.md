@@ -58,16 +58,17 @@ Demo Video
 
 Document
 -
-* RDB Turorial 
- - http://www.cubrid.org/wiki_apps/entry/tadpole-sql-client-tutorial
 * Developer Guide 
  - https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng
  - https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-kor
-* User Guide : 
+* RDB User Guide
  - https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor
  - https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng
  - https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID
+* MongoDB User Guide
  - https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor
+* RDB Tutorial 
+ - http://www.cubrid.org/wiki_apps/entry/tadpole-sql-client-tutorial
 
 Demo Site
 -
