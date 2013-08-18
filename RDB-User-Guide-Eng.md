@@ -176,13 +176,31 @@ Explain table based and same the other object(Views, Indexes, Procedures..).
 1. Search table name. 
  - Input Object name and command enter. 
  - Don't care upper case and lower case.
-2. Dispaly table name, description. Dispaly column list of ③, when you click the table name.
+2. Display table name, description. Display column list of ③, when you click the table name.
  - Double click Table name -> display select query in SQL Editor.
- - Table 이름에 마우스 포인터를 올려 놓으면 코멘트가 툴팁으로 표시 됩니다.
- - Oracle, MSSQL DB는 Comment를 그리드에서 직접 수정할 수 있습니다.
-3. ②에서 선택 된 Table의 Column정보를 표시합니다. 
- - Oracle, MSSQL DB는 Comment를 그리드에서 직접 수정할 수 있습니다.
-4. Procedure는 Procedure 실행 버튼이 존재 합니다. [다음] 
+ - Display comments on table name Table to mouseover event.
+ - You can modify comment in grid windows for Oracle, MSSQL DB.
+3. Display column of table information selected ②. 
+ - You can modify comment in grid windows for Oracle, MSSQL DB.
+4. There is Procedure run button in Procedure. [Next] 
+
+Select Table > Right-click and select Create > Here is the functions.
+(It is different as permission.)
+
+![Object Explorer popup](https://sites.google.com/site/tadpole10image/_/rsrc/1375546666057/commons/object-explorer-popup.png)
+
+- Create Table : Create to SQL Editor what create table query in template.
+- Drop Table : Drop the table.
+- Refresh Table : Refresh Table List.
+- Generate Sample Data : Display dialog generate sample data selected table to Oracle.
+- Generate Statement : Select : 선택된 Table의 Select문이 SQL Editor에 표시됩니다.
+- Generate Statement : Insert : 선택된 Table의 Insert문이 SQL Editor에 표시됩니다.
+- Generate Statement : Update : 선택된 Table의 Update문이 SQL Editor에 표시됩니다.
+- Generate Statement : Delete : 선택된 Table의 Delete문이 SQL Editor에 표시됩니다.
+- View DDL : 선택된 Table의 DDL 문이 SQL Editor에 표시됩니다.
+- Table Data Editor :  해당 테이블의 데이터를 직접 수정할 수 있도록 그리드에 데이터를 표시합니다.
+
+
 
 1. Display columns information from table when you select a table.
 2. Select Table > Right-click and select Create >  You can for instance create automatically scripts to create the table
