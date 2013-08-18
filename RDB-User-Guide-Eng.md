@@ -166,6 +166,7 @@ DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시
  - ERD -> ERD 기본창 생성 : ERD을 그릴 수 있는 창이 표시 되며 '오브젝트 탐색기'에서 테이블들을 끌어다 놓을 수 있습니다.
  - DML 생성 : CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 SQL Editor에 표시합니다.
 
+< 윗 부분 작업예정, 아랫 부분 작업 중 : 20130818 전수현>
 ## Object Explorer
 If database selected in the Database List, display Table, View, Indexes, Procedures, Functions, Triggers information of Object Explorer'.(Display current running objects)
 
@@ -193,12 +194,12 @@ Select Table > Right-click and select Create > Here is the functions.
 - Drop Table : Drop the table.
 - Refresh Table : Refresh Table List.
 - Generate Sample Data : Display dialog generate sample data selected table to Oracle.
-- Generate Statement : Select : 선택된 Table의 Select문이 SQL Editor에 표시됩니다.
-- Generate Statement : Insert : 선택된 Table의 Insert문이 SQL Editor에 표시됩니다.
-- Generate Statement : Update : 선택된 Table의 Update문이 SQL Editor에 표시됩니다.
-- Generate Statement : Delete : 선택된 Table의 Delete문이 SQL Editor에 표시됩니다.
-- View DDL : 선택된 Table의 DDL 문이 SQL Editor에 표시됩니다.
-- Table Data Editor :  해당 테이블의 데이터를 직접 수정할 수 있도록 그리드에 데이터를 표시합니다.
+- Generate Statement : Select : Display selected select query of table in SQL Editor.
+- Generate Statement : Insert : Display selected insert query of table in SQL Editor. 
+- Generate Statement : Update : Display selected update query of table in SQL Editor.
+- Generate Statement : Delete : Display selected delete query of table in SQL Editor..
+- View DDL : Display selected DDL table in SQL Editor.
+- Table Data Editor : Display data to grid for modify data of table.
 
 
 
