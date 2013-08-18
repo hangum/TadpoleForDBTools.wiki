@@ -72,10 +72,6 @@ It will happen to you when you first start that you can't find the page to the w
 ps) Tadpole DB is TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system.db. Please install new version and backup.
 
 ### Install Tomcat
-1. The WAR file should be in the webapp directory path. And Tomcat should be installed and running.
-2. If the context root is tadpole, start http://127.0.0.1:8080/tadpole/tadpole in the web-browser.
-
-### Tomcat 실행
 1. Did you have installed Tadpole before? OK. Please backup a apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db file.
 And delete apache-tomcat-6.x.x/work directory.
 2. Change war name to tadpole.war from TadpoleDBHub1.x.x-tadpole.war.
@@ -84,10 +80,14 @@ And delete apache-tomcat-6.x.x/work directory.
 5. If you upgrade to datas of old data, copy to tadpole-system.db from a backup file(number1. apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db) in same directory.
 
 ## Login
-![Login](https://lh3.googleusercontent.com/-I4pauM8f-Fg/UFQL_AAiRaI/AAAAAAAAGa0/R0fbVV7g-rI/w494-h329-n-k/login.png)
+![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png?height=152&width=400)
 
-1. Tadpole has Admin, Manager, User types. First DEFAULT USER made.
+1. Test mode window. 
+2. Tadpole has Admin, Manager, User(Developer). First DEFAULT USER made.
 - Let's login as a Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest).
+3. If you want to try test mode, you don't need to EMAIL ADDRESS, PASSWORD. We supported 'admin login/user login' for test mode.
+4. Add new user : (https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%EC%8B%A0%EA%B7%9C-%EC%9C%A0%EC%A0%80-%EB%93%B1%EB%A1%9D)
+
 
 ### Authorization
 1. Admin - can see all of DB(except password) and USER LIST in the system and management.
