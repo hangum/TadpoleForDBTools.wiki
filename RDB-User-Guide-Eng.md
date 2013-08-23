@@ -122,10 +122,10 @@ Only Manager permission user can add DB.
 
 ![connection dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375457280529/commons/dbConnectDialog.png?height=400&width=339)
 
-1. 연결하고자 하는 DB 목록 입니다.
-2. 올챙이에서 관리 하는 시스템 정보 입니다.
- - 운영 타입 : 입력하려는 DB의 운영 타입을 입력합니다. 
- - 운영 타입 -> Production Server : 운영 DB로 등록하여 일반 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있으며, 에디터의 테두리를 빨간색으로 표시하여 식별이 용이하도록 하였습니다.
+1. DB List for connection
+2. System preference to management Tadpole
+ - Server type : Input DB of server type
+ - Server type -> Production Server : If you have user p운영 DB로 등록하여 일반 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있으며, 에디터의 테두리를 빨간색으로 표시하여 식별이 용이하도록 하였습니다.
  - 운영 타입 -> Developer Server : 개발용 DB로 등록하며 권한에 제약없이 모든작업이 가능합니다.
  - 운영 타입 -> Others Server : 기타용도의 DB로 등록하며 권한에 제약없이 모든작업이 가능합니다.
  - 그룹 : DB의 연결 정보를 사용 용도나 업무 연관성에 따라 그룹별로 등록하여 관리할 수 있습니다.
@@ -202,10 +202,11 @@ Select Table > Right-click and select Create > Here is the functions.
 - Table Data Editor : Display data to grid for modify data of table.
 
 ## SQL Editor
-SQL Editor is a database query editor window. Double click the database in the 'Database List' Manager or executing SQL Queries using templet. 'Object explore'
-SQL Editor는 사용자가 실제 쿼리문을 실행하는 창입니다.  '데이터베이스 목록'에서 DB를 더블 클릭하거나, '오브젝트 탐색기'에서 테이블을 더블 클릭 하거나, 템플릿을 실행하면 SQL Editor창을 사용할 수 있습니다.
-SQL Editor 창에서는 Query를 구분하는 단위는 세미콜론(;)입니다. Procedure를 생성하면 세미콜론(;)이 여러개 입력되어 작성규칙에 위배 되는데, 이런 경우는 마우스로 블럭을 지정하여 실행해야 합니다.
+SQL Editor is a database query editor window. Double click the database in the 'Database List' Manager or double click the table in the 'Object explore', or execute template, then you can use SQL Editor.
+The semicolon(;) as a separator of all query in the SQL Editor.
+If you create Procedure, input multi line semicolon(;). Then it is not a valid rules. 
+Ok I will solve the problem. You can execute drag block. 
+If you click 'Ctrl + Space(Mac : Command + Space)'
 SQL Editor 창에서 Ctrl + Space(Mac은 Command + Space)를 누르면 테이블 목록이 표시되며 표시된 목록에서 선택하여 쿼리를 작성할 수 있습니다.
 
 ![sqleditor](https://sites.google.com/site/tadpole10image/_/rsrc/1375548583021/commons/SQLEditor-main.png?height=400&width=309)
-
