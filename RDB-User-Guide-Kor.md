@@ -22,7 +22,7 @@
  - MongoDB : 2.0.5 ~
 
 올챙이는 다음과 같은 사용자 메뉴얼이 준비 되어 있습니다.
-- [RDB 사용자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor)
+- [MongoDB 사용자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor)
 - [개발자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor)
 
 본 문서는 RDBMS 위주로 설명합니다.
