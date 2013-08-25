@@ -273,7 +273,6 @@ Table auto sort option : Open a popup window after a button right-click in the e
 3. RDB tab : Setting the select limit value and page count value.
 4. User tab : Change user password.
 
-
 ### Create a new user
 1. Click the New button in the login page.
 
@@ -290,12 +289,12 @@ Manager can Create / Remove DB and User. Share what's new member in groups, db a
 
 If all user can use and connect, you need your parent permission to access.
 
-### Table Data Editor는 다음과 같은 기능을 가지고 있습니다. 
- - 테이블의 primary key가 있는 경우만 수정 가능합니다.
- - where는 테이블을 디비에서 다시 조회합니다.
- - filter는 현재 화면에서 필터링합니다.
- - 데이터 수정은 수정하려는 컬럼을 클릭하면 수정가능 상태로 변경됩니다.
- - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
+### Table Data Editor 
+ - If you have primary key, you can edit.
+ - where : select table again to db.
+ - filter : filtering only current window.
+ - Data edit : click column and after change to edit mode from view mode.
+ - Data save : finished edit data, click save button.
 
 ![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
 
@@ -310,14 +309,14 @@ Then you can debug object error and after compile to user View DDL function.
 ![procedure-execute-dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375599349237/commons/Procedure-execute-dialog.png?height=266&width=400)
 
 ### Session List
-- **MariaDB, MySQL**은 Session List를 볼 수 있습니다.
+- **MariaDB, MySQL** can see Session List
 
 ![session-list](https://sites.google.com/site/tadpole10image/_/rsrc/1375599995606/commons/SessionList.png?height=306&width=400)
 
-Session List는 DB에서 실행 중인 Session 목록이 표시됩니다. 장시간 실행 중인 쿼리나 비정상적인 쿼리를 종료 할수 있습니다.
+Session List is displayed Session list executed in the DB. And you can close Long time to execute or shutdown query.
 
-1. Session List에서 실행할 수 있는 기능을 모아 놓았습니다.
-2. 현재실행 중인 쿼리 목록을 표시합니다. 
+1. Collection shortcuts of Session List.
+2. Display current sql statements. 
 3. ②번의 쿼리를 선택하면, 어떤 쿼리가 실행 중인지 실제 SQL 문이 표시됩니다.
 
 ### User Management
