@@ -162,10 +162,10 @@ If you add DB in the 'Database List', display in the group. And open SQL Editor 
  - Refresh : '데이터베이스 목록'창을 최신정보로 다시 조회합니다.
  - SQL 쿼리 창 : SQL Editor 창이 열립니다.
  - Administer -> Session List : DB의 Session List를 보여줍니다. 
- - Administer -> Delete Database : Remove DB. Notice! If you remove DB, t모든 사용자의 DB 연결정보가 삭제되니 신중하게 선택해야 합니다.
+ - Administer -> Delete Database : Remove DB. Notice! DROP database drops all tables in the database and deletes the database and connectd DB information.
  - ERD -> All Table ERD : Display relationship by referential integrity. 
- - ERD -> Create ERD : Display ERD을 그릴 수 있는 창이 표시 되며 '오브젝트 탐색기'에서 테이블들을 끌어다 놓을 수 있습니다.
- - DML 생성 : CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 SQL Editor에 표시합니다.
+ - ERD -> Create ERD : Display window to draw ERD, drag and drop tables to 'Object Explore'.
+ - Create DML : Display CREATE TABLE, VIEW, Index, Procedure, Function, Trigger template in the SQL Editor.
 
 ## Object Explorer
 If database selected in the Database List, display Table, View, Indexes, Procedures, Functions, Triggers information of Object Explorer'.(Display current running objects)
