@@ -206,7 +206,127 @@ SQL Editor is a database query editor window. Double click the database in the '
 The semicolon(;) as a separator of all query in the SQL Editor.
 If you create Procedure, input multi line semicolon(;). Then it is not a valid rules. 
 Ok I will solve the problem. You can execute drag block. 
-If you click 'Ctrl + Space(Mac : Command + Space)'
-SQL Editor 창에서 Ctrl + Space(Mac은 Command + Space)를 누르면 테이블 목록이 표시되며 표시된 목록에서 선택하여 쿼리를 작성할 수 있습니다.
+If you click 'Ctrl + Space(Mac : Command + Space)'in the SQL Editor, display table list. Then you can write sql statement at all.
 
 ![sqleditor](https://sites.google.com/site/tadpole10image/_/rsrc/1375548583021/commons/SQLEditor-main.png?height=400&width=309)
+
+1. SQL Toolbar : Quick collection shortcuts of number 2.
+![SQLEditorToolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375548703667/commons/SQLEditor-Toolbar.png)
+
+1. Toolbar
+ - Display DB information connected to SQL Editor .
+ - Execute : The shell command execute in the query editor. If there is select the block with mouse in the query editor, execute the block query statement and display the result in the query editor.
+ - Execute ALL : Displaying about executes all SQL statements in the query editor.
+ - Execute Plan : Displaying about describes the SQL statements EXPLAIN PLAN, and explains how to interpret its output.
+ - Format SQL : Sorting SQL statements formatter/beautifier.
+ - SQL to Application : Converting SQL statements to Java or PHP.
+ - Download SQL : Downloding SQL statements to local file.
+ - Auto Commit : DDL문을 Auto Commit 모드로 실행합니다. 
+ - Commit : AutoCommit기능을 비활성화 하고 수동 Commit을 사용중일때 실행 했던 쿼리를 DB에 반영(Commit) 합니다.
+ - Rollback : AutoCommit기능을 비활성화 하고 수동 Commit을 사용중일때 실행 했던 쿼리를 취소(Rollback) 합니다. 
+ - 에디터 창의 도움말을 표시합니다. 
+2. Query editor : Executing DML, DDL statements.
+ - 실행할 쿼리를 입력하고 문장의 마지막에 세미콜론(;)을 입력해야 합니다. 만약에 세미콜론(;)이 없을 경우 에디터의 모든 쿼리를 하나의 SQL로 간주하여 실행할 것입니다.
+ - 에디터에서 쿼리를 블럭으로 선택하고 실행 하면 올챙이는 블럭으로 선택된 문자열을 하나의 쿼리로 간주하고 실행합니다. 이것은 Procedure 생성 같은 경우에 유용하게 적용됩니다. 또는 작성중인 프로시져 소소의 중간에 있는 부분 쿼리를 테스트하기위해 실행해 보고자 할때도 유용합니다.
+![SQLEditor blockquery](https://sites.google.com/site/tadpole10image/_/rsrc/1375587994577/commons/SQLEditor-Block-query.png)
+3. SQL Editor에서 지원되는 단축키는 다음과 같습니다.
+ - **Windows, Linux 계열은 Ctrl키, Mac은 Command키 입니다.(아래 단축키는 편의상 원도우 기준으로 설명합니다.)**
+ - 단축키 도움말은 이클립스 처럼 Ctrl + Shift + l 입니다. 
+ - 저장 : Ctrl + S
+ - 쿼리실행 : Ctrl + enter, F5
+ - 실행플랜 : Ctrl + E
+ - 쿼리 정렬 : Ctrl + Shift + F
+ - 실행한 쿼리창 이동: Ctrl + H
+ - 블럭 지정한 부분을 소문자로 변환 : Ctrl + Shift + Y
+ - 블럭 지정한 부분을 대문자로 변환 : Ctrl + Shift + X
+ - 단축키 도움말 창 보기      : Ctrl + Shift + L
+ - 에디터의 모든 내용 지우기   : F7
+ - 에디터의 모든 내용 선택    : Ctrl + A
+ - 에디터의 특정 라인으로 이동 : Ctrl + L
+ - 블럭 지정한 부분을 복사 : Ctrl + C
+ - Ctrl + C했던 부분을 붙여넣기 : Ctrl + V
+ - 테이블 목록 보기 : Ctrl + Space
+ - 커서가 위치한 라인 지우기 : Ctrl + D
+4. SQL 결과 
+ - 쿼리 결과 : SQL 실행 결과가 표시 됩니다.  결과 테이블의 컬럼을 더블 클릭하면 해당 데이터가 팝업으로 표시 됩니다. Export CSV Data 버튼을 클릭하면 데이터를 사용자의 컴퓨터로 다운로드 합니다. 아래 그림에서보면 city=r이라고 검색하면 city컬럼에 r이라고 들어간 모든 항목을 검색합니다. 컬럼명을 입력하지 않으면 전체 컬럼을 검색합니다.
+ ![QueryResult](https://sites.google.com/site/tadpole10image/_/rsrc/1375600696861/commons/QueryResult.png?height=105&width=400)
+ - 실행 한 쿼리 : 현재 창에서 실행 된 쿼리와 쿼리 결과 정보가 표시 됩니다. SQL 불러오기를 클릭하거나, 쿼리를 더블 클릭하면 쿼리가 SQL Editor에 들어 갑니다. '자세하게 보기'는 쿼리를 다이얼로그화면에 보여줍니다. '내보내기'는 실행한 쿼리 데이터를 로컬 파일로 저장할 수 있습니다. '지우기'는 쿼리 데이터를 지웁니다. 'Refresh'버튼은 이전에 쿼리를 실행 한 모든 쿼리에 대해 검색하고 가져옵니다. 
+![ResultQueryHistory](https://sites.google.com/site/tadpole10image/_/rsrc/1375600924073/commons/ResultQueryHistory.png?height=105&width=400)
+- 메시지 : 쿼리 실행 중에 오류가 발생하면 표시 됩니다. 데이터를 내보내거나 더블클릭하면 자세한 항목을 볼 수 있습니다.
+![result-message](https://sites.google.com/site/tadpole10image/_/rsrc/1375601268370/commons/ResultMessage.png?height=104&width=400)
+
+## ERD
+ERD select a database in the 'Database List' and select the ERD of toolbar ![erd button](https://sites.google.com/site/tadpoleimage/_/rsrc/1348150779366/dg/erd-button.png), after select database, click the right-button and you can ![erd-popup](https://sites.google.com/site/tadpole10image/_/rsrc/1375555360165/commons/ConnectionManager-ERD.png?height=242&width=400) execute.
+
+1. All Table ERD : Arrange all tables of the database in the ERD editor
+2. Create ERD Diagram : To open a ERD editor for ERD arrange user only wants tables Drag & drop SQL editer after select mouse on Tables of 'Object Explorer' what users wants tables.
+
+![erd](https://sites.google.com/site/tadpole10image/_/rsrc/1375555608111/commons/ERD-MAIN.png?height=367&width=400)
+
+Table auto sort option : Open a popup window after a button right-click in the editor and click 'Tree Auto Layout'. So sorting user of user lists in a visually readable format.
+
+# Configuration
+![preference](https://sites.google.com/site/tadpoleimage/_/rsrc/1348126851235/preference/preference.png?height=344&width=400)
+
+1. General tab : Input separator when you try to Session and Export.
+2. MongoDB tab : Setting the default limit count and max count information.
+3. RDB tab : Setting the select limit value and page count value.
+4. User tab : Change user password.
+
+
+### Create a new user
+1. Click the New button in the login page.
+
+![new user](https://sites.google.com/site/tadpole10image/_/rsrc/1375445819128/commons/NewUser-1.png?height=152&width=400) 
+
+![AddUser](https://sites.google.com/site/tadpole10image/_/rsrc/1375616450033/commons/AddUser.png?height=267&width=400)
+
+Users must register as a group member. 
+
+ - User type : Manager : Create user groups. Get a manager of the permissions.
+Manager can Create / Remove DB and User. Share what's new member in groups, db and user sql statements, ERD and so on. You don't have permission to access to system before confirm administrator.(If test mode in the system, you have created an automatic approval.)
+ - User type : DBA : DBA User in groups. DBA can create, remove and at all.
+ - User type : User : Create a user. Limit part functions. 
+
+If all user can use and connect, you need your parent permission to access.
+
+### Table Data Editor는 다음과 같은 기능을 가지고 있습니다. 
+ - 테이블의 primary key가 있는 경우만 수정 가능합니다.
+ - where는 테이블을 디비에서 다시 조회합니다.
+ - filter는 현재 화면에서 필터링합니다.
+ - 데이터 수정은 수정하려는 컬럼을 클릭하면 수정가능 상태로 변경됩니다.
+ - 데이터 수정이 끝나면 저장 버튼을 눌러서 데이터를 저장합니다.
+
+![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
+
+### Procedure 실행 창
+- **Oracle, MariaDB, MySQL, MSSQL**은 Procedure를 실행할 수 있습니다.
+
+![procedure-info-view](https://sites.google.com/site/tadpole10image/_/rsrc/1375599325487/commons/Procedure_info.png?height=400&width=313)
+
+- Procedure는 파란색 아이콘이 나오면 정상이며, 노란색 아이콘은 비 정상적인 상태이며 객체간 의존성문제나 문법 오류로 인해 실행 할 수 없는 상태임을 표시합니다. View DDL기능을 이용하여 해당 객체의 오류를 수정하고 다시 컴파일 할 수 있습니다.
+- 더블클릭을 누르거나 파업 창 'Execute Procedure'를 누르면 실행 창이 표시됩니다.
+![procedure-execute-dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375599349237/commons/Procedure-execute-dialog.png?height=266&width=400)
+
+### Session List
+- **MariaDB, MySQL**은 Session List를 볼 수 있습니다.
+
+![session-list](https://sites.google.com/site/tadpole10image/_/rsrc/1375599995606/commons/SessionList.png?height=306&width=400)
+
+Session List는 DB에서 실행 중인 Session 목록이 표시됩니다. 장시간 실행 중인 쿼리나 비정상적인 쿼리를 종료 할수 있습니다.
+
+1. Session List에서 실행할 수 있는 기능을 모아 놓았습니다.
+2. 현재실행 중인 쿼리 목록을 표시합니다. 
+3. ②번의 쿼리를 선택하면, 어떤 쿼리가 실행 중인지 실제 SQL 문이 표시됩니다.
+
+### User Management
+ 그룹에 사용자 리스트와, DB 리스트를 관리하며 사용자를 추가하거나, 사용중지 상태로 변경 할 수 있습니다.  혹은, 사용자가 실행 했던 쿼리목록을 조회할 수 있으며 이 기능은 관리자와 DBA만 사용 할 수 있습니다.
+ 
+![UserManagement](https://sites.google.com/site/tadpole10image/_/rsrc/1375620010695/commons/userManagement.png?height=297&width=400)
+
+전체 사용자 리스트가 표시되며 사용자를 더블클릭하면 'Executed SQL Management' 화면이 표시됩니다.  이 화면은 사용자가 실행했던 쿼리를 다시 실행할 수 있습니다. 
+
+### Executed SQL Management
+ 사용자가 과거에 실행했던 쿼리를 검색할 수 있으며 검색된 쿼리를 더블클릭하면 SQL Editor에 쿼리가 복사되어 테스트해 볼 수 있습니다.
+
+![ExecutedSQLManagement](https://sites.google.com/site/tadpole10image/_/rsrc/1375621676333/commons/ExecutedSQLManagement.png?height=297&width=400)
