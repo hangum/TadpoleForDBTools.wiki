@@ -125,7 +125,8 @@ Only Manager permission user can add DB.
 1. DB List for connection
 2. System preference to management Tadpole
  - Server type : Input DB of server type
- - Server type -> Production Server : If you have user p운영 DB로 등록하여 일반 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있으며, 에디터의 테두리를 빨간색으로 표시하여 식별이 용이하도록 하였습니다.
+ - Server type -> Production Server : If you have user p
+운영 DB로 등록하여 일반 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있으며, 에디터의 테두리를 빨간색으로 표시하여 식별이 용이하도록 하였습니다.
  - 운영 타입 -> Developer Server : 개발용 DB로 등록하며 권한에 제약없이 모든작업이 가능합니다.
  - 운영 타입 -> Others Server : 기타용도의 DB로 등록하며 권한에 제약없이 모든작업이 가능합니다.
  - 그룹 : DB의 연결 정보를 사용 용도나 업무 연관성에 따라 그룹별로 등록하여 관리할 수 있습니다.
@@ -145,8 +146,8 @@ Only Manager permission user can add DB.
 
 주의) SQLite 인 경우 Tadpole DB Hub가 실행중인 컴퓨터의 하드디스크의 절대경로입니다. 사용자가 접속한 컴퓨터의 로컬 경로가 아니므로 주의 해야 합니다.  
 
-#### 연결된 DB
-DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시됩니다. 또한, DB의 SQL Editor창이 열립니다.
+#### Conncected DB
+If you add DB in the 'Database List', display in the group. And open SQL Editor of DB.
 
 ![connection-2](https://sites.google.com/site/tadpole10image/_/rsrc/1375460036358/commons/DatabaseManagement.png)
 
@@ -161,12 +162,11 @@ DB를 등록하면 '데이터베이스 목록' 창에 입력한 그룹에 표시
  - Refresh : '데이터베이스 목록'창을 최신정보로 다시 조회합니다.
  - SQL 쿼리 창 : SQL Editor 창이 열립니다.
  - Administer -> Session List : DB의 Session List를 보여줍니다. 
- - Administer -> Delete Database : DB를 삭제합니다. 모든 사용자의 DB 연결정보가 삭제되니 신중하게 선택해야 합니다.
- - ERD -> 모든 테이블 ERD : DB의 모든 테이블의 참조무결성 제약조건을 기준으로 하여 관계를 표시합니다.
- - ERD -> ERD 기본창 생성 : ERD을 그릴 수 있는 창이 표시 되며 '오브젝트 탐색기'에서 테이블들을 끌어다 놓을 수 있습니다.
+ - Administer -> Delete Database : Remove DB. Notice! If you remove DB, t모든 사용자의 DB 연결정보가 삭제되니 신중하게 선택해야 합니다.
+ - ERD -> All Table ERD : Display relationship by referential integrity. 
+ - ERD -> Create ERD : Display ERD을 그릴 수 있는 창이 표시 되며 '오브젝트 탐색기'에서 테이블들을 끌어다 놓을 수 있습니다.
  - DML 생성 : CREATE TABLE, VIEW, Index, Procedure, Function, Trigger 문의 템플릿을 SQL Editor에 표시합니다.
 
-< 윗 부분 작업예정, 아랫 부분 작업 중 : 20130818 전수현>
 ## Object Explorer
 If database selected in the Database List, display Table, View, Indexes, Procedures, Functions, Triggers information of Object Explorer'.(Display current running objects)
 
