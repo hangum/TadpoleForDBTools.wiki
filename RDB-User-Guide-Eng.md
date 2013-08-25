@@ -229,24 +229,24 @@ If you click 'Ctrl + Space(Mac : Command + Space)'in the SQL Editor, display tab
  - 실행할 쿼리를 입력하고 문장의 마지막에 세미콜론(;)을 입력해야 합니다. 만약에 세미콜론(;)이 없을 경우 에디터의 모든 쿼리를 하나의 SQL로 간주하여 실행할 것입니다.
  - 에디터에서 쿼리를 블럭으로 선택하고 실행 하면 올챙이는 블럭으로 선택된 문자열을 하나의 쿼리로 간주하고 실행합니다. 이것은 Procedure 생성 같은 경우에 유용하게 적용됩니다. 또는 작성중인 프로시져 소소의 중간에 있는 부분 쿼리를 테스트하기위해 실행해 보고자 할때도 유용합니다.
 ![SQLEditor blockquery](https://sites.google.com/site/tadpole10image/_/rsrc/1375587994577/commons/SQLEditor-Block-query.png)
-3. SQL Editor에서 지원되는 단축키는 다음과 같습니다.
- - **Windows, Linux 계열은 Ctrl키, Mac은 Command키 입니다.(아래 단축키는 편의상 원도우 기준으로 설명합니다.)**
- - 단축키 도움말은 이클립스 처럼 Ctrl + Shift + l 입니다. 
- - 저장 : Ctrl + S
- - 쿼리실행 : Ctrl + enter, F5
- - 실행플랜 : Ctrl + E
- - 쿼리 정렬 : Ctrl + Shift + F
- - 실행한 쿼리창 이동: Ctrl + H
- - 블럭 지정한 부분을 소문자로 변환 : Ctrl + Shift + Y
- - 블럭 지정한 부분을 대문자로 변환 : Ctrl + Shift + X
- - 단축키 도움말 창 보기      : Ctrl + Shift + L
- - 에디터의 모든 내용 지우기   : F7
- - 에디터의 모든 내용 선택    : Ctrl + A
- - 에디터의 특정 라인으로 이동 : Ctrl + L
- - 블럭 지정한 부분을 복사 : Ctrl + C
- - Ctrl + C했던 부분을 붙여넣기 : Ctrl + V
- - 테이블 목록 보기 : Ctrl + Space
- - 커서가 위치한 라인 지우기 : Ctrl + D
+3. Supported shortcut to SQL Editor
+ - **Windows, Linux : Ctrl key, Mac : Command key.(Explain about windows)**
+ - Which displays a list of all the keyboard shortcut like eclipse -> Ctrl + Shift + l
+ - Save: Ctrl + S
+ - Execute SQL statements: Ctrl + enter, F5
+ - Optimizer: Ctrl + E
+ - Sort query : Ctrl + Shift + F
+ - Move current selection: Ctrl + H
+ - Convert lowercase to blocking : Ctrl + Shift + Y
+ - Convert uppercase to blocking : Ctrl + Shift + X
+ - Displays a list of all the keyboard shortcut combinations : Ctrl + Shift + L
+ - Delete all : F7
+ - Selects all : Ctrl + A
+ - Move to selected line in the editor : Ctrl + L
+ - Copy to user blocking : Ctrl + C
+ - Press Ctrl-C to paste : Ctrl + V
+ - View table list : Ctrl + Space
+ - Delete from cursor to end of line : Ctrl + D
 4. Result SQL 
  - Result SQL : Display result SQL. If you double-click column of result table, display the data to pop-up. If you click Export CSV Data button, downloading data to user's computer. 
 Here the picture. If you are in an input to 'city=r', searching include 'r' in city column. If you are not in an input anything, searching all columns.
