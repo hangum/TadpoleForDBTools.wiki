@@ -221,10 +221,10 @@ If you click 'Ctrl + Space(Mac : Command + Space)'in the SQL Editor, display tab
  - Format SQL : Sorting SQL statements formatter/beautifier.
  - SQL to Application : Converting SQL statements to Java or PHP.
  - Download SQL : Downloding SQL statements to local file.
- - Auto Commit : DDL문을 Auto Commit 모드로 실행합니다. 
- - Commit : AutoCommit기능을 비활성화 하고 수동 Commit을 사용중일때 실행 했던 쿼리를 DB에 반영(Commit) 합니다.
- - Rollback : AutoCommit기능을 비활성화 하고 수동 Commit을 사용중일때 실행 했던 쿼리를 취소(Rollback) 합니다. 
- - 에디터 창의 도움말을 표시합니다. 
+ - Auto Commit : Execute to Auto-Commit mode for DDL. 
+ - Commit : Disabled AutoCommit. And if you used to disabled auto-commit mode, commit executed query in DB.
+ - Rollback : Disabled AutoCommit. And if you used to disabled auto-commit mode, rollback executed query in DB. 
+ - Display help in the editor.
 2. Query editor : Executing DML, DDL statements.
  - 실행할 쿼리를 입력하고 문장의 마지막에 세미콜론(;)을 입력해야 합니다. 만약에 세미콜론(;)이 없을 경우 에디터의 모든 쿼리를 하나의 SQL로 간주하여 실행할 것입니다.
  - 에디터에서 쿼리를 블럭으로 선택하고 실행 하면 올챙이는 블럭으로 선택된 문자열을 하나의 쿼리로 간주하고 실행합니다. 이것은 Procedure 생성 같은 경우에 유용하게 적용됩니다. 또는 작성중인 프로시져 소소의 중간에 있는 부분 쿼리를 테스트하기위해 실행해 보고자 할때도 유용합니다.
