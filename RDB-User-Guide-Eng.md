@@ -151,14 +151,18 @@ If you add DB in the 'Database List', display in the group. And open SQL Editor 
 
 ![connection-2](https://sites.google.com/site/tadpole10image/_/rsrc/1375460036358/commons/DatabaseManagement.png)
 
-1. DB는 'DB아이콘 [D] 등록이름 (개정정보)' 표시 됩니다.  ![DB name tag](https://sites.google.com/site/tadpole10image/_/rsrc/1375460505246/commons/DBNameTag.png)
- - 첫 번째는 DB의 종류입니다.
- - [D]는 Developer Server의 약어입니다. Production Server는 [P]로 표시되면 Others Server는 [O]로 표시됩니다.
- - 등록화면에서 입력했던 이름 입니다.
- - 등록했던 DB의 계정 정보입니다. (일반사용자 권한의 유저는 보이지 않습니다)
-2. DB를 선택하면, '오브젝트 탐색기'에 Object(예를 들어. 선택된 DB의 Tables, Views, Indexes, Procedures, Functions, Trigger 등을 관리합니다.)가 표시됩니다.
-3. DB를 더블 클릭하면 SQL Editor창이 열립니다.
-4. DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한에 따라 실행 가능한 액션이 표시 됩니다. 
+1. Display 'DB icon [D] create name (account information)'.  ![DB name tag](https://sites.google.com/site/tadpole10image/_/rsrc/1375460505246/commons/DBNameTag.png)
+ - First : DB list
+ - [D] : acronym of Developer Server. Production Server is [P], Others Server is [O].
+ - Input name to create window.
+ - Added account DB information. (Normal user can't see).
+2. If you select DB, display Object(For example, Managing selected Tables of DB, Views, Indexes, Procedures, Functions, Trigger) to 'Object exeplore'.
+3. If you double-click DB, open SQL Editor.
+4. If you select DB, and right-click display 
+
+<2013.08.25.23:24 시작.>
+
+DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한에 따라 실행 가능한 액션이 표시 됩니다. 
  - Refresh : '데이터베이스 목록'창을 최신정보로 다시 조회합니다.
  - SQL 쿼리 창 : SQL Editor 창이 열립니다.
  - Administer -> Session List : DB의 Session List를 보여줍니다. 
