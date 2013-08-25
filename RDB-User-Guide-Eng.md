@@ -317,16 +317,17 @@ Session List is displayed Session list executed in the DB. And you can close Lon
 
 1. Collection shortcuts of Session List.
 2. Display current sql statements. 
-3. ②번의 쿼리를 선택하면, 어떤 쿼리가 실행 중인지 실제 SQL 문이 표시됩니다.
+3. If you select query of number ②, display SQL statements executed query.
 
 ### User Management
- 그룹에 사용자 리스트와, DB 리스트를 관리하며 사용자를 추가하거나, 사용중지 상태로 변경 할 수 있습니다.  혹은, 사용자가 실행 했던 쿼리목록을 조회할 수 있으며 이 기능은 관리자와 DBA만 사용 할 수 있습니다.
- 
+ User list of group, manage db list and add a user, change stop use. Or select executed query list of user, but only administrator and DBA can be use.
+
 ![UserManagement](https://sites.google.com/site/tadpole10image/_/rsrc/1375620010695/commons/userManagement.png?height=297&width=400)
 
-전체 사용자 리스트가 표시되며 사용자를 더블클릭하면 'Executed SQL Management' 화면이 표시됩니다.  이 화면은 사용자가 실행했던 쿼리를 다시 실행할 수 있습니다. 
+Display all user list, if you click user, display 'Executed SQL Management'.
+This is executed previously is executed again on the viewer.
 
 ### Executed SQL Management
- 사용자가 과거에 실행했던 쿼리를 검색할 수 있으며 검색된 쿼리를 더블클릭하면 SQL Editor에 쿼리가 복사되어 테스트해 볼 수 있습니다.
+ You will search job history, and if you double click to the history, copy to SQL Editor. Then you can test the job.
 
 ![ExecutedSQLManagement](https://sites.google.com/site/tadpole10image/_/rsrc/1375621676333/commons/ExecutedSQLManagement.png?height=297&width=400)
