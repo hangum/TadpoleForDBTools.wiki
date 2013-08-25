@@ -299,13 +299,14 @@ If all user can use and connect, you need your parent permission to access.
 
 ![direct editor](https://sites.google.com/site/tadpoleimage/_/rsrc/1348124517246/direct-editor/DataDirectEditor.png?height=400&width=378)
 
-### Procedure 실행 창
-- **Oracle, MariaDB, MySQL, MSSQL**은 Procedure를 실행할 수 있습니다.
+### Procedure 
+- **Oracle, MariaDB, MySQL, MSSQL** can execute Procedure.
 
 ![procedure-info-view](https://sites.google.com/site/tadpole10image/_/rsrc/1375599325487/commons/Procedure_info.png?height=400&width=313)
 
-- Procedure는 파란색 아이콘이 나오면 정상이며, 노란색 아이콘은 비 정상적인 상태이며 객체간 의존성문제나 문법 오류로 인해 실행 할 수 없는 상태임을 표시합니다. View DDL기능을 이용하여 해당 객체의 오류를 수정하고 다시 컴파일 할 수 있습니다.
-- 더블클릭을 누르거나 파업 창 'Execute Procedure'를 누르면 실행 창이 표시됩니다.
+- Blue icon is successed, yellow icon is failed or syntax error or dependent errors in the Procedure. 
+Then you can debug object error and after compile to user View DDL function.
+- Display execte window double click or click pop-up 'Execute Procedure'.
 ![procedure-execute-dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375599349237/commons/Procedure-execute-dialog.png?height=266&width=400)
 
 ### Session List
