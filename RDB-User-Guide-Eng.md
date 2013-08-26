@@ -164,8 +164,7 @@ If you add DB in the 'Database List', display in the group. And open SQL Editor 
 
 DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한에 따라 실행 가능한 액션이 표시 됩니다. 
  - Refresh : '데이터베이스 목록'창을 최신정보로 다시 조회합니다.
- - SQL 쿼리 창 : SQL Editor 창이 열립니다.
- - Administer -> Session List : DB의 Session List를 보여줍니다. 
+ - SQL query window : open SQL Editor - Administer -> Session List : DB의 Session List를 보여줍니다. 
  - Administer -> Delete Database : Remove DB. Notice! DROP database drops all tables in the database and deletes the database and connectd DB information.
  - ERD -> All Table ERD : Display relationship by referential integrity. 
  - ERD -> Create ERD : Display window to draw ERD, drag and drop tables to 'Object Explore'.
