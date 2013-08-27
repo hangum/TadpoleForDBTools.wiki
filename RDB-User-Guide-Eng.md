@@ -126,11 +126,13 @@ Only Manager permission user can add DB.
 2. System preference to management Tadpole
  - Server type : Input DB of server type
  - Server type -> Production Server : If you have user p
-운영 DB로 등록하여 일반 사용자권한의 유저는 SQL Editor에서 SELECT만 실행 할수 있으며, 에디터의 테두리를 빨간색으로 표시하여 식별이 용이하도록 하였습니다.
- - 운영 타입 -> Developer Server : 개발용 DB로 등록하며 권한에 제약없이 모든작업이 가능합니다.
- - 운영 타입 -> Others Server : 기타용도의 DB로 등록하며 권한에 제약없이 모든작업이 가능합니다.
- - 그룹 : DB의 연결 정보를 사용 용도나 업무 연관성에 따라 그룹별로 등록하여 관리할 수 있습니다.
- - 이름 : DB가 데이터베이스 탐색기에서 표시될 이름을 입력합니다. 
+You are able to add a new admin user directly to the database. Then generate user can SELECT in the SQL Editor, we are marked to edit frame red color.
+ - Server type -> Developer Server : This is development DB and you can do all thing for except permission.
+ - Server type -> Others Server : This is add other uses of a DB and you can do all thing for except permission.
+<2013.8.28 START>>>>>>>>>>>
+ - Group : DB group to add each other easier
+ DB의 연결 정보를 사용 용도나 업무 연관성에 따라 그룹별로 등록하여 관리할 수 있습니다.
+ - Name : DB가 데이터베이스 탐색기에서 표시될 이름을 입력합니다. 
 3. 1번 항목에서 선택 된 데이터 베이스 정보를 입력합니다.
 4. 2번 항목에서 연결된 정보의 부가 정보 입니다.
  - Readonly Connection : 연결된 디비는 삭제, 수정 조작명령을 할 수 없습니다.  SQL Editor에서 SELECT 명령만 가능한 연결을 합니다.
