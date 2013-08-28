@@ -132,14 +132,15 @@ You are able to add a new admin user directly to the database. Then generate use
 <2013.8.28 START>>>>>>>>>>>
  - Group : DB group to add each other easier
  DB의 연결 정보를 사용 용도나 업무 연관성에 따라 그룹별로 등록하여 관리할 수 있습니다.
- - Name : DB가 데이터베이스 탐색기에서 표시될 이름을 입력합니다. 
-3. 1번 항목에서 선택 된 데이터 베이스 정보를 입력합니다.
-4. 2번 항목에서 연결된 정보의 부가 정보 입니다.
- - Readonly Connection : 연결된 디비는 삭제, 수정 조작명령을 할 수 없습니다.  SQL Editor에서 SELECT 명령만 가능한 연결을 합니다.
- - Auto Commit : SQL Editor에서 INSERT, UPDATE, DELETE 쿼리 실행후 DBMS에 자동또는 수동 Commit 여부를 지정합니다.
- - Table Filters : 오브젝트 탐색기에 목록을 표시하거나 숨길 테이블에 대한 필터링 대상을 등록하고 관리합니다.
- - Profile : 사용자가 SQL Editor에 입력한 쿼리를 저장하며 쿼리내용, 실행소요시간, 정상처리여부 등을 저장합니다.
- - Show Tables : 오브젝트 탐색기의 테이블 목록을 보여줄지 여부를 설정합니다. 단일 스키마에 대량의 테이블이 존재할때 해당 테이블을 표시하지 않도록 하여 사용자 화면의 반응속도가 과도하게 느려지는것을 방지할 수 있습니다. 
+ - Name : DB name for Database List.
+3. Input database information selected no.1.
+4. Additional information connected no.2.
+ - Readonly Connection : Can't remove, Modify and so on connected DB. Only SELECT statements is possible in SQL Editor.
+ - Auto Commit : When the auto-commit mode is enabled, the operation commits the transaction immediately after an INSERT, UPDATE or DELETE operation. When auto-commit is disabled, the transaction must be committed (through the effective SQL session) as required.
+ - Table Filters : The filter is hidden and shown in the 'Object Explore'. 
+ - Profile : Query description, query execution time, monitor, result, and measure your application's SQL statements and stored procedures. 
+ - Show Tables : Display all of the tables in 'Object Explore'. When single schema has large tables, the table hidden
+오브젝트 탐색기의 테이블 목록을 보여줄지 여부를 설정합니다. 단일 스키마에 대량의 테이블이 존재할때 해당 테이블을 표시하지 않도록 하여 사용자 화면의 반응속도가 과도하게 느려지는것을 방지할 수 있습니다. 
  - SELECT가 아닌SQL 문은 확인 후 실행 : SQL Editor에서 SELECT 이외의 모든 쿼리는 실행 전에 사용자에게 확인 후 실행 하도록 합니다.
 5. 입력 된 DB를 테스트, 저장, 취소합니다.
  - Test Connection : 2번 항목에 입력한 정보로 DB연결이 가능한지 확인 후 결과를 표시합니다.
