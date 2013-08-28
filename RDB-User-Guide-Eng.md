@@ -129,9 +129,8 @@ Only Manager permission user can add DB.
 You are able to add a new admin user directly to the database. Then generate user can SELECT in the SQL Editor, we are marked to edit frame red color.
  - Server type -> Developer Server : This is development DB and you can do all thing for except permission.
  - Server type -> Others Server : This is add other uses of a DB and you can do all thing for except permission.
-<2013.8.28 START>>>>>>>>>>>
- - Group : DB group to add each other easier
- DB의 연결 정보를 사용 용도나 업무 연관성에 따라 그룹별로 등록하여 관리할 수 있습니다.
+
+ - Group : DB group to add each other easier.
  - Name : DB name for Database List.
 3. Input database information selected no.1.
 4. Additional information connected no.2.
@@ -164,10 +163,10 @@ If you add DB in the 'Database List', display in the group. And open SQL Editor 
 
 <2013.08.25.23:24 시작.>
 
-DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한에 따라 실행 가능한 액션이 표시 됩니다. 
- - Refresh : '데이터베이스 목록'창을 최신정보로 다시 조회합니다.
- - SQL query window : open SQL Editor - Administer -> Session List : DB의 Session List를 보여줍니다. 
- - Administer -> Delete Database : Remove DB. Notice! DROP database drops all tables in the database and deletes the database and connectd DB information.
+If it is a SELECT DB after, right-click on this mouse, display action for execute as user permission.
+ - Refresh : Search again from the 'Database List' for the newest.
+ - SQL query window : open SQL Editor - Administer -> Session List : Display Session List of DB. 
+ - Administer -> Delete Database : Remove DB. Notice! DROP database drops all tables in the database and deletes the database and connected DB information.
  - ERD -> All Table ERD : Display relationship by referential integrity. 
  - ERD -> Create ERD : Display window to draw ERD, drag and drop tables to 'Object Explore'.
  - Create DML : Display CREATE TABLE, VIEW, Index, Procedure, Function, Trigger template in the SQL Editor.
