@@ -66,35 +66,20 @@ Pengguna harus mendaftar sebagai anggota kelompok. Kelompok yang menggunakan ber
 3. **Object Explorer** : Tampilkan daftar Obyek 'dari pilih ke Connection Manager.
 4. **Main UI** : Tampilkan DB QUREY EDITOR, MongoDB penampil profil dan penampil pekerjaan utama.
 
+### Toolbar
 
-# Koneksi Manajer
-Koneksi Manajer : Membuat dan menghapus dan semua pekerjaan.
-Database terdaftar pada Koneksi Manager: Hal ini dimungkinkan untuk berbagi dan menggunakan anggota kelompok.
+Toolbar adalah sebuah widget GUI yang tombol pada layar yang menempatkan ikon, menu, atau input / output lainnya. Dan terbatas izin. 'Manajer' dapat menggunakan semua fungsi, 'User' tidak dapat membuat DB, menghapus, fungsi profil.
 
-## Menambah DB and Menggunakannya
-Klik tombol pertama pada toolbar atau klik ganda pada database.
-Dan atau pilih database -> Lihat halaman koneksi database untuk klik kanan pada mouse.
+![toolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375543100420/commons/toolbar.png)
 
-![connection manager](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041948069/connection-manager/connectijonManager-1.png)
-
-**Tampilan Koneksi Database**
-
-![connection dialog](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041987073/connection-manager/connection%20dialog.png?height=400&width=336)
-
-1. Koneksi ke database
-2. Informasi database
-3. Daftar database yang terhubung
-4. Hapus, tombol simpan
-Pemberitahuan) Bila Anda menggunakan SQLite, Tadpole For DB Tools ini adalah path absolut dari direktori lokal instalasi. **Hati-hati! Hal ini bukan paa KOMPUTER PENGGUNA**.
-
-Ketika tersambung ke database, menampilkan database dengan menambahkan koneksi manajer.
-
-![connection-2](https://sites.google.com/site/tadpoleimage/_/rsrc/1348041971437/connection-manager/connectijonManager-2.png)
-
-1. Jika Anda memilih database, menampilkan informasi tabel database di Object Explorer.
-2. Setelah Anda memilih Database dan jika Anda mengklik kanan pada mouse, menampilkan tindakan yang dapat Anda lakukan pada database.
-  - Buka jendela edit, ketika Anda mengklik "Edit SQL".
-  - Tutup database, ketika Anda mengklik "Disconnect Database". Hapus diperbolehkan di "Connection Dialog".
-  - Jika Anda mengklik "ERD", Anda dapat melihat ERD untuk semua database dan Anda dapat melihat ERD untuk tabel satuan.
-  - Membuat DML yang di jendela sunting dari CREATE TABLE, VIEW, Index, Procedure, Function, Trigger.
-3. Ketika Anda mengklik dua kali database, jendela edit terbuka dan itu (SQL dan sebagainya) dapat dijalankan.
+- Menampilkan jendela koneksi DB.
+- Simpan data dalam SQL Editor saat ini.
+- Menampilkan SQL Editor dipilih 'Database List' window.
+- Jendela Show ERD Editor dipilih 'Database List'.
+- Hapus sumber daya bersama dipilih window 'Database List'.
+- Menampilkan pengguna, informasi db.
+- Menampilkan informasi sejarah semua DB.
+- Menampilkan informasi lingkungan.
+- Menampilkan bug, masalah permintaan (perlu github akun).
+- Menampilkan preferensi sistem.
+- Tombol Close (Jika mandiri, Program shutdown, atau menjalankan Tomcat, logout).
