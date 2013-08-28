@@ -253,7 +253,7 @@ There is no each SQL command with a semicolon, it will consider the execution of
 4. Result SQL 
  - Result SQL : Display result SQL. If you double-click column of result table, display the data to pop-up. If you click Export CSV Data button, downloading data to user's computer. 
 Here the picture. If you are in an input to 'city=r', searching include 'r' in city column. If you are not in an input anything, searching all columns.
-![QueryResult](https://sites.google.com/site/tadpole10image/_/rsrc/1375600696861/commons/QueryResult.png?height=105&width=400)
+ ![QueryResult](https://sites.google.com/site/tadpole10image/_/rsrc/1375600696861/commons/QueryResult.png?height=105&width=400)
  - Executed sql statements : Display current executing query and query information. If you click import SQL or double-click query, insert sql statements to SQL Editor. 'View detail' is viewing query in dialog. 'Export' is save SQL statements to local file. 'Delete' is deleted sql statements. 'Refresh' button search and get executed all query statements. 
 ![ResultQueryHistory](https://sites.google.com/site/tadpole10image/_/rsrc/1375600924073/commons/ResultQueryHistory.png?height=105&width=400)
  - Message : Display error message when you run a query. Export data or double-click, you can see more detail. 
@@ -309,7 +309,8 @@ If all user can use and connect, you need your parent permission to access.
 
 - Blue icon is successed, yellow icon is failed or syntax error or dependent errors in the Procedure. 
 Then you can debug object error and after compile to user View DDL function.
-- Display execte window double click or click pop-up 'Execute Procedure'.
+- Display execte window double click or click pop-up 'Execute Procedure'
+
 ![procedure-execute-dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375599349237/commons/Procedure-execute-dialog.png?height=266&width=400)
 
 ### Session List
