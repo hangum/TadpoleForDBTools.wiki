@@ -1,3 +1,5 @@
+- Download : https://code.google.com/p/tadpole-for-db-tools/downloads/list
+
 ### 1.1.0 (2013.09.01)
 1. Work of the English manual is complete.(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng)
 2. Was Apache Hive(http://hive.apache.org/) added.
