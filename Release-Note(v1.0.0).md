@@ -2,6 +2,9 @@
 1. Work of the English manual is complete.(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng)
 2. Was Apache HIVE added.
 
+![hive connect](https://sites.google.com/site/tadpole10image/_/rsrc/1378045470988/commons/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202013-09-01%20%EC%98%A4%ED%9B%84%2011.23.40.png?height=285&width=300)
+![hive erd](https://sites.google.com/site/tadpole10image/_/rsrc/1378045503472/commons/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202013-09-01%20%EC%98%A4%ED%9B%84%209.48.18.png?height=285&width=300)
+
 
 ### 1.0.1 (2013.08.17)
 1. 인도네시아 RDB메뉴얼이 작성되고 있습니다.(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID)
