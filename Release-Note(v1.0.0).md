@@ -1,6 +1,7 @@
 ### 1.1.0 (2013.09.01)
 1. Work of the English manual is complete.(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng)
-2. Was Apache HIVE added.
+2. Was Apache Hive(http://hive.apache.org/) added.
+ - Demo video(http://www.youtube.com/watch?v=ECCS4a_NB_o&feature=youtu.be)
 
 ![hive connect](https://sites.google.com/site/tadpole10image/_/rsrc/1378045470988/commons/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202013-09-01%20%EC%98%A4%ED%9B%84%2011.23.40.png?height=285&width=300)
 ![hive erd](https://sites.google.com/site/tadpole10image/_/rsrc/1378045503472/commons/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202013-09-01%20%EC%98%A4%ED%9B%84%209.48.18.png?height=285&width=300)
