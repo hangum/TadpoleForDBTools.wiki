@@ -1,3 +1,8 @@
+### 1.1.0 (2013.09.01)
+1. Work of the English manual is complete.(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng)
+2. Was Apache HIVE added.
+
+
 ### 1.0.1 (2013.08.17)
 1. 인도네시아 RDB메뉴얼이 작성되고 있습니다.(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID)
 2. 국제화 하기위한 transfex.com에 올챙이 사이트를 만들었습니다.(https://www.transifex.com/projects/p/tadpole-db-hub/)
