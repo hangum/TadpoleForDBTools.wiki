@@ -25,7 +25,7 @@
  - Web Console to hive server - (X)
 10. MapReduce job tracking - (X)
 
-## Tadpole hive cloud.
+## Tadpole Hive cloud.
 1. hive connection management
  - EC2 hive job flow connection management
 2. DDL(Data Definition Language) with hive
