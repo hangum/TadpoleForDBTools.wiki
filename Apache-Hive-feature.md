@@ -10,7 +10,6 @@
  - Load data to hive table - (로컬 가능, 원격불가능)
  - basic DML(select, insert ..) support - (O)
 6. Database View (Tree, Table, Text)  - (O)
- - Q : How get viewer list?
 7. Query support
  - show Query planner - (O)
  - executing query from console - (O)
