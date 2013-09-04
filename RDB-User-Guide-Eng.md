@@ -123,11 +123,9 @@ Only Manager permission user can add DB.
 1. DB List for connection
 2. System preference to management Tadpole
  - Server type : Input DB of server type
- - Server type -> Production Server : If you have user p
-You are able to add a new admin user directly to the database. Then generate user can SELECT in the SQL Editor, we are marked to edit frame red color.
+ - Server type -> Production Server : You are able to add a new admin user directly to the database. Then generate user can SELECT in the SQL Editor, we are marked to edit frame red color.
  - Server type -> Developer Server : This is development DB and you can do all thing for except permission.
  - Server type -> Others Server : This is add other uses of a DB and you can do all thing for except permission.
-
  - Group : DB group to add each other easier.
  - Name : DB name for Database List.
 3. Input database information selected no.1.
@@ -145,7 +143,7 @@ You are able to add a new admin user directly to the database. Then generate use
 
 Warning) SQLite database file to be worked on as an absolute path of your hdd executed Tadpole DB Hub. It is not local path connected user as "C:\TEMP\SQLite.DB".
 
-#### Conncected DB
+#### Connected DB
 If you add DB in the 'Database List', display in the group. And open SQL Editor of DB.
 
 ![connection-2](https://sites.google.com/site/tadpole10image/_/rsrc/1375460036358/commons/DatabaseManagement.png)
