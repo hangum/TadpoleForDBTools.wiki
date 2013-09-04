@@ -12,11 +12,11 @@
 6. Database View (Tree, Table, Text)  - (O)
  - Q : How get viewer list?
 7. Query support
- - show Query planner - (0)
- - executing query from console - (0)
+ - show Query planner - (O)
+ - executing query from console - (O)
  - connection to hadoop M/R web - (X)
- - Download query result - (0)
- - query grammar check - (?, 0)
+ - Download query result - (O)
+ - query grammar check - (?, O)
 8. basic Data analysis support
  - create line chart from result - (X)
  - create column chart from result - (X)
