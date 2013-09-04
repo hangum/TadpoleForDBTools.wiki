@@ -1,29 +1,30 @@
 ## Tadpole Hive 
-1. Intuitive web interface (Safari, Chrome, IE, Firefox, Opera)
-2. hive connection management
-3. local/remote hive server connection manage
-4. DDL(Data Definition Language) with hive
- - CREATE, ALTER, DROP Table ( external Table )
- - Automatically create hive database from sample local data file(CSV,TSV)
+1. Intuitive web interface (Safari, Chrome, IE, Firefox, Opera) - (O)
+2. hive connection management - (O)
+3. local/remote hive server connection manage - (O)
+4. DDL(Data Definition Language) with hive - (O)
+ - CREATE, ALTER, DROP Table ( external Table ) - (O)
+ - Automatically create hive database from sample local data file(CSV,TSV) - (X)
 5. DML(Data manipulation Language) support for Hive tables
- - File upload to local hadoop cluster
- - Load data to hive table
- - basic DML(select, insert ..) support
-6. Database View (Tree, Table, Text)
+ - File upload to local hadoop cluster - (X)
+ - Load data to hive table - (로컬 가능, 원격불가능)
+ - basic DML(select, insert ..) support - (O)
+6. Database View (Tree, Table, Text)  - (O)
+ - Q : How get viewer list?
 7. Query support
- - show Query planner
- - executing query from console
- - connection to hadoop M/R web
- - Download query result
- - query grammar check
+ - show Query planner - (0)
+ - executing query from console - (0)
+ - connection to hadoop M/R web - (X)
+ - Download query result - (0)
+ - query grammar check - (?, 0)
 8. basic Data analysis support
- - create line chart from result
- - create column chart from result
+ - create line chart from result - (X)
+ - create column chart from result - (X)
 9. HDFS Support
- - HDFS connection manager
- - File Create, Read, Upload(not update), Delete from HDFS
- - Web Console to hive server
-10. MapReduce job tracking
+ - HDFS connection manager - (X)
+ - File Create, Read, Upload(not update), Delete from HDFS - (X)
+ - Web Console to hive server - (X)
+10. MapReduce job tracking - (X)
 
 ## Tadpole hive cloud.
 1. hive connection management
