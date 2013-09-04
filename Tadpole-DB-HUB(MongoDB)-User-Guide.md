@@ -193,7 +193,7 @@ Filter : Collection을 검색합니다
  - Rename Collection : Collection 이름을 수정합니다.
  - ReIndex Collection : Connection의 인덱스를 새롭게 구성합니다. Collection에 데이터가 많은 경우 주의가 필요합니다.
 
-## Dataabase Information 에디터
+## Database Information Editor
 연결된 몽고디비의 모든 Collection 정보를 보여 줍니다. 이 화면은 Connectection Manager에서 디비를 더블클릭하여 볼 수 있습니다.
 
 ![mongodb all connection](https://sites.google.com/site/tadpoleimage/_/rsrc/1356157682896/mongodb/mongodb%20-%20all%20collection.png?height=387&width=400)
