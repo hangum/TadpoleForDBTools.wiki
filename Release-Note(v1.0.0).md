@@ -1,5 +1,18 @@
 - Download : https://code.google.com/p/tadpole-for-db-tools/downloads/list
 
+### 1.1.1 (2013.09.16)
+1. Support the Database, Table, Column Summary
+
+![TableSummary](https://sites.google.com/site/tadpole10image/_/rsrc/1379246083130/commons/table-summary.png.1379246082883.png?height=400&width=361)
+![ColumnSummary](https://sites.google.com/site/tadpole10image/_/rsrc/1379246125811/commons/column-summary.png.1379246125366.png?height=400&width=363)
+
+2. Generate DML popup supported.
+
+![DMLGenerationPopup](https://sites.google.com/site/tadpole10image/_/rsrc/1379246186346/commons/DML-generator.png.1379246186030.png?height=400&width=361)
+
+3. Others some bug fix.
+see [1.1.1 Milestone](https://github.com/hangum/TadpoleForDBTools/issues?milestone=3&state=closed)
+
 ### 1.1.0 (2013.09.01)
 1. Work of the English manual is complete.(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng)
 2. Was Apache Hive(http://hive.apache.org/) added.(Tadpole using Hive Thrift Server)
