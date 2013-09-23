@@ -71,6 +71,7 @@ apache-tomcat-6.x.x/work 디렉토리를 삭제하십시오.
 3. WAR파일을 webapp 디렉토리에 복사하고 톰켓을 시작하십시오. 
 4. 브라우저에서 http://127.0.0.1:8080/tadpole/tadpole 시작하세요.
 5. 기존 디비의 데이터를 업그레이드 하려면 1번 항목에서 백업받았던 파일을 tadpole-system.db라는 이름으로 동일한 위치에 복사하십시오.
+ps) 기존 사용자의 업데이트는 반듯이 tomcatx.x.x./work/Catalina/localhost/tadpole 디렉토리를 삭제하십시오.
 
 ## 로그인
 ![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png?height=152&width=400)
