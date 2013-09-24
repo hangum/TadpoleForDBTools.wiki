@@ -1,6 +1,5 @@
-ㅅ
-기부는 [PayPal](https://www.paypal.com)을 통해 받고 있습니다.
-수신자는(Cho HyunJong, hangum@gmail.com) 입니다.
+- 기부는 [PayPal](https://www.paypal.com)을 통해 받고 있습니다.
+- 수신자는(Cho HyunJong, hangum@gmail.com) 입니다.
 
 1. Nov 15, 2012 - **CUBRID** (http://www.cubrid.org/) - $150
 2. Jan 9, 2013  - **(주)오픈소스컨설팅** (www.osci.kr) - $100
@@ -13,7 +12,6 @@
 9. Aug 1, 2013 - **장지윤님(jiyun jang)** - $200
 10. Aub 5, 2013 - **junnn kim** - $100
 
-Thank you so much for your donation.
-오픈소스인 올챙이에 가장 쉽게 기증 하는 방법은 기부입니다.
-
-감사합니다.
+- Thank you so much for your donation.
+- 오픈소스인 올챙이에 가장 쉽게 기증 하는 방법은 기부입니다.
+- 감사합니다.
