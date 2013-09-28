@@ -1,16 +1,21 @@
-# Tadpole DB HUB(MongoDB) 사용자 가이드
+# Tadpole DB HUB(MongoDB) User Guide 
 
-- 작성일 : 2013.08.17
-- 작성자 : Cho HyunJong(hangum@gmail.com)
+Date : 17 Aug 2013 Written : HyunJong Cho(hangum@gmail.com)
 
-올챙이는 웹 기반 DB 관리 도구입니다. 웹 브라우저에서 올챙이를 통해 다양한 DB로 접속할 수 있고, 정보의 개방성을 조절할 수 있습니다. 올챙이의 최종 지향은 DB HUB 입니다.
- - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
- - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
- - 기부는 Paypal로 받고 있습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
- - 올챙이에 관련문의 : TADPOLE(adi.tadpole@gmail.com)
+Welcome to Tadpole! 
+This is a web-based DB Query tool. You can connect variety DB in web browser and can control function for each users(user or admin or dba and so on).
+**The goal is a DB HUB for all DB.**
+ - Homepage : https://github.com/hangum/TadpoleForDBTools/wiki
+ - License : Lesser General Public License(LGPL) 
+ - Donate with paypal 
+   it’s easy to give with PayPal for Tadpole. 
+   Detail see - https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List
+ - Contact : TADPOLE(adi.tadpole@gmail.com)
 
-현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, MongoDB를 지원합니다. 
-각 Database는 다음버전으로 테스트 되었습니다.
+Now we are supporting - Amazon RDS, CUBRID, MarisDB, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB. 
+Tadpole lets you creatively focus on your project by simply the amount of work needed for a given task.
+
+**List of tested** 
  - Amazon RDS : aws-java-sdk-1.4.7
  - CUBRID : 8.4.x ~
  - Oracle : 10g ~
@@ -21,22 +26,22 @@
  - SQLite : 3.7.2 ~
  - MongoDB : 2.0.5 ~
 
-올챙이는 몇가지 사용자 메뉴얼을 준비 되어 있습니다.
-- [RDB 사용자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor)
-- [개발자 가이드](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor)
+## Documentation
+- [User guide](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng)
+- [Development guide](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng)
 
-본 문서는 **MongoDB** 위주로 설명합니다.
+This is explain for **MongoDB**
 
-## 목차
-- [설치](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EC%84%A4%EC%B9%98)
-- [시작](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EC%8B%9C%EC%9E%91)
-- [독립 실행](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EB%8F%85%EB%A6%BD-%EC%8B%A4%ED%96%89)
-- [Tomcat 실행](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#tomcat-%EC%8B%A4%ED%96%89)
-- [로그인](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-- [권한](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EA%B6%8C%ED%95%9C)
-- [올챙이 전체 화면은 다음과 같습니다.](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EC%98%AC%EC%B1%99%EC%9D%B4-%EC%A0%84%EC%B2%B4-%ED%99%94%EB%A9%B4%EC%9D%80-%EB%8B%A4%EC%9D%8C%EA%B3%BC-%EA%B0%99%EC%8A%B5%EB%8B%88%EB%8B%A4)
-- [툴바](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%ED%88%B4%EB%B0%94)
-- [데이터베이스 목록](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%AA%A9%EB%A1%9D)
+## Agenda
+- [Install](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EC%84%A4%EC%B9%98)
+- [Getting started](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EC%8B%9C%EC%9E%91)
+- [Standalone](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EB%8F%85%EB%A6%BD-%EC%8B%A4%ED%96%89)
+- [Tomcat](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#tomcat-%EC%8B%A4%ED%96%89)
+- [Login](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+- [Authority](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EA%B6%8C%ED%95%9C)
+- [The whole view of Tadpole](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EC%98%AC%EC%B1%99%EC%9D%B4-%EC%A0%84%EC%B2%B4-%ED%99%94%EB%A9%B4%EC%9D%80-%EB%8B%A4%EC%9D%8C%EA%B3%BC-%EA%B0%99%EC%8A%B5%EB%8B%88%EB%8B%A4)
+- [Toolbar](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%ED%88%B4%EB%B0%94)
+- [Database List](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%AA%A9%EB%A1%9D)
 - [오브젝트 탐색기](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#%EC%98%A4%EB%B8%8C%EC%A0%9D%ED%8A%B8-%ED%83%90%EC%83%89%EA%B8%B0)
 - [Dataabase Information 에디터](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#dataabase-information-%EC%97%90%EB%94%94%ED%84%B0)
 - [Find Collection](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor#find-collection)
