@@ -3,7 +3,7 @@ Written : HyunJong Cho(hangum@gmail.com)
 
 # Tadpole for DB Tool User Guide
 Welcome to Tadpole! 
-This is a web-based DB Query tool. You can connect variety DB in web browser and can control function for each users(user or admin or dba and so on).
+This is a web-based DB Query tool. You can connect to variety of database in web browser and can control function for each users(user or admin or dba and so on).
 **The goal is a DB HUB for all DB.**
 
  - Homepage : https://github.com/hangum/TadpoleForDBTools/wiki
