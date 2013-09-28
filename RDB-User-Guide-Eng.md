@@ -90,12 +90,12 @@ And delete apache-tomcat-6.x.x/work directory.
 
 1. Toolbar(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#toolbar) : Connection DB, save, authority(if it is a 'manager' or an 'admin' user), environment and so on.
 2. Database List(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#database-list) : New create DB, delete, shared user's data.
-3. Object Explorer(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#object-explorer) : Show the Object(Table, View)' list of select to the Database List.
+3. Object Explorer(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#object-explorer) : Show the Object(Table, View)' list of selected to the Database List.
 4. Main UI(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#sql-editor) : Show the DB Query editor, MongoDB profile viewer and main job viewer. 
 
 
 ### Toolbar
-A toolbar is a GUI widget on which on-screen buttons, icons, menus, or other input or output elements are placed. And limited permission. 'Manager' can user all function, 'User' can't create DB, delete, profile functions.
+A toolbar is a GUI widget on which on-screen buttons, icons, menu, or other input or output elements are placed. And limited permission. 'Manager' can use all function, 'User' can't create DB, delete, profile functions.
 
 ![toolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375543100420/commons/toolbar.png)
 
