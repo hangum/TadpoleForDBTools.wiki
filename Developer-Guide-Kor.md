@@ -3,11 +3,20 @@
 - 작성일 : 2013.08.04
 - 작성자 : Cho HyunJong(hangum@gmail.com)
 
-올챙이는 웹 기반 DB 관리 도구입니다. 웹 브라우저에서 올챙이를 통해 다양한 DB로 접속할 수 있고, 정보의 개방성을 조절할 수 있습니다. 올챙이의 최종 지향은 DB HUB 입니다.
+올챙이는 웹 기반 DB 관리 도구입니다. 웹 브라우저에서 올챙이를 통해 다양한 DB로 접속할 수 있고, 권한을 조절 할 수 있습니다. 올챙이의 최종 지향은 DB HUB 입니다.
  - 홈페이지 : https://github.com/hangum/TadpoleForDBTools/wiki
  - 올챙이는 LGPL라인선스로 사용이 허락되어 있습니다. 
  - 기부는 Paypal로 받고 있습니다. 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하세요. 
  - 올챙이에 관련문의 : TADPOLE(adi.tadpole@gmail.com)
+
+## 목차
+- [개발 환경 소스 내려 받기](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%86%8C%EC%8A%A4-%EB%82%B4%EB%A0%A4-%EB%B0%9B%EA%B8%B0)
+- [Target Platform 설정합니다.](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#target-platform-%EC%84%A4%EC%A0%95%ED%95%A9%EB%8B%88%EB%8B%A4)
+- [실행](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EC%8B%A4%ED%96%89)
+- [플러그인 설명](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8-%EC%84%A4%EB%AA%85)
+- [엔진 디비](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EC%97%94%EC%A7%84-%EB%94%94%EB%B9%84)
+- [엔진에서 사용하는 Database 별 쿼리는 다음과 같습니다.](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EC%97%94%EC%A7%84%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-database-%EB%B3%84-%EC%BF%BC%EB%A6%AC%EB%8A%94-%EB%8B%A4%EC%9D%8C%EA%B3%BC-%EA%B0%99%EC%8A%B5%EB%8B%88%EB%8B%A4)
+- [배포](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EB%B0%B0%ED%8F%AC)
 
 ## 개발 환경 소스 내려 받기.
 1. 개발 툴은 4.3 Kepler 버전 [Eclipse RCP and RAP Developers](http://eclipse.org/downloads/)를 사용합니다.
