@@ -130,7 +130,7 @@ Only Manager permission user can add DB.
  - Name : DB name for Database List.
 3. Input database information selected no.1.
 4. Additional information connected no.2.
- - Readonly Connection : Can't remove, Modify and so on connected DB. Only SELECT statements is possible in SQL Editor.
+ - Readonly Connection : Can't delete, update and so on connected DB. Only SELECT statements is possible in SQL Editor.
  - Auto Commit : When the auto-commit mode is enabled, the operation commits the transaction immediately after an INSERT, UPDATE or DELETE operation. When auto-commit is disabled, the transaction must be committed (through the effective SQL session) as required.
  - Table Filters : The filter is hidden and shown in the 'Object Explore'. 
  - Profile : Query description, query execution time, monitor, result, and measure your application's SQL statements and stored procedures. 
