@@ -177,25 +177,27 @@ If you add DB in the 'Database List', display in the group.
  - Administer -> Delete Database : Remove DB. Notice! DROP database drops all tables in the database and deletes the database and connected DB information.
 
 
-## 오브젝트 탐색기
-'데이터베이스 목록'에서 DB가 선택되면, Collections, Indexes, JavaScript가 표시됩니다.
+## Object Explorer
+If database selected in the 'Database List', displaying Collections, Indexes, JavaScript.
 
-![mongo object ](https://sites.google.com/site/tadpole10image/_/rsrc/1375690370550/commons/mongodbObjectExplorer.png?height=400&width=196)
+![mongo object](https://sites.google.com/site/tadpole10image/_/rsrc/1375690370550/commons/mongodbObjectExplorer.png?height=400&width=196)
 
-Filter : Collection을 검색합니다
+Filter : Search Collection.
+ - Double click Table name -> display select query in SQL Editor.
+ - Display comments on table name Table to mouseover event.
 
-1. Collection이 선택되면 Collection의 field정보가 표시됩니다.
-2. Collection을 더블클릭하면 Collection 조회 창이 나타납니다.
-3. Collection을 선택하고 마우스 오른쪽 버튼을 누르면 팝업 메뉴가 나타납니다.
- - Create Collection : Collection을 생성합니다.
- - Drop Collection : Collection을 삭제합니다.
- - Refresh Collection : 현재 창을 최신 정보로 갱신 합니다.
- - Generate Statement : Collection : Collection에 새로운 row를 추가합니다.
- - Rename Collection : Collection 이름을 수정합니다.
- - ReIndex Collection : Connection의 인덱스를 새롭게 구성합니다. Collection에 데이터가 많은 경우 주의가 필요합니다.
+1. If you selected Collection, displaying field information of Collection.
+2. If you double click Collection, displaying selected Collection window.
+3. If you select Collection, and right-clicking, displaying popup menu.
+ - Create Collection : Create the Collection.
+ - Drop Collection : Drop the Collection.
+ - Refresh Collection : Refresh from the current window for the newest.
+ - Generate Statement : Collection : Add new row in Collection.
+ - Rename Collection : Modifry Collection name.
+ - ReIndex Collection : Reindex in Connection. Caution! If Collection had many data, think again.
 
-## Dataabase Information 에디터
-연결된 몽고디비의 모든 Collection 정보를 보여 줍니다. 이 화면은 Connectection Manager에서 디비를 더블클릭하여 볼 수 있습니다.
+## Database Information Editor
+Displaying connected MongoDB of all Connection information. You can see this editor to Connection Manager by double click db.
 
 ![mongodb all connection](https://sites.google.com/site/tadpoleimage/_/rsrc/1356157682896/mongodb/mongodb%20-%20all%20collection.png?height=387&width=400)
 
@@ -286,19 +288,19 @@ Connection Manager에서 All Table ERD를 클릭하면, 디비의 모든 Collect
 ![import-query](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428952603/mongodb/mongodb-import-2.png?height=377&width=400)
 
 ### Session List
-- **MariaDB, MySQL**은 Session List를 볼 수 있습니다.
-
+- **MariaDB, MySQL** can see Session List.
 ![session-list](https://sites.google.com/site/tadpole10image/_/rsrc/1375599995606/commons/SessionList.png?height=306&width=400)
 
-Session List는 DB에서 실행 중인 Session 목록이 표시됩니다. 장시간 실행 중인 쿼리나 비정상적인 쿼리를 종료 할수 있습니다.
+Session List is displayed Session list executed in the DB. And you can close Long time to execute or shutdown query.
 
-1. Session List에서 실행할 수 있는 기능을 모아 놓았습니다.
-2. 현재실행 중인 쿼리 목록을 표시합니다. 
-3. ②번의 쿼리를 선택하면, 어떤 쿼리가 실행 중인지 실제 SQL 문이 표시됩니다.
+1. Collection shortcuts of Session List.
+2. Display current SQL statements. 
+3. If you select query of number ②, display SQL statements executed query.
 
 ### User Management
- 그룹에 사용자 리스트와, DB 리스트를 관리하며 사용자를 추가하거나, 사용중지 상태로 변경 할 수 있습니다.  혹은, 사용자가 실행 했던 쿼리목록을 조회할 수 있으며 이 기능은 관리자와 DBA만 사용 할 수 있습니다.
+User list of group, manage db list and add a user, change stop use. Or select executed query list of user, but only administrator and DBA can be use.
  
 ![UserManagement](https://sites.google.com/site/tadpole10image/_/rsrc/1375620010695/commons/userManagement.png?height=297&width=400)
 
-전체 사용자 리스트가 표시되며 사용자를 더블클릭하면 'Executed SQL Management' 화면이 표시됩니다.  이 화면은 사용자가 실행했던 쿼리를 다시 실행할 수 있습니다.
+Display all user list, if you double-click user, displaying 'Executed SQL Management'.
+This is executed previously is executed again on the viewer.
