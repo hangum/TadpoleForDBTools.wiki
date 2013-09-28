@@ -217,27 +217,27 @@ Searching Collection information. There is search window by JSON. Displaying sea
  - Sort : Search quantity DESC in in screen captured picture. 
  - Skip : Skip search results.
  - Limit : Limit only 100 data selected result.
-2. Query plan : Open dialog 검색 조건의 query explain information of where command.
- - 서버 메시지 : 검색 중에 서버에서 발생한 메시지 다이얼로그 화면을 오픈합니다.
- - 검색 : 검색을 시작합니다.
-3. 검색 결과를 출력합니다.
- - Tree View : 검색 결과를 Tree 형태로 출력합니다.  Value클릭하여 값을 수정 할수 있습니다. 결과를 더블클릭하면 JSON형식으로 표시됩니다.
- - Table View : 검색 결과를 Table 형태로 출력합니다. 결과를 더블클릭하면 TREE형식으로 표시됩니다.
- - Tadpole Message : 검색 실패시 정보를 출력합니다.
-4. 검색 결과에 따른 명령을 수행합니다.
+2. Query plan : Open dialog query explain information of where command.
+ - Server message : Open the search server log dialog.
+ - Search: Starting search.
+3. Displaying search result.
+ - Tree View :  Displaying search results in Tree view. You can modify value by click Value. 
+ - Table View : Displaying search results in Table view. If you double-click result, it will change in Tree view.
+ - Tadpole Message : Displaying search failed information.
+4. Executing command line by select results.
 
-## GridFS 기능
-GridFS은 몽고디비에서 파일을 올리거나 내릴 수 있습니다.
+## GridFS 
+Upload ﬁles or download files to MongoDB GridFS.
 
 ![mongodb  gridfs](https://sites.google.com/site/tadpoleimage/_/rsrc/1356161549357/mongodb/mongodb-gridfs.png?height=283&width=400)
 
-1. bucket : 검색 할 bucket 이름
-2. File Name : 검색 할 파일 이름
-3. Skip : 검색 결과 skip 수
-4. Limit : 검색 결과 Limit 수
-5. Search Button : 검색 결과
-6. Insert Button : 입력 다이얼로그
-7. Delete Button : file 선택 후 삭제 버튼
+1. bucket : Search bucket name
+2. File Name : Search file name
+3. Skip : Skip count search result
+4. Limit : Limit count search result
+5. Search Button : Search result
+6. Insert Button : Input dialog
+7. Delete Button : Delete button after select file
 8. Download Button : file download
 
 Insert 버튼을 클릭하면 다음과 같은 화면이 오픈 됩니다.
