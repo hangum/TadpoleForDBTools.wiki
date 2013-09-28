@@ -87,7 +87,7 @@ And delete apache-tomcat-6.x.x/work directory.
 4. Add new user : ((https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%EC%8B%A0%EA%B7%9C-%EC%9C%A0%EC%A0%80-%EB%93%B1%EB%A1%9D)
 
 
-### 권한
+### Authority
 1. 어드민은 시스템에 등록된 모든 디비(패스워드 제외)와 사용자를 관리 합니다.
 2. 관리자는 사용자 그룹을 관리 합니다. 사용자들과 DB, 리소스등을 공유하며 함께 사용 합니다.  처음 관리자를 만드실때는 프로젝트 그룹
    처음등록시 어드민의 허락이 필요합니다. DB를 등록 삭제 할 수 있습니다. 사용자는 디비를 등록 할 수 없습니다. 
@@ -176,7 +176,6 @@ If you add DB in the 'Database List', display in the group.
  - Administer -> Import : Get data to MongoDB connected DB in tadpole db hub.
  - Administer -> Delete Database : Remove DB. Notice! DROP database drops all tables in the database and deletes the database and connected DB information.
 
-
 ## Object Explorer
 If database selected in the 'Database List', displaying Collections, Indexes, JavaScript.
 
@@ -193,33 +192,32 @@ Filter : Search Collection.
  - Drop Collection : Drop the Collection.
  - Refresh Collection : Refresh from the current window for the newest.
  - Generate Statement : Collection : Add new row in Collection.
- - Rename Collection : Modifry Collection name.
+ - Rename Collection : Modify Collection name.
  - ReIndex Collection : Reindex in Connection. Caution! If Collection had many data, think again.
 
 ## Database Information Editor
-Displaying connected MongoDB of all Connection information. You can see this editor to Connection Manager by double click db.
+Displaying connected MongoDB of all Connection information. You can see this editor to Connection Manager by double-click db.
 
 ![mongodb all connection](https://sites.google.com/site/tadpoleimage/_/rsrc/1356157682896/mongodb/mongodb%20-%20all%20collection.png?height=387&width=400)
 
- - Name Filter : Collection 이름을 기준으로 필터링 합니다.
- - Collection을 선택하면 해당 Collection의 field정보가 출력됩니다.
- - Collection을 더블 클릭하면 해당 Collection을 검색하는 창으로 이동합니다.
- - 하단에는 DB의 summary정보가 출력됩니다.
+ - Name Filter : Filtering by Collection name.
+ - If you select Collection, displaying field information of the Collection.
+ - If you double-click Collection, moving to search window of the Collection.
+ - Displaying summary information of DB in bottom.
 
 ## Find Collection
-Collection 정보를 검색합니다. 기본적으로 JSON 으로 검색 할 수 있는 창이 존재합니다. 기본적인 검색 결과를 Tree, Table형태로 보여줍니다.
-에디터에서 Ctrl + Space를 누르면 Field정보가 표시 됩니다.
+Searching Collection information. There is search window by JSON. Displaying search results in Tree(and Table) view. And if you click Ctrl + Space in editor, displaying Field information.
 
-  ![mongodb find collection](https://sites.google.com/site/tadpole10image/_/rsrc/1375691695222/commons/MongoDBFindCollection.png?height=387&width=400)
+![mongodb find collection](https://sites.google.com/site/tadpole10image/_/rsrc/1375691695222/commons/MongoDBFindCollection.png?height=387&width=400)
 
-1. Collection 검색 창
- - 조건은 다음과 같이 입력합니다. op field 가 query인 항목을 검색한다고 하면 다음과 같습니다. {op : 'query'}
- - Find : 검색 정보를 입력 합니다  예를 들어 위의 캡쳐화면에서는 item_id가 7인 정보를 검색하는 예제입니다.
- - Field : 위의 캡쳐화면에서 검색 결과 필드를 quantity를 보여줍니다. 만약에 모든 Field를 보여주려면 입력하지 않습니다.
- - Sort : 위의 캡쳐화면에서 필드 quantity를 내림차순으로 검색합니다. 
- - Skip : 검색 결과 중에 Skip합니다.
- - Limit : 검색 결과 중의 조건을 100건 만 표시합니다.
-2. 쿼리 플랜 : 검색 조건의 query explain 정보를 다이얼로그 화면을 오픈합니다.
+1. Collection Search window
+ - Input where command as below. If you search query = op field, see as below. {op : 'query'}
+ - Find : Input find information. For example, screen captured picture : find 'item_id = 7'
+ - Field : Displaying quantity of filed searched results in screen captured picture. If you want displaying all fields, you don't input anything.
+ - Sort : Search quantity DESC in in screen captured picture. 
+ - Skip : Skip search results.
+ - Limit : Limit only 100 data selected result.
+2. Query plan : Open dialog 검색 조건의 query explain information of where command.
  - 서버 메시지 : 검색 중에 서버에서 발생한 메시지 다이얼로그 화면을 오픈합니다.
  - 검색 : 검색을 시작합니다.
 3. 검색 결과를 출력합니다.
