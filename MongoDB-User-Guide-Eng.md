@@ -154,27 +154,28 @@ If you add DB in the 'Database List', display in the group.
 
 ![connection-2](https://sites.google.com/site/tadpole10image/_/rsrc/1375689106789/commons/Mongodb-ConnectionManager.png)
 
-1. DB는 'DB아이콘 [D] 등록이름 (개정정보)' 표시 됩니다.  ![DB name tag](https://sites.google.com/site/tadpole10image/_/rsrc/1375460505246/commons/DBNameTag.png)
- - 첫 번째는 DB의 종류입니다.
- - [D]는 Developer Server의 약어입니다. Production Server는 [P]로 표시되면 Others Server는 [O]로 표시됩니다.
- - 등록했던 이름 입니다.
- - 등록했던 DB의 계정 정보입니다. (사용자 권한의 유저는 보이지 않습니다)
-2. DB를 선택하면, '오브젝트 탐색기'에 Object(예를 들어. 선택된 DB의 Collections, Indexes, JavaScript)가 표시됩니다.
-3. DB를 더블 클릭하면 DB의 인스턴스 정보, Collection 요약, 디비 락, 리플리카 셋, 샤딩 정보 창이 열립니다.
-4. DB를 선택 후 마우스 오른쪽 버튼을 클릭하면 사용자 권한의 엑션이 표시 됩니다. 
- - Refresh : '데이터베이스 목록'창을 최신 정보로 갱신합니다.
- - 웹 콘솔 : MongoDB WebConsole 창이 열립니다.
- - Server Status : DB 프로세스 사용정보 다이얼로그가 보여 집니다. 
- - GridFS : GridFS 명령의 결과 다이얼로그가 보여집니다. 
- - Top : DB 사용 정보 다이얼로그 오픈됩니다. 
- - ERD -> 모든 테이블 ERD : DB의 모든 테이블의 관계를 보여줍니다.
- - ERD -> ERD 기본창 생성 : ERD을 그릴 수 있는 창이 생성 됩니다.  사용자는 '오브젝트 탐색기'에서 테이블들을 가져다 놓을수 있습니다.
- - Administer -> 프로파일 : DB에서 실행 했던 쿼리 정보를 보여줍니다.
- - Administer -> 사용자 관리 : DB 사용자 관리 다이얼로그가 오픈됩니다. 
- - Administer -> DB Information : '오브젝트 탐색기'에 Object(예를 들어. 선택된 DB의 Collections, Indexes, JavaScript)가 표시됩니다.
- - Administer -> Session List : DB에서 현재 실행 중인 Session 목록을 보여줍니다.
- - Administer -> 임포트 : 올챙이에 연결된 DB의 데이터를 MongoDB로 데이터를 가져옵니다. 
- - Administer -> Delete Database : DB를 삭제합니다. 모든 사용자의 DB가 삭제되니 신중하게 선택해야 합니다.
+1. Display 'DB icon [D] add name (account information)'.  ![DB name tag](https://sites.google.com/site/tadpole10image/_/rsrc/1375460505246/commons/DBNameTag.png)
+ - First : DB list
+ - [D] : acronym of Developer Server. Production Server is [P], Others Server is [O].
+ - Added name.
+ - Added account DB information. (Normal user can't see).
+2. If you select DB, display Object(For example, selected Collections of DB, Indexes, JavaScript) to 'Object explore'.
+3. If you double-click DB, open instance information of DB, summary Collection, DB rock, a replica set, sharding information.
+4. If it is a SELECT DB after, right-click on this mouse, display action for execute as user permission.
+ - Refresh : Search again from the 'Database List' for the newest.
+ - Web console : open MongoDB WebConsole.
+ - Server Status : Displaying DB process user info dialog. 
+ - GridFS : Displaying dialog of result by GridFS. 
+ - Top : Open DB used information dialog.
+ - ERD -> All Table ERD : Displaying relationship by referential integrity. 
+ - ERD -> Create ERD : Displaying window to draw ERD, drag and drop tables to 'Object Explore'.
+ - Administer -> Profile : Displaying executed SQL query information in DB.
+ - Administer -> User management : Open dialog DB user management. 
+ - Administer -> DB Information : Displaying Object(For examplem, selectted Collections of DB, Indexes, JavaScript) in 'Object Explore'.
+ - Administer -> Session List : Displaying Session list running DB.
+ - Administer -> Import : Get data to MongoDB connected DB in tadpole db hub.
+ - Administer -> Delete Database : Remove DB. Notice! DROP database drops all tables in the database and deletes the database and connected DB information.
+
 
 ## 오브젝트 탐색기
 '데이터베이스 목록'에서 DB가 선택되면, Collections, Indexes, JavaScript가 표시됩니다.
