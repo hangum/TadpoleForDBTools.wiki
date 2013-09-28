@@ -263,13 +263,12 @@ The database profiler collects fine grained data about MongoDB write operations,
 7. Start Refresh : Starting search Great then, limit.
 8. Stop Refresh : Stoping search.
 
-Query가 있는 검색 조건의 경우 쿼리를 튜닝 할 수 있습니다. 튜닝이 필요한 행을 더블 클릭하거나, Show Detail 버튼을 클릭하면 튜닝 화면이 오픈 됩니다.
-
+You can performance tuning query by search. If you double-click the row for need tuning, or click Show Detail button, open the tuning window.
 ![query tuning](https://sites.google.com/site/tadpoleimage/_/rsrc/1359429032294/mongodb/mongodb-tune.png?height=319&width=400)
 
 ## ERD
-몽고디비의 컬랙션 정보를 읽어서 다이어그램 형태로 보여집니다.
-Connection Manager에서 All Table ERD를 클릭하면, 디비의 모든 Collection 를 diagram으로 표현 합니다.  Create ERD Diagram을 클릭하면 Object Explorer에서 사용자가 원하는 Collection만 출력 할 수 있습니다.
+Displaying ER diagram to read information from a MongoDB collection.
+If you click All Table ERD in Connection Manager, showing ER diagram of all db Collection. If you click  Create ERD Diagram, you can display only what user want Collection in Object Explorer.
 
 ![mongodb erd](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428891894/mongodb/mongodb-erd.png?height=252&width=400)
 
