@@ -153,7 +153,7 @@ If you add DB in the 'Database List', display in the group. And open SQL Editor 
  - [D] : acronym of Developer Server. Production Server is [P], Others Server is [O].
  - Input name to create window.
  - Added account DB information. (Normal user can't see).
-2. If you select DB, display Object(For example, Managing selected Tables of DB, Views, Indexes, Procedures, Functions, Trigger) to 'Object exeplore'.
+2. If you select DB, display Object(For example, Managing selected Tables of DB, Views, Indexes, Procedures, Functions, Trigger) to 'Object explore'.
 3. If you double-click DB, open SQL Editor.
 4. If you select DB, and right-click display 
 
@@ -323,7 +323,7 @@ Session List is displayed Session list executed in the DB. And you can close Lon
 3. If you select query of number ②, display SQL statements executed query.
 
 ### User Management
- User list of group, manage db list and add a user, change stop use. Or select executed query list of user, but only administrator and DBA can be use.
+User list of group, manage db list and add a user, change stop use. Or select executed query list of user, but only administrator and DBA can be use.
 
 ![UserManagement](https://sites.google.com/site/tadpole10image/_/rsrc/1375620010695/commons/userManagement.png?height=297&width=400)
 
