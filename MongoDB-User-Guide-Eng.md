@@ -221,7 +221,7 @@ Searching Collection information. There is search window by JSON. Displaying sea
  - Server message : Open the search server log dialog.
  - Search: Starting search.
 3. Displaying search result.
- - Tree View :  Displaying search results in Tree view. You can modify value by click Value. 
+ - Tree View : Displaying search results in Tree view. You can modify value by click Value. 
  - Table View : Displaying search results in Table view. If you double-click result, it will change in Tree view.
  - Tadpole Message : Displaying search failed information.
 4. Executing command line by select results.
@@ -254,9 +254,9 @@ The database profiler collects fine grained data about MongoDB write operations,
 
 ![profiling](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428819850/mongodb/mongodb-profiling.png?height=377&width=400)
 
-1. Start Profiling button : 몽고디비의 프로파일을 한번도 수행하지 않았다면 클릭하여 쿼리의 프로파일을 시작합니다. 
-2. Stop Profiling button : 몽고디비의 프로파일을 중지합니다.
-3. Remove Profile Data button : 프로파일 데이터를 삭제합니다.
+1. Start Profiling button : If you never start profile in mongoDB, click the button to start profile.
+2. Stop Profiling button : Stop profile mongoDB.
+3. Remove Profile Data button : Remove profile data.
 4. Display text: Refresh view 
 5. Great then(millis) text: Query execution time 
 6. Limit text: Limit the number of results from this query.
@@ -274,15 +274,13 @@ Connection Manager에서 All Table ERD를 클릭하면, 디비의 모든 Collect
 ![mongodb erd](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428891894/mongodb/mongodb-erd.png?height=252&width=400)
 
 ## Import
-올챙이에 연결된 디비의 데이터를 몽고디비로 Import하는 기능입니다.
-테이블의 전체 혹은 쿼리를 입력하여 몽고디비에 데이터를 import합니다.
+This import to mongoDB from connected tadpole db data. You can input a whole table or query to import in mongoDB.
 
-테이블 데이터는 가져올 때는 RDB의 테이블 명을 몽고디비 에서는 Collection 명으로 가져옵니다.
+If you get tables data, the table name is RDB in tadpole DB. Or getting collection names with mongoDB
 
 ![import-table](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428921111/mongodb/mongodb-import.png?height=377&width=400)
 
-쿼리 정보를 이용하여 데이터를 임포트 합니다
-
+You can use query information for import data.
 ![import-query](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428952603/mongodb/mongodb-import-2.png?height=377&width=400)
 
 ### Session List
