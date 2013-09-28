@@ -240,28 +240,28 @@ Upload ﬁles or download files to MongoDB GridFS.
 7. Delete Button : Delete button after select file
 8. Download Button : file download
 
-Insert 버튼을 클릭하면 다음과 같은 화면이 오픈 됩니다.
+If you click Insert button, open a window. See!
 
 ![gridfa insert](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428857594/mongodb/mongodb-gridfs-insert.png?height=246&width=400)
 
-1. Bucket Name : 저장 할 bucket 이름을 입력합니다.
-2. Select File 버튼 : 업로드 할 파일을 선택합니다.
-3. Upload 버튼 : Select File에서 선택한 파일을 업로드 합니다.
-4. OK 버튼 : 저장 합니다.
+1. Bucket Name : Input bucket name for save.
+2. Select File button : Select a file to upload.
+3. Upload button : Selected a file to upload from Select File.
+4. OK button : Save.
 
 ## Profiling
-몽고디비는 실행한 질의를 프로파일 하는 기능이 있습니다.
+The database profiler collects fine grained data about MongoDB write operations, cursors, database commands on a running mongodb instance.
 
 ![profiling](https://sites.google.com/site/tadpoleimage/_/rsrc/1359428819850/mongodb/mongodb-profiling.png?height=377&width=400)
 
-1. Start Profiling 버튼 : 몽고디비의 프로파일을 한번도 수행하지 않았다면 클릭하여 쿼리의 프로파일을 시작합니다. 
-2. Stop Profiling 버튼 : 몽고디비의 프로파일을 중지합니다.
-3. Remove Profile Data 버튼 : 프로파일 데이터를 삭제합니다.
-4. Display 텍스트 : 화면 갱신 주기
-5. Great then(millis) 텍스트 : 쿼리 수행 속도
-6. Limit 텍스트 : 쿼리 검색 결과 한도
-7. Start Refresh : Great then, limit 조건으로 검색을 시작합니다.
-8. Stop Refresh : 검색을 중지합니다.
+1. Start Profiling button : 몽고디비의 프로파일을 한번도 수행하지 않았다면 클릭하여 쿼리의 프로파일을 시작합니다. 
+2. Stop Profiling button : 몽고디비의 프로파일을 중지합니다.
+3. Remove Profile Data button : 프로파일 데이터를 삭제합니다.
+4. Display text: Refresh view 
+5. Great then(millis) text: Query execution time 
+6. Limit text: Limit the number of results from this query.
+7. Start Refresh : Starting search Great then, limit.
+8. Stop Refresh : Stoping search.
 
 Query가 있는 검색 조건의 경우 쿼리를 튜닝 할 수 있습니다. 튜닝이 필요한 행을 더블 클릭하거나, Show Detail 버튼을 클릭하면 튜닝 화면이 오픈 됩니다.
 
