@@ -1,5 +1,8 @@
 - Download : https://code.google.com/p/tadpole-for-db-tools/downloads/list
 
+### 1.1.2 (2013.10.13)
+0. 
+
 ### 1.1.1 (2013.09.16)
 0. Automatically migrate to v1.1.1 to v1.0.0 ~ 1.0.1
 1. Support the Database, Table, Column Summary
