@@ -1,6 +1,6 @@
 - Download : https://code.google.com/p/tadpole-for-db-tools/downloads/list
 
-### 1.1.2 (2013.10.13)
+### v1.1.2 (2013.10.13)
 0. Add function : forgot password.
 1. Add function : Procedure, Package, Function, Trigger compile.
 2. Complete mongoDB english guide.
@@ -11,8 +11,7 @@
 ![Generate DML](https://sites.google.com/site/tadpole10image/_/rsrc/1379246186346/commons/DML-generator.png.1379246186030.png?height=400&width=361)
 ![ObjectCompile](https://sites.google.com/site/tadpole10image/_/rsrc/1381657476641/commons/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202013-10-13%20%EC%98%A4%ED%9B%84%206.18.09.png?height=183&width=400)
 
-
-### 1.1.1 (2013.09.16)
+### v1.1.1 (2013.09.16)
 0. Automatically migrate to v1.1.1 to v1.0.0 ~ 1.0.1
 1. Support the Database, Table, Column Summary
 
@@ -26,7 +25,7 @@
 3. Others some bug fix.
 see [1.1.1 Milestone](https://github.com/hangum/TadpoleForDBTools/issues?milestone=3&state=closed)
 
-### 1.1.0 (2013.09.01)
+### v1.1.0 (2013.09.01)
 1. Work of the English manual is complete.(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng)
 2. Was Apache Hive(http://hive.apache.org/) added.(Tadpole using Hive Thrift Server)
  - Show Apache Hive feature(https://github.com/hangum/TadpoleForDBTools/wiki/Apache-Hive-feature)
@@ -36,7 +35,7 @@ see [1.1.1 Milestone](https://github.com/hangum/TadpoleForDBTools/issues?milesto
 ![hive erd](https://sites.google.com/site/tadpole10image/_/rsrc/1378045503472/commons/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202013-09-01%20%EC%98%A4%ED%9B%84%209.48.18.png?height=285&width=300)
 
 
-### 1.0.1 (2013.08.17)
+### v1.0.1 (2013.08.17)
 1. 인도네시아 RDB메뉴얼이 작성되고 있습니다.(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID)
 2. 국제화 하기위한 transfex.com에 올챙이 사이트를 만들었습니다.(https://www.transifex.com/projects/p/tadpole-db-hub/)
 2. MongoDB 인스턴스 모니터링이 개발완료 되었습니다. 
@@ -45,7 +44,7 @@ see [1.1.1 Milestone](https://github.com/hangum/TadpoleForDBTools/issues?milesto
 4. 올챙이 엔진 DB를 export, import 하는 기능이 개발 되었습니다.(https://github.com/hangum/TadpoleForDBTools/issues/194)
 5. 기타 다양한 버그 픽스 및 기능 개선이 되었습니다.
 
-### Beta (2013.07.25)
+### v1.0.0-Beta (2013.07.25)
 1. Oracle, MSSQL, MariaDB, MySQL DDL Script 보는 기능 완료.
 
 ![view ddl](https://sites.google.com/site/tadpoleimage/_/rsrc/1374756596421/others/viewddl.png?height=400&width=348)
