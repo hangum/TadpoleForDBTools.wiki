@@ -57,12 +57,13 @@ Penjelasan untuk RDBMS.
 4. Referensi lainnya : https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open
 
 
-### Standalone installation
-1. Execute TadpoleDBHub-1.x.x\tadpole-standalone.exe
-2. After install, automatically run a web-browser(OR you can install the TadpoleForDBToolsStartup by double click).
-It will happen to you when you first start that you can't find the page to the web-browser cause engine is starting. Don't freak out. Let's click F5(Refresh).
-3. Open the web-browser and start 'http://127.0.0.1:10081/tadpole'
-ps) Tadpole DB is TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system.db. Please install new version and backup.
+
+### Instalasi Standalone
+1. Jalankan TadpoleDBHub-1.x.x\tadpole-standalone.exe
+2. Setelah menginstal, secara otomatis menjalankan browser web (Atau Anda dapat menginstal TadpoleForDBToolsStartup dengan klik ganda).
+Ini akan terjadi pada Anda ketika Anda pertama kali memulai bahwa Anda tidak dapat menemukan halaman. Jangan panik. Mari kita klik F5 (Segarkan).
+3. Buka browser web dan mulai 'http://127.0.0.1:10081/tadpole'
+ps) Tadpole DB adalah TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system.db. Silahkan install versi baru dan cadangkan.
 
 ### Install Tomcat
 1. Did you have installed Tadpole before? OK. Please backup a apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db file.
