@@ -1,3 +1,5 @@
+- If you like our product, tell your friends. please.
+
 - Download : https://code.google.com/p/tadpole-for-db-tools/downloads/list
 
 ### v1.1.2 (2013.10.13)
