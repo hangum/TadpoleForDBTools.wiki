@@ -1,4 +1,4 @@
-- If you like our product, tell your friends. please.
+> **If you like our product, tell your friends. please.**
 
 - Download : https://code.google.com/p/tadpole-for-db-tools/downloads/list
 
