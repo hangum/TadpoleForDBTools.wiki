@@ -91,7 +91,7 @@ Contacts
 * site : https://sites.google.com/site/tadpolefordb/
 * google talk : hangum@gmail.com
 
-Contributor
+Team members
 -
 * nilriri (jeongjaehong@gmail.com)
 * develo (suhyunjun@gmail.com)
