@@ -31,12 +31,11 @@ Tadpole memungkinkan Anda kreatif fokus pada proyek Anda dengan hanya jumlah pek
 Penjelasan untuk RDBMS.
 
 ## Agenda
-- [Install](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#install)
-- [Memulai](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#standalone-installation)
-- [Standalone](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#standalone-installation)
-- [Tomcat](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#install-tomcat)
-- [Login](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#login)
-- [The whole view of Tadpole](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#the-whole-view-of-tadpole)
+- [Instalasi](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#instalasi)
+- [Standalone](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#instalasi-standalone)
+- [Tomcat](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#instalasi-tomcat)
+- [Login](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#login)
+- [The whole view of Tadpole](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#the-whole-view-of-tadpole)
 - [Toolbar](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#toolbar)
 - [Daftar database](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#database-list)
 - [Object Explorer](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#object-explorer)
