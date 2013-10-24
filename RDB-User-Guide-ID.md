@@ -32,8 +32,8 @@ Penjelasan untuk RDBMS.
 
 ## Agenda
 - [Instalasi](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#instalasi)
-- [Standalone](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#instalasi-standalone)
-- [Tomcat](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#instalasi-tomcat)
+    - [Standalone](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#instalasi-standalone)
+    - [Tomcat](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#instalasi-tomcat)
 - [Login](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#login)
 - [The whole view of Tadpole](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#the-whole-view-of-tadpole)
 - [Toolbar](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-ID#toolbar)
