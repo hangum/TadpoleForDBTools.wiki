@@ -65,13 +65,12 @@ Ini akan terjadi pada Anda ketika Anda pertama kali memulai bahwa Anda tidak dap
 3. Buka browser web dan mulai 'http://127.0.0.1:10081/tadpole'
 ps) Tadpole DB adalah TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system.db. Silahkan install versi baru dan cadangkan.
 
-### Install Tomcat
-1. Did you have installed Tadpole before? OK. Please backup a apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db file.
-And delete apache-tomcat-6.x.x/work directory.
-2. Change war name to tadpole.war from TadpoleDBHub1.x.x-tadpole.war.
-3. The WAR file should be in the webapp directory path. And Tomcat should be installed and running. 
-4. If the context root is tadpole, start http://127.0.0.1:8080/tadpole/tadpole in the web-browser.
-5. If you upgrade to datas of old data, copy to tadpole-system.db from a backup file(number1. apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db) in same directory.
+### Instalasi Tomcat
+1. Apakah Tadpole sudah pernah diinstal sebelumnya? Baiklah. Mohon backup file `apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db`, lalu hapus direktori `apache-tomcat-6.x.x/work`.
+2. Ubahlah nama `war` menjadi `tadpole.war` dari `TadpoleDBHub1.x.x-tadpole.war`.
+3. File `WAR` harus terletak di direktori webapp. Dan Tomcat harus terinstal dan berjalan. 
+4. Jika context root adalah tadpole, bukalah http://127.0.0.1:8080/tadpole/tadpole pada web-browser.
+5. Untuk upgrade, salinlah ke tadpole-system.db dari file backup (number1. apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db) pada direktori yang sama.
 
 ## Login
 ![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png?height=152&width=400)
