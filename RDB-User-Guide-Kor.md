@@ -320,8 +320,11 @@ Session List는 DB에서 실행 중인 Session 목록이 표시됩니다. 장시
 
 ### User Management
  그룹에 사용자 리스트와, DB 리스트를 관리하며 사용자를 추가하거나, 사용중지 상태로 변경 할 수 있습니다.  혹은, 사용자가 실행 했던 쿼리목록을 조회할 수 있으며 이 기능은 관리자와 DBA만 사용 할 수 있습니다.
- 
-![UserManagement](https://sites.google.com/site/tadpole10image/_/rsrc/1375620010695/commons/userManagement.png?height=297&width=400)
+
+![umToolbar](https://sites.google.com/site/tadpole10image/commons/um-toolbar.png)의 사각형을 누르세요.
+
+![UserManagement]
+(https://sites.google.com/site/tadpole10image/_/rsrc/1375620010695/commons/userManagement.png?height=297&width=400)
 
 전체 사용자 리스트가 표시되며 사용자를 더블클릭하면 'Executed SQL Management' 화면이 표시됩니다.  이 화면은 사용자가 실행했던 쿼리를 다시 실행할 수 있습니다. 
 
