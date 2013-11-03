@@ -91,13 +91,15 @@ Contacts
 * site : https://sites.google.com/site/tadpolefordb/
 * google talk : hangum@gmail.com
 
-Team members
+Team
 -
 * nilriri (jeongjaehong@gmail.com)
 * develo (suhyunjun@gmail.com)
 * hangum (hangum@gmail.com)
 * darkcanol@gmail.com
 * Billy (sangmo.gu@gmail.com)
+
+* Wahyu Kristianto (w.kristories@gmail.com) : Indonesia localization
 
 Donation
 - 
