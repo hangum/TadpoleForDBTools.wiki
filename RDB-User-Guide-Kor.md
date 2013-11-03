@@ -70,7 +70,12 @@ apache-tomcat-6.x.x/work/Catalina/localhost/tadpole 디렉토리를 삭제하십
 2. TadpoleDBHub1.x.x-tadpole.war의 이름을 tadpole.war로 바꾸십시오.
 3. WAR파일을 webapp 디렉토리에 복사하고 톰켓을 시작하십시오. 
 4. 브라우저에서 http://127.0.0.1:8080/tadpole/tadpole 시작하세요.
-5. 기존 디비의 데이터를 업그레이드 하려면 1번 항목에서 백업받았던 파일을 tadpole-system.db라는 이름으로 동일한 위치에 복사하십시오.
+
+#### 기존 디비의 데이터를 업그레이드 하려면 
+0. 기존 tadpole.war와 tadpole디렉토리를 삭제하십시오.
+1. 1번 항목에서 백업받았던 파일을 tadpole-system.db라는 이름으로 동일한 위치에 복사하십시오.
+2. 시스템을 재 시작하면 기존 정보가 보일 것입니다.
+* 이것이 불편하시면 mysql을 엔진 디비로 사용하실 수 있습니다.
 
 ## 로그인
 ![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png?height=152&width=400)
