@@ -11,3 +11,7 @@
 ### **Q.** 개발할 때 [라인엔딩(Line-ending)](http://en.wikipedia.org/wiki/Newline)은 어떻게 설정해야 하나요?
 **A.** 올챙이 소스는 Unix 스타일의 라인엔딩(LF)을 사용합니다. 리눅스 계열의 개발 툴을 사용하신다면 Unix 스타일로 나두시고, 윈도우 개발자시라면, 개발툴에서 윈도우 스타일의 라인엔딩(CRLF)을 Unix 스타일의 라인엔딩(LF)을 사용하도록 변경하시면 됩니다. 
 만약 Git 프로그램 설치시([Window용](http://git-scm.com/download/win)) 설치 옵션에서 'Checkout 윈도우 스타일의 라인엔딩(CRLF), Commit Unix 스타일의 라인엔딩(LF)'을 사용하시면 됩니다. 이 프로그램을 사용할 때는 윈도우에서 기본 라인엔딩(CRLF)을 사용하시고 개발하시면 됩니다. 
+
+***
+### **Q.** 관리자 (adi.tadpole@gmail.com)의 비밀번호는 어떻게 변경하나요?
+**A.** 기본 비밀 번호인 admin으로 로그인 후 환경설정 화면에서 변경하실 수 있습니다.
