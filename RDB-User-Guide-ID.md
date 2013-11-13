@@ -75,10 +75,10 @@ ps) Tadpole DB adalah TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system
 ![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png?height=152&width=400)
 
 1. Test mode window. 
-2. Tadpole has Admin, Manager, User(Developer). First DEFAULT USER made.
-- Let's login as a Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest).
-3. If you want to try test mode, you don't need to EMAIL ADDRESS, PASSWORD. We supported 'admin login/user login' for test mode.
-4. Add new user : (https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#create-a-new-user)
+2. Tadpole mampunyai Admin, Manajer, Pengguna(Developer). First DEFAULT USER made.
+- Mari login sebagai seorang Admin(adi.tadpole@gmail.com/admin), Manajer(manager.tadpole@gmail.com/manager), Pengguna(guest.tadpole@gmail.com/guest).
+3. Jika anda ingin mencoba test mode, anda tidak membutuhkan ALAMAT EMAIL, PASSWORD. Kami mendukung 'admin login/user login' untuk test mode.
+4. Menambahkan pengguna baru : (https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#create-a-new-user)
 
 ### The whole view of Tadpole
 
