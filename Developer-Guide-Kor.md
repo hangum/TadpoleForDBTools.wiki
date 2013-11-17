@@ -78,7 +78,7 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 ![dependience](https://lh5.googleusercontent.com/-RmjVRSIXH3c/UDuxzyjOxXI/AAAAAAAAGaA/y6UikTrj488/w986-h291-n-k/Plug-in%2Bdependience2.png)
 
 ## UI 시작
-1. com.hangum.db.browser.rap.Application#createUI() : Sesseion 설정 합니다.
+1. com.hangum.db.browser.rap.Application#createUI() : Session 설정 합니다.
 2. com.hangum.db.browser.rap.ApplicationWorkbenchAdvisor : 올챙이 홈 페이지 오픈 합니다.
 3. com.hangum.db.browser.rap.ApplicationWorkbenchWindowAdvisor : 초기 UI정의, 디비에 테이블이 없다면 테이블 및 기초 유저 생성 후에 로그인 다이얼로그 오픈 합니다.
 4. 3.정상이라면 com.hangum.db.browser.rap.Perspective 에 정의된 Database View와 Object Explorer view 오픈합니다.
