@@ -2,6 +2,15 @@
 
 - Download : https://code.google.com/p/tadpole-for-db-tools/downloads/list
 
+### v1.1.3-Living (2013.11.19)
+0. Add Session monitoring(MSSQL, Oracle)
+1. Add Resource Manage editor
+2. Add Transaction Connection Manage editor
+3. Some bug fix
+4. see milestones : https://github.com/hangum/TadpoleForDBTools/issues?milestone=5&state=open
+![ResourceMgmt](https://sites.google.com/site/tadpole10image/_/rsrc/1384844248294/commons/Screen%20Shot%202013-11-19%20at%203.55.49%20PM.png?height=356&width=400)
+![Transaction Connection](https://sites.google.com/site/tadpole10image/_/rsrc/1384844285460/commons/Screen%20Shot%202013-11-19%20at%203.56.11%20PM.png?height=51&width=400)
+
 ### v1.1.2 (2013.10.13)
 0. Add function : forgot password.
 1. Add function : Procedure, Package, Function, Trigger compile.
