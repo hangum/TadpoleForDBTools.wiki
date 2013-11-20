@@ -6,8 +6,7 @@ http://ftp.neowiz.com/centos/6.4/isos/i386/
 3. VirtualBox에 CentOS 설정
 
 4. CentOS에 개발도구 설치하기
-- JDK 1.6
-yum -y install java*openjdk
+- JDK 1.6 : yum -y install java*openjdk
 
 - Apache Hadoop 1.1.2
 : http://archive.apache.org/dist/hadoop/core/hadoop-1.1.2/
