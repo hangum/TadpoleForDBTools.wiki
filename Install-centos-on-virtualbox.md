@@ -7,15 +7,14 @@ http://ftp.neowiz.com/centos/6.4/isos/i386/
 
 ### 4. CentOS에 개발도구 설치하기
 * JDK 1.6 
-yum -y install java*openjdk
+> yum -y install java*openjdk
 
 * Apache Hadoop 1.1.2
-: http://archive.apache.org/dist/hadoop/core/hadoop-1.1.2/
+> http://archive.apache.org/dist/hadoop/core/hadoop-1.1.2/
 
 * Apache Hive 0.12.0
-: http://apache.tt.co.kr/hive/hive-0.12.0/
-: https://cwiki.apache.org/confluence/display/Hive/GettingStarted
+> http://apache.tt.co.kr/hive/hive-0.12.0/
+> https://cwiki.apache.org/confluence/display/Hive/GettingStarted
 
 * Apache Tajo
-: http://wiki.apache.org/tajo/GettingStarted
-
+> http://wiki.apache.org/tajo/GettingStarted
