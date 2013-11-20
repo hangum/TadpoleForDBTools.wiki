@@ -9,8 +9,6 @@ http://ftp.neowiz.com/centos/6.4/isos/i386/
 - JDK 1.6
 yum -y install java*openjdk
 
-yum list installed *openjdk-devel
-existCheck “yum –y install java-1.7.0-openjdk-devel”
 - Apache Hadoop 1.1.2
 : http://archive.apache.org/dist/hadoop/core/hadoop-1.1.2/
 
