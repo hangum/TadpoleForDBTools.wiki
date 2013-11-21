@@ -21,3 +21,6 @@
 
 * Apache Tajo
 > http://wiki.apache.org/tajo/GettingStarted
+
+* Maven
+http://apache.tt.co.kr/maven/maven-3/3.1.1/binaries/apache-maven-3.1.1-bin.zip
