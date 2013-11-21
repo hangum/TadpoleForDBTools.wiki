@@ -8,7 +8,7 @@
 ### 4. CentOS에 개발도구 설치하기
 * JDK 1.6 
 > yum -y install java*openjdk
-
+> yum -y install java-devel
 
 **VM에서 network가 안될경우 네트워크 설정에서 'NAT' -> 포트 포워딩 설정에서 '80' 포트 추가**
 
