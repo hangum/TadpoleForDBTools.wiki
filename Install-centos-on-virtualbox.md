@@ -11,6 +11,11 @@
 > yum -y install java-devel
 > yum install gcc-c++.
 > install protoc : https://code.google.com/p/protobuf/downloads/list
+--
+./configure
+make
+make check
+make install
 
 **VM에서 network가 안될경우 네트워크 설정에서 'NAT' -> 포트 포워딩 설정에서 '80' 포트 추가**
 
