@@ -23,14 +23,14 @@ https://groups.google.com/forum/#!topic/protobuf/Ohx2itKQePA
 **VM에서 network가 안될경우 네트워크 설정에서 'NAT' -> 포트 포워딩 설정에서 '80' 포트 추가**
 
 * Apache Hadoop 1.1.2
-> http://archive.apache.org/dist/hadoop/core/hadoop-1.1.2/
+> wget http://archive.apache.org/dist/hadoop/core/hadoop-1.1.2/
 
 * Apache Hive 0.12.0
-> http://apache.tt.co.kr/hive/hive-0.12.0/
+> wget http://apache.tt.co.kr/hive/hive-0.12.0/
 > https://cwiki.apache.org/confluence/display/Hive/GettingStarted
 
 * Apache Tajo
 > http://wiki.apache.org/tajo/GettingStarted
 
 * Maven
-http://apache.tt.co.kr/maven/maven-3/3.1.1/binaries/apache-maven-3.1.1-bin.zip
+> wget http://apache.tt.co.kr/maven/maven-3/3.1.1/binaries/apache-maven-3.1.1-bin.zip
