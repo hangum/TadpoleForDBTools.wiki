@@ -11,6 +11,8 @@
 9. Aug 1, 2013 - **장지윤님(jiyun jang)** - $200
 10. Aub 5, 2013 - **junnn kim** - $100
 11. Oct 31, 2013 -- **(주)지앤선(Ji&Son Inc.) - JiYoung Kim** - $100
+12. Nov 28, 2013 - **Dongmin Yu** - $100
+13. Nov 28, 2013 - **Stephen Won** - $100
 
 - Thank you so much for your donation.
 - 오픈소스인 올챙이에 가장 쉽게 기증 하는 방법은 기부입니다.
