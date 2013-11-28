@@ -36,10 +36,10 @@ https://groups.google.com/forum/#!topic/protobuf/Ohx2itKQePA
 > wget http://apache.tt.co.kr/maven/maven-3/3.1.1/binaries/apache-maven-3.1.1-bin.zip
 
 * Hadoop 환경설정
-우리는 의사분산모드에서 실행하므로 각 데몬마다 비밀번호 없이 접근할 수 있도록 공개/개인키 설정을 해야 한다.
-  > % ssh localhost
-  > % ssh-keygen -t rsa -f ~/.ssh/id_rsa
-  > % cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+우리는 의사분산모드에서 실행하므로 각 데몬마다 비밀번호 없이 접근할 수 있도록 공개/개인키 설정을 해야 한다.  
+> % ssh localhost  
+> % ssh-keygen -t rsa -f ~/.ssh/id_rsa  
+> % cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys  
   이 작업이 끝난 후 다시 ssh localhost 명령어를 실행한다. 그러면 암호없이 접근이 가능하다.  
   그 다음 하둡 환경설정 $<HADOOP_HOME>/conf/core-site.xml, mapred-site.xml, hadoop-env.sh, hdfs-site.xml 에 제대로 등록되어 있는지 한번 확인한다.(이 환경설정은 이미 설정되어 공유된 상태이므로 확인만 해보면 된다.)
   그 다음 하둡의 파일시스템인 HDFS를 사용하기위해 네임노드를 포맷 한다.
