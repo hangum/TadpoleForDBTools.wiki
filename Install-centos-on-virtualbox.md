@@ -37,15 +37,15 @@ https://groups.google.com/forum/#!topic/protobuf/Ohx2itKQePA
 
 * Hadoop 환경설정
 우리는 의사분산모드에서 실행하므로 각 데몬마다 비밀번호 없이 접근할 수 있도록 공개/개인키 설정을 해야 한다.
-> % ssh localhost
-> % ssh-keygen -t rsa -f ~/.ssh/id_rsa
-> % cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
-이 작업이 끝난 후 다시 ssh localhost 명령어를 실행한다. 그러면 암호없이 접근이 가능하다.
-그 다음 하둡 환경설정 $<HADOOP_HOME>/conf/core-site.xml, mapred-site.xml, hadoop-env.sh, hdfs-site.xml 에 제대로 등록되어 있는지 한번 확인한다.(이 환경설정은 이미 설정되어 공유된 상태이므로 확인만 해보면 된다.)
-그 다음 하둡의 파일시스템인 HDFS를 사용하기위해 네임노드를 포맷 한다.
-> % hadoop namenode -format
-정상적으로 초기화가 되면 이제 하둡을 구동한다
-> % bin/start-all.sh
-하둡이 정상적으로 실행되었는지 확인하려면 아래 명령어를 실행한다
-> % jps -l
-Namenode, SecondaryNameNode, DataNode, JobTracker, TaskTracker 가 모두 정상적으로 떠야 한다.
+  > % ssh localhost
+  > % ssh-keygen -t rsa -f ~/.ssh/id_rsa
+  > % cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+  이 작업이 끝난 후 다시 ssh localhost 명령어를 실행한다. 그러면 암호없이 접근이 가능하다.  
+  그 다음 하둡 환경설정 $<HADOOP_HOME>/conf/core-site.xml, mapred-site.xml, hadoop-env.sh, hdfs-site.xml 에 제대로 등록되어 있는지 한번 확인한다.(이 환경설정은 이미 설정되어 공유된 상태이므로 확인만 해보면 된다.)
+  그 다음 하둡의 파일시스템인 HDFS를 사용하기위해 네임노드를 포맷 한다.
+  > % hadoop namenode -format
+  정상적으로 초기화가 되면 이제 하둡을 구동한다
+  > % bin/start-all.sh
+  하둡이 정상적으로 실행되었는지 확인하려면 아래 명령어를 실행한다
+  > % jps -l
+  Namenode, SecondaryNameNode, DataNode, JobTracker, TaskTracker 가 모두 정상적으로 떠야 한다.
