@@ -46,6 +46,6 @@ https://groups.google.com/forum/#!topic/protobuf/Ohx2itKQePA
 % hadoop namenode -format  
 정상적으로 초기화가 되면 이제 하둡을 구동한다  
 % bin/start-all.sh
-# 하둡이 정상적으로 실행되었는지 확인하려면 아래 명령어를 실행한다  
+하둡이 정상적으로 실행되었는지 확인하려면 아래 명령어를 실행한다  
 % jps -l  
 Namenode, SecondaryNameNode, DataNode, JobTracker, TaskTracker 가 모두 정상적으로 떠야 한다.  
