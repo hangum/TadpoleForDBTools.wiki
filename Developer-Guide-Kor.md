@@ -10,7 +10,7 @@
  - 올챙이에 관련문의 : TADPOLE(adi.tadpole@gmail.com)
 
 ## 목차
-- [올챙이에 사용 된 외부 라이브러리]
+- [올챙이에 사용 된 외부 라이브러리](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EC%98%AC%EC%B1%99%EC%9D%B4%EC%97%90-%EC%82%AC%EC%9A%A9-%EB%90%9C-%EC%99%B8%EB%B6%80-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC)
 - [개발 환경 소스 내려 받기](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%86%8C%EC%8A%A4-%EB%82%B4%EB%A0%A4-%EB%B0%9B%EA%B8%B0)
 - [Target Platform 설정합니다.](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#target-platform-%EC%84%A4%EC%A0%95%ED%95%A9%EB%8B%88%EB%8B%A4)
 - [실행](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EC%8B%A4%ED%96%89)
