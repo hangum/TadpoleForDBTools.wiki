@@ -10,6 +10,7 @@
  - 올챙이에 관련문의 : TADPOLE(adi.tadpole@gmail.com)
 
 ## 목차
+- [올챙이에 사용 된 외부 라이브러리]
 - [개발 환경 소스 내려 받기](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%86%8C%EC%8A%A4-%EB%82%B4%EB%A0%A4-%EB%B0%9B%EA%B8%B0)
 - [Target Platform 설정합니다.](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#target-platform-%EC%84%A4%EC%A0%95%ED%95%A9%EB%8B%88%EB%8B%A4)
 - [실행](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EC%8B%A4%ED%96%89)
@@ -17,6 +18,25 @@
 - [엔진 디비](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EC%97%94%EC%A7%84-%EB%94%94%EB%B9%84)
 - [엔진에서 사용하는 Database 별 쿼리는 다음과 같습니다.](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EC%97%94%EC%A7%84%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-database-%EB%B3%84-%EC%BF%BC%EB%A6%AC%EB%8A%94-%EB%8B%A4%EC%9D%8C%EA%B3%BC-%EA%B0%99%EC%8A%B5%EB%8B%88%EB%8B%A4)
 - [배포](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EB%B0%B0%ED%8F%AC)
+
+## 올챙이에 사용 된 외부 라이브러리
+1. Eclipse RAP & GEF Port, EMF, OrionHub, FileUpload(http://www.eclipse.org/rap)
+2. Amazon AWS java SDK(http://aws.amazon.com/en/sdkforjava/)
+3. Java Simplified Encryption(http://www.jasypt.org/)
+4. Apache Hadoop, DBCP, iBatis, Commons, HttpComponents-client, log4j, slf4j
+5. Java Excel API(http://jexcelapi.sourceforge.net/)
+6. JSqlParser(https://github.com/JSQLParser/JSqlParser)
+7. SQLFormatter(
+8. Gson(https://code.google.com/p/google-gson/)
+9. Cubrid JDBC Driver
+10. Apache Hive JDBC Driver
+11. MariaDB JDBC Driver
+12. MongoDB JDBC Driver
+13. MSSQL JDBC Driver(jtds)
+14. MySQL JDBC Driver
+15. Oracle JDBC Driver
+16. PostgreSQL JDBC Driver
+17. SQLite JDBC Driver
 
 ## 개발 환경 소스 내려 받기.
 1. 개발 툴은 4.3 Kepler 버전 [Eclipse RCP and RAP Developers](http://eclipse.org/downloads/)를 사용합니다.
