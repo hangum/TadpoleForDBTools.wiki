@@ -16,6 +16,14 @@ DataNode
 2. 하둡이 정상적으로 구동되었다면 이제 tajo 를 시작한다.  
 Note. http://tajo.incubator.apache.org/tajo-0.2.0-doc.html#GettingStarted 참조  
 >$ ${TAJO_HOME}/bin/start-tajo.sh  
+
+>$ jps  
+ResourceManager  
+NameNode  
+DataNode  
+TajoWorker  
+TajoMaster  
+
 >$ ${TAJO_HOME}/bin/tsql  
 
 tajo를 실행할 수 있는 커맨드 창이 제대로 뜬다면 이제 로컬에 있는 파일을 tajo에 테이블로 생성해보자.
