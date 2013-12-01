@@ -1,5 +1,7 @@
 JDK, hadoop, tajo 등 환경설정이 모두 virtual box에서 완료된 후, vdi(virtual disk image) 파일로 공유가 되었다는 가정하에 tajo를 실행하는 메뉴얼이다.
 
+0. CentOS에서 tadpole 계정으로 접속한다. hadoop 구동과 모든 작업은 이 tadpole 계정으로 작업한다.  
+
 1. Apache Tajo 실행 전 hadoop 을 구동한다.  
 >${HADOOP_HOME}/sbin/hadoop-daemon.sh start namenode  
 >${HADOOP_HOME}/sbin/hadoop-daemon.sh start datanode 
