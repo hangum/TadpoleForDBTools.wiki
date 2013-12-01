@@ -27,3 +27,22 @@ $ cat > data.csv
 5|mno|5.6|e  
 <CTRL + D>  
 
+$ $TAJO_HOME/bin/tsql  
+
+tajo> create external table table1 (id int, name text, score float, type text) using csv with ('csvfile.delimiter'='|') location 'file:/home/x/table1';  
+
+tajo> \d  
+table1  
+
+tajo> select * from table1 where id > 2;  
+final state: QUERY_SUCCEEDED, init time: 0.069 sec, response time: 0.397 sec  
+result: file:/tmp/tajo-hadoop/staging/q_1363768615503_0001_000001/RESULT, 3 rows ( 35B)  
+
+id,  name,  score,  type  
+- - - - - - - - - -  - - -  
+3,  ghi,  3.4,  c  
+4,  jkl,  4.5,  d  
+5,  mno,  5.6,  e  
+
+
+여기까지는 간단히 tajo를 실행하는 단계였고, 이제 HDFS 클러스터에서 분산 모드로 실행하는 단계를 시작해보자.  
