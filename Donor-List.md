@@ -1,5 +1,5 @@
-- 기부는 [PayPal](https://www.paypal.com)을 통해 받고 있습니다. 수신자는(HyunJong Cho, hangum@gmail.com) 입니다.
-- 신한은행 110-404-700001 (조현종)
+ - 기부는 [PayPal](https://www.paypal.com)을 통해 받고 있습니다. 수신자는(HyunJong Cho, hangum@gmail.com) 입니다.
+ - 신한은행 110-404-700001 (조현종)
 
 1. Nov 15, 2012 - **CUBRID** (http://www.cubrid.org/) - $150
 2. Jan 9, 2013  - **(주)오픈소스컨설팅** (www.osci.kr) - $100
