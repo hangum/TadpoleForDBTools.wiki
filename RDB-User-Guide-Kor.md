@@ -1,6 +1,6 @@
 # Tadpole DB HUB 사용자 가이드
 
-- 작성일 : 2013.08.17
+- 작성일 : 2013.12.19
 - 작성자 : Cho HyunJong(hangum@gmail.com)
 
 올챙이는 웹 기반 DB 관리 도구이며 웹 브라우저에서 구동되는 올챙이를 통해 다양한 DB로 접속할 수 있고, 정보의 개방성을 조절할 수 있습니다. 올챙이가 지향하는 최종 목표는 DB HUB의 역활을 하는것입니다.
@@ -9,9 +9,11 @@
  - 기부는 Paypal을 통해 받고 있으며 기부방법 및 기부자는 [다음](https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List)을 참조 하십시오. 
  - 올챙이 관련문의 : TADPOLE(adi.tadpole@gmail.com)
 
-현재 Amazon RDS, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, MongoDB를 지원합니다. 
+현재 Amazon RDS, Apache Hive, Apache Tajo, CUBRID, MarisDB, MySQL, MSSQL, Oracle, PostgreSQL, SQLite, MongoDB를 지원합니다. 
 각 Database는 다음버전으로 테스트 되었습니다.
  - Amazon RDS : aws-java-sdk-1.4.7
+ - Apache Hive : 0.12.0 ~
+ - Apache Tajo : 0.2.0 ~
  - CUBRID : 8.4.x ~
  - Oracle : 10g ~
  - MySQL : 5.4.x ~ 
