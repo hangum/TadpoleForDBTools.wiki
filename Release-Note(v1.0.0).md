@@ -4,7 +4,7 @@
 
 ### v1.2.0-Living (2013.12.20)
 0. Now support Apache Tajo(http://tajo.incubator.apache.org/)
-1. Add Note
+1. Add Notes.
 2. Support for Oracle Synonyms.
 3. see more enhancements : https://github.com/hangum/TadpoleForDBTools/issues?milestone=6&page=1&state=closed
 
