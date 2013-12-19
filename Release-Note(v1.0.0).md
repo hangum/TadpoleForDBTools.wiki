@@ -2,6 +2,12 @@
 
 - Download : https://code.google.com/p/tadpole-for-db-tools/downloads/list
 
+### v1.2.0-Living (2013.12.20)
+0. Now support Apache Tajo(http://tajo.incubator.apache.org/)
+1. Add Note
+2. Support for Oracle Synonyms.
+3. see more enhancements : https://github.com/hangum/TadpoleForDBTools/issues?milestone=6&page=1&state=closed
+
 ### v1.1.3-Living (2013.11.19)
 0. Add Session monitoring(MSSQL, Oracle)
 1. Add Resource Manage editor
