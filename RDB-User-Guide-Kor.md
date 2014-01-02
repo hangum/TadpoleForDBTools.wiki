@@ -51,11 +51,19 @@
 - [Executed SQL Management](https://github.com/hangum/TadpoleForDBTools/wiki/_preview#executed-sql-management)
 
 ## 설치
-1. JAVA 1.6.x(Mac은 1.7.x) 이상이 설치 되어 있어야 합니다.
-2. 지원시스템 : 데스크톱(Linux, Mac, Windows), Tomcat 6.x
- - 사용하려는 시스템이 보이지 않는다면 문의(adi.tadpole@gmail.com)하여 주십시오.
-3. [다운로드](https://code.google.com/p/tadpole-for-db-tools/downloads/list) 받아서 적당한 디렉토리에 압축을 풉니다.
-4. [사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오.](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
+### 사전 조건
+1. 올챙이는 기본 적으로 자바가 설치 되어 있어야 합니다.
+ - Windows, Ubuntu는 JRE 1.6.x 이상이 설치 되어 있어야 합니다.
+ - Mac 의 경우 JRE 1.7.x 이상이 설치 되어 있어야 합니다.
+ps) 처음 설치 하는 사용자는 1.7.x를 설치 하도록 합니다. 다운로드는 [다음]http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)에서 합니다.
+2. 자신의 JAVA 버전 확인은 터미널을 열어서 java -version 명령으로 확인 할 수 있습니다.
+![java-version](https://sites.google.com/site/tadpole10image/_/rsrc/1388644951702/new-menual-1-2-x/java-version.png?height=143&width=400)
+
+### 바이너리 다운로드
+1. 올챙이는 데스크톱(Mac, Windows, Ubuntu), 서버(Tomcat WAR)를 위해 바이너리가 준비 되어 있습니다.
+2. [다운로드](https://code.google.com/p/tadpole-for-db-tools/downloads/list) 사용자 컴퓨터에 설치된 JRE의 조건에 맞추어 올챙이 바이너리를 다운 받습니다.
+ - 
+3. [사용하시다가 문제나 궁금하신 부분은 다음을 이용하여 주십시오.](https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open)
 
 ## 시작
 
