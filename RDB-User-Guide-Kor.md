@@ -52,10 +52,10 @@
 
 ## 설치
 ### 사전 조건
-1. 올챙이는 기본 적으로 자바가 설치 되어 있어야 합니다.
- - Windows, Ubuntu는 JRE 1.6.x 이상이 설치 되어 있어야 합니다.
- - Mac 의 경우 JRE 1.7.x 이상이 설치 되어 있어야 합니다.
- - 처음 설치 하는 사용자는 1.7.x를 설치 하도록 합니다. 다운로드는 [다음](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)에서 합니다.
+1. 올챙이는 기본 적으로 JAVA의 JRE가 설치 되어 있어야 합니다. 
+ - Windows, Ubuntu는 JRE v1.6.x 이상이 설치 되어 있어야 합니다.
+ - Mac 의 경우 JRE v1.7.x 이상이 설치 되어 있어야 합니다.
+ - 처음 JRE를 설치 하는 사용자는 v1.7.x를 설치 하도록 합니다. JRE 다운로드는 [다음](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)에서 합니다.
 2. 자신의 JAVA 버전 확인은 터미널을 열어서 java -version 명령으로 확인 할 수 있습니다.
 ![java-version](https://sites.google.com/site/tadpole10image/_/rsrc/1388644951702/new-menual-1-2-x/java-version.png?height=143&width=400)
 
