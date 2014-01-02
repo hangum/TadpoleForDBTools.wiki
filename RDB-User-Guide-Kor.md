@@ -30,8 +30,8 @@
 본 문서는 RDBMS 위주로 설명합니다.
 
 ## 목차
-- [설치](https://github.com/hangum/TadpoleForDBTools/wiki/_preview#%EC%84%A4%EC%B9%98)
-- [시작](https://github.com/hangum/TadpoleForDBTools/wiki/_preview#%EC%8B%9C%EC%9E%91)
+- [설치](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%EC%84%A4%EC%B9%98)
+- [시작](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor#%EC%8B%9C%EC%9E%91)
 - [독립 실행](https://github.com/hangum/TadpoleForDBTools/wiki/_preview#%EB%8F%85%EB%A6%BD-%EC%8B%A4%ED%96%89)
 - [Tomcat 실행](https://github.com/hangum/TadpoleForDBTools/wiki/_preview#tomcat-%EC%8B%A4%ED%96%89)
 - [로그인](https://github.com/hangum/TadpoleForDBTools/wiki/_preview#%EB%A1%9C%EA%B7%B8%EC%9D%B8)
