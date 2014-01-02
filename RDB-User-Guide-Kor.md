@@ -66,12 +66,6 @@
  - Mac 용 바이너리 다운로드 [64비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.0-macosx.cocoa.x86_64.zip&can=2&q=)
  - Ubuntu 용 바이너리 다운로드 [32비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.0-linux.gtk.x86.zip&can=2&q=), [64비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.0-linux.gtk.x86_64.zip&can=2&q=)
 
-### 설치
-1. 데스크톱(Mac, Windows, Ubuntu) 버전
-
-2. 서버(Tomcat WAR) 버전
-
-
 ## 시작
 
 ### 독립 실행
