@@ -62,9 +62,9 @@
 ### 바이너리 다운로드
 1. 올챙이는 데스크톱(Mac, Windows, Ubuntu), 서버(Tomcat WAR)를 위해 바이너리가 준비 되어 있습니다.
 2. 다운로드는 사용자 컴퓨터에 설치된 JRE의 조건에 맞추어 다운 받아야 합니다.  즉, 자신의 JRE를 32비트를 설치 하였다면, 32비트를 64비트를 설치 하셨다면 64비트를 설치 하셔야 합니다.  확인은  설치-사전 조건의 2번을 참조 하십시오.
- - Windows 용 바이너리 다운로드 [32비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.0-win32.win32.x86.zip&can=2&q=), [64비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.0-win32.win32.x86_64.zip&can=2&q=)
- - Mac 용 바이너리 다운로드 [64비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.0-macosx.cocoa.x86_64.zip&can=2&q=)
- - Ubuntu 용 바이너리 다운로드 [32비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.0-linux.gtk.x86.zip&can=2&q=), [64비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.0-linux.gtk.x86_64.zip&can=2&q=)
+ - Windows 용 바이너리 다운로드 [32비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.1-win32.win32.x86.zip&can=2&q=), [64비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.1-win32.win32.x86_64.zip&can=2&q=)
+ - Mac 용 바이너리 다운로드 [64비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.1-macosx.cocoa.x86_64.zip&can=2&q=)
+ - Ubuntu 용 바이너리 다운로드 [32비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.1-linux.gtk.x86.zip&can=2&q=), [64비트](https://code.google.com/p/tadpole-for-db-tools/downloads/detail?name=TadpoleDBHub-v1.2.1-linux.gtk.x86_64.zip&can=2&q=)
 
 ## 시작
 
