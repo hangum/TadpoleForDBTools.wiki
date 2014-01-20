@@ -58,6 +58,11 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 ![target platform](https://lh6.googleusercontent.com/-0395RG3chOE/UDuEh3J7WrI/AAAAAAAAGYw/5mRPm8WkNH0/w324-h161-n-k/targetplatform.png)
 
 ## 실행
+### 간단한 방법
+0. com.hangum.tadpole.application.start 프로젝트의 TadpoleDBHub_executer_configuration.launch 를 클릭 하세요.
+마우스 오른쪽 버튼을 누르고 Run As -> TadpoleDBHub_executer_configuration 를 클릭하시면 올챙이가 시작하겠습니다. 
+
+### 복잡한 방법
 1. com.hangum.tadpole.application 프로젝트의 plugin.xml 파일을 더블클릭하여 합니다.  Launch a RAP Application 버튼을 클릭하여 시작합니다.  처음실행시 대부분 실패하게 됩니다. 
 2. 이클립스 안에서의 실행 환경을 설정해야합니다. 메뉴 -> Run -> Debug Configuration 을 선택합니다. 
 3. 다이얼로그 화면이 오픈되는데, RAP Application이름으로 실행될 것입니다. Main 텝에서 Servlet path 에는 /tadpole를 입력합니다.
