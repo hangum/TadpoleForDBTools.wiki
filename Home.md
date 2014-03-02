@@ -79,7 +79,7 @@ Demo Site
  
 Download
 -
-* http://code.google.com/p/tadpole-for-db-tools/downloads/list
+* https://tadpoledbhub.atlassian.net/wiki/display/TADPOLE/Download
  
 License
 -
