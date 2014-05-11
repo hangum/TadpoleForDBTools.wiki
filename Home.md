@@ -75,11 +75,11 @@ Document
 
 Demo Site
 -
-* Amazon EC2 micro(very slow) http://goo.gl/BhwQe
+* http://tadpole-db-hub.herokuapp.com/tadpole
  
 Download
 -
-* https://sourceforge.net/projects/tadpoledbhub/files/v1.3.3
+* https://sourceforge.net/projects/tadpoledbhub/files/v1.3.4
  
 License
 -
