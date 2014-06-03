@@ -79,7 +79,7 @@ Demo Site
  
 Download
 -
-* https://sourceforge.net/projects/tadpoledbhub/files/v1.3.4
+* https://sourceforge.net/projects/tadpoledbhub/files/v1.3.5
  
 License
 -
