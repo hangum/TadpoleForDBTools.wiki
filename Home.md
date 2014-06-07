@@ -63,6 +63,7 @@ Document
 * Developer Guide 
  - https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng
  - https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-kor
+ - https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-ID
 * RDB User Guide
  - https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Kor
  - https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng
