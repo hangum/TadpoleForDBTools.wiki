@@ -78,10 +78,6 @@ Service Site
 -
 * http://tadpoledb.com
 
-Service Site
--
-* http://tadpoledb.com
-
 Download
 -
 * https://sourceforge.net/projects/tadpoledbhub/files/v1.3.5
