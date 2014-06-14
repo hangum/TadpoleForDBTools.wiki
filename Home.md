@@ -74,9 +74,9 @@ Document
 * RDB Tutorial 
  - http://www.cubrid.org/wiki_apps/entry/tadpole-sql-client-tutorial
 
-Demo Site
+Service Site
 -
-* http://tadpole-db-hub.herokuapp.com/tadpole
+* http://tadpoledb.com
 
 Service Site
 -
