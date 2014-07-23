@@ -1,7 +1,7 @@
 ## Agenda
 - [Descargar codigo](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#download-source)
 - [Configuración de la plataforma de destino](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#setup-the-target-platform)
-- [Install](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#install)
+- [Instalar](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#install)
 - [Plugin](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#plugin)
 - [Start UI](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#start-ui)
 - [Engine DB](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#engine-db)
