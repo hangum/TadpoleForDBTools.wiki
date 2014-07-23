@@ -19,10 +19,10 @@ _EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse Plugins We are using._
 ##  Configuración de la plataforma de destino
 1. Añadir $GIT_HOME en las variables del Eclipse.
 Configurar la variable $GIT_HOME, y las del git-tadpole, en Window -> Preference -> Run/Debug -> String Substitution.
-In my case, I setting up **C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win32\eclipse\workspace-tadpole\TadpoleForDBTools**.
+En mi caso, lo he configurado en **C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win32\eclipse\workspace-tadpole\TadpoleForDBTools**.
 
-2. The Tadpole target file is ${workspace}/targetProject/tadpole-rap-1.5.0-emf-standalone.target. 
-Double click the file. Click Set as Target Platform at upper right-side.
+2. El archivo de destino de Tadpole es ${workspace}/targetProject/tadpole-rap-1.5.0-emf-standalone.target. 
+Haz doble click en el archivo. Haz click en "Set as Target Platform" en la esquina superior-derecha.
 3. Set up the API Baselines. And click Window -> Preference -> Plug-in Development -> API Baselines.
 Click the Add Baseline.. and after, enter a suitable name and click the Reset and finally click the Finish. 
 4. Click Project -> Clean.. and after compiling it all.
