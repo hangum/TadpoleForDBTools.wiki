@@ -36,20 +36,19 @@ _Hasta que no has configurado la plataforma de destino, es cierto que no hay err
 3. Abre la ventana de diálogo, que se ejecutará bajo el nombre de 'RAP Application'. Introducir el nombre de db en inMain tab -> Servlet path. Introduce 'tadpole' en 'Servlet parameter'.
 4. Haz click en 'Deselect All' en el tab 'Bundle'. Haz click en el checkbox de com.hangum.tadpole.application.start, org.eclipse.equinox.http.jetty, org.eclipse.equinox.console, org.apache.felix.gogo.shell. Y después haz click en el botón 'Add Required Bundle'.
 5. Abre el navegador, y verás la página '404 not found'. Es correcto. Usa el botón de actualizar la página y el error desaparece.
+6. Si fuera conveniente para tí, puedes añadir '-test -debuglog' en Debug Configuration -> RAP Application -> Argument tab -> behind Program Argument option.
 
-6. If it is convenient for you, you can add '-test -debuglog' in Debug Configuration -> RAP Application -> Argument tab -> behind Program Argument option.
-
-Look at the video. http://www.youtube.com/watch?v=qTL24cQ6ISc
+Mirar el video. http://www.youtube.com/watch?v=qTL24cQ6ISc
 
 ## Plugin
-* com.hangum.tadpole.application.start : Start and end points of a project
-* com.hangum.tadpole.rdb.core : Database List and Table, Column List Monitor and RDB main editor window
-* com.hangum.tadpole.application : Perspective setting and Login view
-* com.hangum.tadpole.commons.libs : Common library definitions
-* com.hangum.tadpole.commons.sql : Common code definitions about sql(common engine and work) 
-* com.hangum.tadpole.commons.sql.test : Test plug-in about com.hangum.db.commons.sql
-* com.hangum.tadpole.rap.commons : Common code util 
-* com.hangum.tadpole.sql.parser2 : Parser for sql formatter
+* com.hangum.tadpole.application.start : Puntos de inicio y final de un proyecto
+* com.hangum.tadpole.rdb.core : Lista de base de datos y Tabla, Monitor de la lista de columnas y Ventana del editor principal de RDB
+* com.hangum.tadpole.application : Vista de la configuración de 'Perspective' y 'Login'
+* com.hangum.tadpole.commons.libs : Definiciones del 'Common library'
+* com.hangum.tadpole.commons.sql : Definiciones de 'Common code' acerca de sql('common engine and work') 
+* com.hangum.tadpole.commons.sql.test : Test plug-in a cerca de com.hangum.db.commons.sql
+* com.hangum.tadpole.rap.commons : Utilidades del 'Common code' 
+* com.hangum.tadpole.sql.parser2 : Analizador('parser') para 'sql formatter'
 * com.hangum.tadpole.build.war : Plugin for WAR deployment
 * com.hangum.tadpole.erd.core  : ERD
 * com.hangum.tadpole.feature   : Tadpole feature
