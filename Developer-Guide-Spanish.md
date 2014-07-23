@@ -1,5 +1,5 @@
 ## Agenda
-- [Download source](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#download-source)
+- [Descargar codigo](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#download-source)
 - [Setup the Target Platform](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#setup-the-target-platform)
 - [Install](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#install)
 - [Plugin](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#plugin)
