@@ -10,8 +10,8 @@
 
 ##  Descargar código
 1. Puedes usar el "Eclipse RCP and RAP Developers" (http://eclipse.org/downloads/) 4.2 JUNO
-2. El codigo está en https://github.com/hangum/TadpoleForDBTools/ of github.
-3. Modify the Eclipse workspace encoding type to UTF-8.(Window -> Preference -> General -> Workspace -> UTF-8)
+2. El codigo está en https://github.com/hangum/TadpoleForDBTools/ de github.
+3. Cambiar el formato de codificación del Eclipse a UTF-8.(Window -> Preference -> General -> Workspace -> UTF-8)
 3. Download the source.
 
 _EGit, Log4E, WindowBuilder, Jeeeyul's Themes, Subclipse Plugins We are using._
