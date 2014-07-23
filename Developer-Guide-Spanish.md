@@ -23,12 +23,12 @@ En mi caso, lo he configurado en **C:\dev\eclipse-SDK-4.2RC1-Xtext-2.3.0RC1-win3
 
 2. El archivo de destino de Tadpole es ${workspace}/targetProject/tadpole-rap-1.5.0-emf-standalone.target. 
 Haz doble click en el archivo. Haz click en "Set as Target Platform" en la esquina superior-derecha.
-3. Set up the API Baselines. And click Window -> Preference -> Plug-in Development -> API Baselines.
-Click the Add Baseline.. and after, enter a suitable name and click the Reset and finally click the Finish. 
-4. Click Project -> Clean.. and after compiling it all.
-_Until you have done Setup the Target Platform, it is right that there is no error in the tadpole project._
+3. Configurar "API Baselines". Haz click en Window -> Preference -> Plug-in Development -> API Baselines.
+Click en "Add Baseline". Introducir un nombre apropiado, y haz click en "Reset" y a continuación click en "Finish".
+4. Haz click en Project -> Clean.. y después de que se compile todo..
+_Hasta que no has configurado la plataforma de destino, es cierto que no hay errores en el proyecto de tadpole._
 
-![target platform](https://lh6.googleusercontent.com/-0395RG3chOE/UDuEh3J7WrI/AAAAAAAAGYw/5mRPm8WkNH0/w324-h161-n-k/targetplatform.png)
+![plataforma de destino](https://lh6.googleusercontent.com/-0395RG3chOE/UDuEh3J7WrI/AAAAAAAAGYw/5mRPm8WkNH0/w324-h161-n-k/targetplatform.png)
 
 ## Install
 1. Double click plugin.xml in com.hangum.tadpole.application project. And click 'Launch a RAP Application' button then start. Don't freak out. Almost guys failed at first. 
