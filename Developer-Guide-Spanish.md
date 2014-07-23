@@ -30,12 +30,13 @@ _Hasta que no has configurado la plataforma de destino, es cierto que no hay err
 
 ![plataforma de destino](https://lh6.googleusercontent.com/-0395RG3chOE/UDuEh3J7WrI/AAAAAAAAGYw/5mRPm8WkNH0/w324-h161-n-k/targetplatform.png)
 
-## Install
-1. Double click plugin.xml in com.hangum.tadpole.application project. And click 'Launch a RAP Application' button then start. Don't freak out. Almost guys failed at first. 
-2. You should setup configuration in eclipse. Select Menu -> Run -> Debug Configuration. 
-3. Then open the dialog window, it will run by 'RAP Application' name. And then input db name inMain tab -> Servlet path. Input 'tadpole' in 'Servlet parameter'.
-4. Click Deselect All in Bundle tab. And  click on a checkbox with com.hangum.tadpole.application.start, org.eclipse.equinox.http.jetty, org.eclipse.equinox.console, org.apache.felix.gogo.shell. And after click 'Add Required Bundle' button.
-5. Open the browser, and you will look at '404 not found' page. That's OK. You can use the refresh button in the page. Then you can check not error page.
+## Instalar
+1. Haz doble click en plugin.xml, que se encuentra en el proyecto com.hangum.tadpole.application. Y a continuación haz click en el botón 'Launch a RAP Application'. No alterar el orden. Muchos fallan en el primero.
+2. Tienes que configurar la instalación en Eclipse. Selecciona Menu -> Run -> Debug Configuration. 
+3. Abre la ventana de diálogo, que se ejecutará bajo el nombre de 'RAP Application'. Introducir el nombre de db en inMain tab -> Servlet path. Introduce 'tadpole' en 'Servlet parameter'.
+4. Haz click en 'Deselect All' en el tab 'Bundle'. Haz click en el checkbox de com.hangum.tadpole.application.start, org.eclipse.equinox.http.jetty, org.eclipse.equinox.console, org.apache.felix.gogo.shell. Y después haz click en el botón 'Add Required Bundle'.
+5. Abre el navegador, y verás la página '404 not found'. Es correcto. Usa el botón de actualizar la página y el error desaparece.
+
 6. If it is convenient for you, you can add '-test -debuglog' in Debug Configuration -> RAP Application -> Argument tab -> behind Program Argument option.
 
 Look at the video. http://www.youtube.com/watch?v=qTL24cQ6ISc
