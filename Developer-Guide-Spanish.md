@@ -8,9 +8,9 @@
 - [https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#the-sql-for-each-database-in-engines-is-below](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#the-sql-for-each-database-in-engines-is-below)
 - [Implementar](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng#deploy)
 
-##  Download source
+##  Descargar código
 1. Puedes usar el "Eclipse RCP and RAP Developers" (http://eclipse.org/downloads/) 4.2 JUNO
-2. There is the source https://github.com/hangum/TadpoleForDBTools/ of github.
+2. El codigo está en https://github.com/hangum/TadpoleForDBTools/ of github.
 3. Modify the Eclipse workspace encoding type to UTF-8.(Window -> Preference -> General -> Workspace -> UTF-8)
 3. Download the source.
 
