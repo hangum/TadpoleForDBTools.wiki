@@ -49,11 +49,11 @@ Mirar el video. http://www.youtube.com/watch?v=qTL24cQ6ISc
 * com.hangum.tadpole.commons.sql.test : Test plug-in a cerca de com.hangum.db.commons.sql
 * com.hangum.tadpole.rap.commons : Utilidades del 'Common code' 
 * com.hangum.tadpole.sql.parser2 : Analizador('parser') para 'sql formatter'
-* com.hangum.tadpole.build.war : Plugin for WAR deployment
+* com.hangum.tadpole.build.war : ***Plugin for WAR deployment***
 * com.hangum.tadpole.erd.core  : ERD
-* com.hangum.tadpole.feature   : Tadpole feature
-* com.hangum.tadpole.feature.site : include code feature buckminster
-* com.hangum.tadpole.manager.core : User management code
+* com.hangum.tadpole.feature   : Características del Tadpole
+* com.hangum.tadpole.feature.site : ***include code feature buckminster***
+* com.hangum.tadpole.manager.core : Código gestionado por el usuario
 * com.hangum.tadpole.model : Tadpole model definitions(only use ERD project)
 * com.hangum.tadpole.mongodb.core : main core about MongoDB(DB and Collection list is used to rap.core)
 * com.hangum.tadpole.mongodb.core.ext : MongoDB extends(monitoring, process list and so on)
