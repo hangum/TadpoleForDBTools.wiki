@@ -2,6 +2,7 @@
 - [English](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng)
 - [Korean](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-kor)
 - [Indonesia](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-ID)
+- [Spanish](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Spanish)
 
 ### RDB User Guide
 - [English](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng)
