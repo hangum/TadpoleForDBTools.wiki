@@ -66,13 +66,11 @@ Mirar el video. http://www.youtube.com/watch?v=qTL24cQ6ISc
 ![dependience](https://lh5.googleusercontent.com/-RmjVRSIXH3c/UDuxzyjOxXI/AAAAAAAAGaA/y6UikTrj488/w986-h291-n-k/Plug-in%2Bdependience2.png)
 
 ## Start UI
-1. com.hangum.db.browser.rap.Application#createUI() : Setup a session.
-2. com.hangum.db.browser.rap.ApplicationWorkbenchAdvisor : Open the Tadpole homepage.
-3. com.hangum.db.browser.rap.ApplicationWorkbenchWindowAdvisor : If there is no table in database and the initial UI definition, you need to create database table and a new user account. And after, open the login dialog.
-4. If the step 3 is OK, open the Database View and Object Explorer view defined by com.hangum.db.browser.rap.Perspective 
-5. When the Database view(com.hangum.db.browser.rap.core.viewers.connections.ManagerViewer) is open,
-from #init(), it allows the user to register database list that initially allocated. And the, it will end its begging task.
- 
+1. com.hangum.db.browser.rap.Application#createUI() : Configurar una sesión.
+2. com.hangum.db.browser.rap.ApplicationWorkbenchAdvisor : Abrir la página principal del Tadpole.
+3. com.hangum.db.browser.rap.ApplicationWorkbenchWindowAdvisor : Si no hay una tabla en la base de datos ni la definición inicial del UI, debes de crear la tabla en la base de datos y una nueva cuenta de usuario. Y después, abrir el diálogo de 'login'.
+4. Si el paso 3 es correcto, abre la 'Database View' y 'Object Explorer' definido por com.hangum.db.browser.rap.Perspective 
+5. Cuando la 'Database View'(com.hangum.db.browser.rap.core.viewers.connections.ManagerViewer) está abierto, desde #init(), permite al usuario registrar la lista de base de datos que inicialmente registró. Entonces termina la tarea.
 
 _When you are start it, see under the argument explanation. https://github.com/hangum/TadpoleForDBTools/blob/master/targetProject/docs/engine%20argument%20options.txt_
 
