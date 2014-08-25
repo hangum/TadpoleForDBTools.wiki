@@ -8,7 +8,7 @@ It enables you to handle typical DB over the World Wide Web
 
 1.RDB Feature
 -
-* Intuitive web interface (Safari, Chrome, IE 9, Firefox, Opera)
+* Intuitive web interface (Safari, Chrome, IE 10, Firefox, Opera)
 * User Management (Admin, Manager, User)
 * Support Apache Hive, Amazon RDS, CUBRID, Apache Hive, MySQL, MariaDB, Oracle, SQLite, MSSQL, PostgreSQL Database
 * Select, Insert, Update, Delete
@@ -80,7 +80,7 @@ Service Site
 
 Download
 -
-* https://sourceforge.net/projects/tadpoledbhub/files/v1.3.8/
+* https://sourceforge.net/projects/tadpoledbhub/files/v1.3.9/
  
 License
 -
