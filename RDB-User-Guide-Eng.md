@@ -54,7 +54,7 @@ This is explain for RDBMS.
 - [Executed SQL Management](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#executed-sql-management)
 
 ## Install
-1. JAVA 1.6.x(Mac 1.7.x) 
+1. JAVA 1.7.x 
 2. Linux, Mac, Windows, Tomcat 6.x (If you want to user the other O.S, connect me : **adi.tadpole@gmail.com**)
 3. Download - https://code.google.com/p/tadpole-for-db-tools/downloads/list
 4. Reference more : https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open
