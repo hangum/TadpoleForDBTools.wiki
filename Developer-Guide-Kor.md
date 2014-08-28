@@ -20,10 +20,10 @@
 - [배포](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Kor#%EB%B0%B0%ED%8F%AC)
 
 ## 올챙이에 사용 된 외부 라이브러리
-1. Eclipse RAP & GEF Port, EMF, OrionHub, FileUpload etc
+1. Eclipse RAP & GEF Port, EMF, FileUpload etc
 2. Amazon AWS java SDK(http://aws.amazon.com/en/sdkforjava/)
 3. Java Simplified Encryption(http://www.jasypt.org/)
-4. Apache Hadoop, DBCP, iBatis, Commons, HttpComponents-client, log4j, slf4j.. etc
+4. Apache Hadoop, DBCP, iBatis, Commons, Mail, HttpComponents-client, log4j, slf4j.. etc
 5. Java Excel API(http://jexcelapi.sourceforge.net/)
 6. JSqlParser(https://github.com/JSQLParser/JSqlParser)
 7. SQLFormatter(?)
@@ -37,6 +37,9 @@
 15. Oracle JDBC Driver
 16. PostgreSQL JDBC Driver
 17. SQLite JDBC Driver
+18. ACE Editor (http://ace.c9.io/#nav=about)
+19. Google Auth(https://github.com/wstrange/GoogleAuth)
+20. Quartz Schedule(http://quartz-scheduler.org/)
 
 ## 개발 환경 소스 내려 받기.
 1. 개발 툴은 4.3 Kepler 버전 [Eclipse RCP and RAP Developers](http://eclipse.org/downloads/)를 사용합니다.
