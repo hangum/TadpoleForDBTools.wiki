@@ -29,6 +29,7 @@
 7. SQLFormatter(?)
 8. Gson(https://code.google.com/p/google-gson/)
 9. Cubrid JDBC Driver
+10. Apache TAJO JDBC Driver
 10. Apache Hive JDBC Driver
 11. MariaDB JDBC Driver
 12. MongoDB JDBC Driver
@@ -40,6 +41,7 @@
 18. ACE Editor (http://ace.c9.io/#nav=about)
 19. Google Auth(https://github.com/wstrange/GoogleAuth)
 20. Quartz Schedule(http://quartz-scheduler.org/)
+32. opencsv(http://opencsv.sourceforge.net/)
 
 ## 개발 환경 소스 내려 받기.
 1. 개발 툴은 4.3 Kepler 버전 [Eclipse RCP and RAP Developers](http://eclipse.org/downloads/)를 사용합니다.
