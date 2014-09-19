@@ -49,7 +49,7 @@
 3. 이클립스 워크스페이스 encoding 타입을 UTF-8로 수정하세요.(Window -> Preference -> General -> Workspace -> UTF-8)
 4. Master Branch 소스를 로컬에 내려 받으세요.
 
-_현재 사용하는 플러그인 EGit, [Log4E](http://log4e.jayefem.de/), WindowBuilder, Subclipse, [ResourceBundle Editor 0.8.0](http://eclipse-rbe.sourceforge.net/) 등입니다._
+_현재 사용하는 플러그인 EGit, [Log4E](http://log4e.jayefem.de/), [WindowBuilder](http://download.eclipse.org/windowbuilder/WB/integration/4.4/), Subclipse, [ResourceBundle Editor 0.8.0](http://eclipse-rbe.sourceforge.net/) 등입니다._
 
 ##  Target Platform 설정합니다.  
 1. Git 홈을 이클립스 변수로 등록합니다. Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 저는 C:\dev\eclipse-SDK-4.3\eclipse\workspace-tadpole\TadpoleDBHub 로 설정 되어 있습니다.
