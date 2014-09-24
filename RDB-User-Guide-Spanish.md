@@ -6,7 +6,7 @@ Bienvenidos al Tadpole!
  - Página de inicio : https://github.com/hangum/TadpoleForDBTools/wiki
  - Licencia : Lesser General Public License(LGPL) 
  - Donaciones con paypal
-   es fácil donar a Tadpole con PayPal.
+es fácil donar a Tadpole con PayPal.
    Ver detalles - https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List
  - Contacto : TADPOLE(adi.tadpole@gmail.com)
 
