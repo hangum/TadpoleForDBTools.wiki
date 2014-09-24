@@ -54,14 +54,15 @@ Mirar el video. http://www.youtube.com/watch?v=qTL24cQ6ISc
 * com.hangum.tadpole.feature   : Características del Tadpole
 * com.hangum.tadpole.feature.site : ***include code feature buckminster***
 * com.hangum.tadpole.manager.core : Código gestionado por el usuario
-* com.hangum.tadpole.model : Tadpole model definitions(only use ERD project)
-* com.hangum.tadpole.mongodb.core : main core about MongoDB(DB and Collection list is used to rap.core)
-* com.hangum.tadpole.mongodb.core.ext : MongoDB extends(monitoring, process list and so on)
-* com.hangum.tadpole.mongodb.core.test : MongoDB test code
-* com.hangum.tadpole.preference : Preference code
-* com.hangum.tadpole.rdb.core.ext : RDB extends code
-* com.hangum.tadpole.secret.util : code for Tadpole extends
+* com.hangum.tadpole.model : Definiciones del modelo Tadpole(sólo usar el proyecto ERD)
+* com.hangum.tadpole.mongodb.core : núcleo principal a cerca de MongoDB(DB y 'Collection list' se utilizan para 'rep.core')
+* com.hangum.tadpole.mongodb.core.ext : MongoDB extensiones(monitorización, lista de procesos y así sucesivamente)
+* com.hangum.tadpole.mongodb.core.test : Código de test de MongoDB
+* com.hangum.tadpole.preference : Código de preferencia
+* com.hangum.tadpole.rdb.core.ext : Código de extensiones de RDB
+* com.hangum.tadpole.secret.util : Código para las extensiones de Tadpole
 * targetProject : Code and document about target platform
+* targetProject : Código y documentos a cerca de la plataforma de destino
 
 ![dependience](https://lh5.googleusercontent.com/-RmjVRSIXH3c/UDuxzyjOxXI/AAAAAAAAGaA/y6UikTrj488/w986-h291-n-k/Plug-in%2Bdependience2.png)
 
