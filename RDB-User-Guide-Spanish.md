@@ -1,14 +1,13 @@
-# Tadpole DB Hub User Guide
-Welcome to Tadpole! 
-This is a web-based DB Query tool. You can connect to variety of database in web browser and can control function for each users(user or admin or dba and so on).
-**The goal is a DB HUB for all DB.**
-
- - Homepage : https://github.com/hangum/TadpoleForDBTools/wiki
- - License : Lesser General Public License(LGPL) 
- - Donate with paypal 
-   it’s easy to give with PayPal for Tadpole. 
-   Detail see - https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List
- - Contact : TADPOLE(adi.tadpole@gmail.com)
+# Guia del usuario del Tadpole DB Hub
+Bienvenidos al Tadpole! 
+Ésta es una herramienta del Query del DB basado en 'web'. Puedes conectarte a una variedad de base de datos en el navegador de la 'web', y hay funciones de control según el usuario('user' o 'admin' o 'dba' y otros).
+**El objetivo es un DB HUB para todos lod DBs.**
+ - Página de inicio : https://github.com/hangum/TadpoleForDBTools/wiki
+ - Licencia : Lesser General Public License(LGPL) 
+ - Donaciones con paypal 
+   es fácil donar a Tadpole con PayPal.
+   Ver detalles - https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List
+ - Contacto : TADPOLE(adi.tadpole@gmail.com)
 
 Now we are supporting - Amazon RDS, CUBRID, MarisDB, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB. 
 Tadpole lets you creatively focus on your project by simply the amount of work needed for a given task.
