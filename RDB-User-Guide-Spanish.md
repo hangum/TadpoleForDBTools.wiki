@@ -5,7 +5,8 @@ Bienvenidos al Tadpole!
 **El objetivo es un DB HUB para todos lod DBs.**
  - Página de inicio : https://github.com/hangum/TadpoleForDBTools/wiki
  - Licencia : Lesser General Public License(LGPL) 
- - Donaciones con paypal 
+ - Donaciones con paypal
+ 
    es fácil donar a Tadpole con PayPal.
    Ver detalles - https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List
  - Contacto : TADPOLE(adi.tadpole@gmail.com)
