@@ -12,6 +12,8 @@ Bienvenidos al Tadpole!
 
 Now we are supporting - Amazon RDS, CUBRID, MarisDB, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB. 
 Tadpole lets you creatively focus on your project by simply the amount of work needed for a given task.
+Ahora estamos apoyando - Amazon RDS, CUBRID, MarisDB, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB. 
+
 
 **List of tested** 
  - Amazon RDS : aws-java-sdk-1.4.7
