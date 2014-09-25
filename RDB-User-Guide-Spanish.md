@@ -11,7 +11,7 @@ Bienvenidos al Tadpole!
  - Contacto : TADPOLE(adi.tadpole@gmail.com)
 
 Ahora estamos apoyando - Amazon RDS, CUBRID, MarisDB, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB. 
-Para cualquier trabajo determinado, Tadpole te mermite centar en tu proyecto de manera creativa.
+Para cualquier trabajo determinado, Tadpole te permite centar en tu proyecto de manera creativa.
 
 **Lista de DBs probados** 
  - Amazon RDS : aws-java-sdk-1.4.7
