@@ -2,7 +2,7 @@
 Bienvenidos al Tadpole! 
 
 Ésta es una herramienta del Query del DB basado en la 'web'. Puedes conectarte a una variedad de base de datos en el navegador de la 'web', y hay funciones de control según el usuario('user' o 'admin' o 'dba' y otros).
-**El objetivo es un DB HUB para todos lod DBs.**
+**El objetivo es un DB HUB para todos los DBs.**
  - Página de inicio : https://github.com/hangum/TadpoleForDBTools/wiki
  - Licencia : Lesser General Public License(LGPL) 
  - Donaciones con paypal
