@@ -10,12 +10,10 @@ Bienvenidos al Tadpole!
    Ver detalles - https://github.com/hangum/TadpoleForDBTools/wiki/Donor-List
  - Contacto : TADPOLE(adi.tadpole@gmail.com)
 
-Now we are supporting - Amazon RDS, CUBRID, MarisDB, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB. 
-Tadpole lets you creatively focus on your project by simply the amount of work needed for a given task.
 Ahora estamos apoyando - Amazon RDS, CUBRID, MarisDB, Oracle, MySQL, MSSQL, PostgreSQL, SQLite, MongoDB. 
+Para cualquier trabajo determinado, Tadpole te mermite centar en tu proyecto de manera creativa.
 
-
-**List of tested** 
+**Lista de DBs probados** 
  - Amazon RDS : aws-java-sdk-1.4.7
  - CUBRID : 8.4.x ~
  - Oracle : 10g ~
@@ -26,12 +24,11 @@ Ahora estamos apoyando - Amazon RDS, CUBRID, MarisDB, Oracle, MySQL, MSSQL, Post
  - SQLite : 3.7.2 ~
  - MongoDB : 2.0.5 ~
 
-## Documentation
+## Documentación
 - [MongoDB User guide](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor)
 - [Development guide](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng)
 
-This is explain for RDBMS.
-
+Explicación para RDBMS.
 ## Agenda
 - [Install](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#install)
 - [Getting started](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#standalone-installation)
@@ -52,28 +49,27 @@ This is explain for RDBMS.
 - [User Management](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#user-management)
 - [Executed SQL Management](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#executed-sql-management)
 
-## Install
+## Instalar
 1. JAVA 1.6.x(Mac 1.7.x) 
 2. Linux, Mac, Windows, Tomcat 6.x (If you want to user the other O.S, connect me : **adi.tadpole@gmail.com**)
-3. Download - https://code.google.com/p/tadpole-for-db-tools/downloads/list
-4. Reference more : https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open
+3. Descargar - https://code.google.com/p/tadpole-for-db-tools/downloads/list
+4. Más referencias : https://github.com/hangum/TadpoleForDBTools/issues?direction=desc&sort=created&state=open
 
 
-### Standalone installation
-1. Execute TadpoleDBHub-1.x.x\tadpole-standalone.exe
-2. After install, automatically run a web-browser(OR you can install the TadpoleForDBToolsStartup by double click).
-It will happen to you when you first start that you can't find the page to the web-browser cause engine is starting. Don't freak out. Let's click F5(Refresh).
-3. Open the web-browser and start 'http://127.0.0.1:10081/tadpole'
-ps) Tadpole DB is TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system.db. Please install new version and backup.
+### Instalación Standalone 
+1. Ejecutar TadpoleDBHub-1.x.x\tadpole-standalone.exe
+2. Después de instalar, se ejecutará automáticamente un navegador de 'web'(O también puedes instalar el TadpoleForDBToolsStartup haciendo doble click).
+La primera vez que inicies, puede suceder que no encuentres la página en el navegador. Esto es producido porque el motor se está iniciando. No te preocupes, pulsa F5 para refrescar.
+3. Abre el navegador e inicía 'http://127.0.0.1:10081/tadpole'
+pd: El DB de Tadpole es TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-system.db. Por favor, instala la nueva versión y haz copia de seguridad(backup).
 
-### Install Tomcat
-1. Did you have installed Tadpole before? OK. Please backup a apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db file.
-And delete apache-tomcat-6.x.x/work directory.
-2. Change war name to tadpole.war from TadpoleDBHub1.x.x-tadpole.war.
-3. The WAR file should be in the webapp directory path. And Tomcat should be installed and running. 
-4. If the context root is tadpole, start http://127.0.0.1:8080/tadpole/tadpole in the web-browser.
+### Instalar Tomcat
+1. Has instalado Tadpole antes? Ok. Por favor, haz 'backup' un archivo de apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db y borra el directorio apache-tomcat-6.x.x/work.
+2. Cambia el nombre de 'war' a tadpole.war desde TadpoleDBHub1.x.x-tadpole.war.
+3. El archivo 'WAR' debe estar en la ruta del directorio de 'webapp'. Y el 'Tomcat' tiene que estar instalado y en ejecución.
+4. Si la raíz del contexto es Tadpole, ejecuta http://127.0.0.1:8080/tadpole/tadpole en el navegador.
 5. If you upgrade to datas of old data, copy to tadpole-system.db from a backup file(number1. apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db) in same directory.
-
+5. 
 ## Login
 ![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png?height=152&width=400)
 
