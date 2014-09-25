@@ -25,29 +25,29 @@ Para cualquier trabajo determinado, Tadpole te permite centar en tu proyecto de 
  - MongoDB : 2.0.5 ~
 
 ## Documentación
-- [MongoDB User guide](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor)
-- [Development guide](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng)
+- [Guia del usuario de MongoDB](https://github.com/hangum/TadpoleForDBTools/wiki/MongoDB-User-Guide-Kor)
+- [Guia del desarrollo](https://github.com/hangum/TadpoleForDBTools/wiki/Developer-Guide-Eng)
 
 Explicación para RDBMS.
 ## Agenda
-- [Install](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#install)
-- [Getting started](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#standalone-installation)
+- [Instalar](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#install)
+- [Empezando](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#standalone-installation)
 - [Standalone](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#standalone-installation)
 - [Tomcat](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#install-tomcat)
 - [Login](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#login)
-- [The whole view of Tadpole](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#the-whole-view-of-tadpole)
-- [Toolbar](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#toolbar)
-- [Database List](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#database-list)
-- [Object Explorer](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#object-explorer)
-- [SQL Editor](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#sql-editor)
+- [Visión del conjunto del Tadpole](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#the-whole-view-of-tadpole)
+- [Barra de herramientas](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#toolbar)
+- [Lista de la base de datos](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#database-list)
+- [Explorador de Objecto](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#object-explorer)
+- [Editor de SQL](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#sql-editor)
 - [ERD](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#erd)
-- [Environment](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#configuration)
-- [Add new user](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#create-a-new-user)
-- [Table Data Editor](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#table-data-editor)
-- [Procedure command window](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#procedure)
-- [Session List](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#session-list)
-- [User Management](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#user-management)
-- [Executed SQL Management](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#executed-sql-management)
+- [Entorno](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#configuration)
+- [Añadir nuevo usuario](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#create-a-new-user)
+- [Editor de la tabla de datos](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#table-data-editor)
+- [Ventana de comandos de procedimiento](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#procedure)
+- [Lista de sesiones](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#session-list)
+- [Gestión del usuario](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#user-management)
+- [Gestión SQL ejecutado](https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#executed-sql-management)
 
 ## Instalar
 1. JAVA 1.6.x(Mac 1.7.x) 
