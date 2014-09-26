@@ -83,13 +83,12 @@ pd: El DB de Tadpole es TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-syst
 
 ![Tadpole part](https://sites.google.com/site/tadpole10image/_/rsrc/1375451755331/commons/all%20position.png?height=406&width=500)
 
-1. Toolbar(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#toolbar) : Connection DB, save, authority(if it is a 'manager' or an 'admin' user), environment and so on.
-2. Database List(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#database-list) : New create DB, delete, shared user's data.
-3. Object Explorer(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#object-explorer) : Show the Object(Table, View)' list of selected to the Database List.
-4. Main UI(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#sql-editor) : Show the DB Query editor, MongoDB profile viewer and main job viewer. 
+1. Barra de herramientas(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#toolbar) : Conexión a DB, guardar, autoridad(si eres un usuario 'manager' o 'admin'), entorno y otros.
+2. Lista de base de datos(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#database-list) : Crear nuevo DB, borrar, datos compartidos del usuario.
+3. Explorador de Objeto(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#object-explorer) : Mostrar la lista de Objetos(Tabla, Vista) seleccionados en la lista de la base de datos.
+4. Interfaz de usuario principal(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#sql-editor) : Mostrar el editor del Query del DB, visualizador del perfil de MongoDB y visualizador de la tarea principal.
 
-
-### Toolbar
+### Barra de herramientas
 A toolbar is a GUI widget on which on-screen buttons, icons, menu, or other input or output elements are placed. And limited permission. 'Manager' can use all function, 'User' can't create DB, delete, profile functions.
 
 ![toolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375543100420/commons/toolbar.png)
