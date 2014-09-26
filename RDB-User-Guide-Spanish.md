@@ -68,18 +68,18 @@ pd: El DB de Tadpole es TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-syst
 2. Cambia el nombre de 'war' a tadpole.war desde TadpoleDBHub1.x.x-tadpole.war.
 3. El archivo 'WAR' debe estar en la ruta del directorio de 'webapp'. Y el 'Tomcat' tiene que estar instalado y en ejecución.
 4. Si la raíz del contexto es Tadpole, ejecuta http://127.0.0.1:8080/tadpole/tadpole en el navegador.
-5. If you upgrade to datas of old data, copy to tadpole-system.db from a backup file(number1. apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db) in same directory.
-5. 
+5. Si actualizas datos antiguos, copia a tadpole-system.db el archivo 'backup'(number1. apache-tomcat-6.x.x/work/Catalina/localhost/tadpole/eclipse/configuration/tadpole/db/tadpole-system.db) en el mismo directorio.
+
 ## Login
 ![Login](https://sites.google.com/site/tadpole10image/_/rsrc/1375445413727/commons/Login.png?height=152&width=400)
 
-1. Test mode window. 
-2. Tadpole has Admin, Manager, User(Developer). First DEFAULT USER made.
-- Let's login as a Admin(adi.tadpole@gmail.com/admin), Manager(manager.tadpole@gmail.com/manager), User(guest.tadpole@gmail.com/guest).
-3. If you want to try test mode, you don't need to EMAIL ADDRESS, PASSWORD. We supported 'admin login/user login' for test mode.
-4. Add new user : (https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#create-a-new-user)
+1. Ventana de modo test.
+2. Tadpole tiene 'Admin', 'Manager', 'User'(Desarrollador). Primero construye el DEFAULT USER.
+- Inicia sesión como 'Admin'(adi.tadpole@gmail.com/admin), como 'Manager'(manager.tadpole@gmail.com/manager), como 'User'(guest.tadpole@gmail.com/guest).
+3. Si quieres probar el modo test, no es necesario EMAIL ADDRESS ni PASSWORD. Para el modo test se acepta 'admin login/user login'.
+4. Añadir nuevo usuario : (https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#create-a-new-user)
 
-### The whole view of Tadpole
+### Visión del conjunto del Tadpole
 
 ![Tadpole part](https://sites.google.com/site/tadpole10image/_/rsrc/1375451755331/commons/all%20position.png?height=406&width=500)
 
