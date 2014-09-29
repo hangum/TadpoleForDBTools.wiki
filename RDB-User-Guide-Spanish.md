@@ -97,7 +97,6 @@ La barra de herramientas es un Interfaz de Usuario Gráfico(GUI) sobre la cual s
 - Salvar datos en el actual Editor de SQL. 
 - Mostrar la ventana del Editor de SQL de 'Database List' seleccionado.
 - Mostrar la ventana del Editor de ERD de 'Database List' seleccionado.
-- Delete shared resources selected 'Database List' window.
 - Borrar la ventana del recursos compartidos de 'Database List' seleccionados.
 - Mostrar usuario, información del db.
 - Mostrar información de historia de todos los DBs.
@@ -106,8 +105,9 @@ La barra de herramientas es un Interfaz de Usuario Gráfico(GUI) sobre la cual s
 - Mostrar preferencias del sistema.
 - Botón de cerrar. (Si eres 'Standalone', cerrar programa, o ejecutar Tomcat, 'logout').
 
-### Database List
+### Lista de Base de Datos
 Display DB list which do allow the connections. Use shared connection information to user in same groups. 
+Mostrar la lista de la base de datos a las cuales se les permite la conexión.
 #### Add DB and Use
 Only Manager permission user can add DB.
 
