@@ -89,21 +89,22 @@ pd: El DB de Tadpole es TadpoleDBHub-1.x.x/configuration/tadpole/db/tadpole-syst
 4. Interfaz de usuario principal(https://github.com/hangum/TadpoleForDBTools/wiki/RDB-User-Guide-Eng#sql-editor) : Mostrar el editor del Query del DB, visualizador del perfil de MongoDB y visualizador de la tarea principal.
 
 ### Barra de herramientas
-A toolbar is a GUI widget on which on-screen buttons, icons, menu, or other input or output elements are placed. And limited permission. 'Manager' can use all function, 'User' can't create DB, delete, profile functions.
+La barra de herramientas es un Interfaz de Usuario Gráfico(GUI) sobre la cual se puede colocar botones, iconos, menús u otros elementos de 'input' o 'output. Los permisos están limitados según el tipo de usuario. El 'Manager' puede usar todas las funciones, y 'User' no puede crear DB, ni borrar funciones de perfil.
 
-![toolbar](https://sites.google.com/site/tadpole10image/_/rsrc/1375543100420/commons/toolbar.png)
+![barra de herramientas](https://sites.google.com/site/tadpole10image/_/rsrc/1375543100420/commons/toolbar.png)
 
-- Show connection DB window.
-- Save data in current SQL Editor.
-- Show SQL Editor selected 'Database List' window. 
-- Show ERD Editor selected 'Database List' window.
+- Mostrar la ventana de conexión al DB.
+- Salvar datos en el actual Editor de SQL. 
+- Mostrar la ventana del Editor de SQL de 'Database List' seleccionado.
+- Mostrar la ventana del Editor de ERD de 'Database List' seleccionado.
 - Delete shared resources selected 'Database List' window.
-- Show user, db information.
-- Show history information all DB.
-- Show environment information.
-- Show bug, request issues.(need to Github account)
-- Show system preferences.
-- Close button.(If standalone, program shutdown, or run Tomcat, logout)
+- Borrar la ventana del recursos compartidos de 'Database List' seleccionados.
+- Mostrar usuario, información del db.
+- Mostrar información de historia de todos los DBs.
+- Mostrar información del entorno.
+- Mostrar errores, asuntos de petición. (se necesita cuenta del Github).
+- Mostrar preferencias del sistema.
+- Botón de cerrar. (Si eres 'Standalone', cerrar programa, o ejecutar Tomcat, 'logout').
 
 ### Database List
 Display DB list which do allow the connections. Use shared connection information to user in same groups. 
