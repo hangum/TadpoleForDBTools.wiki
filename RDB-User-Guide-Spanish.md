@@ -106,17 +106,17 @@ La barra de herramientas es un Interfaz de Usuario Gráfico(GUI) sobre la cual s
 - Botón de cerrar. (Si eres 'Standalone', cerrar programa, o ejecutar Tomcat, 'logout').
 
 ### Lista de Base de Datos
-Display DB list which do allow the connections. Use shared connection information to user in same groups. 
-Mostrar la lista de la base de datos a las cuales se les permite la conexión.
-#### Add DB and Use
-Only Manager permission user can add DB.
+Mostrar la lista de la base de datos a las cuales se les permite la conexión. Usar la conexión de información compartida a usuario en los mismos grupos.
 
-#### Add DB : Toolbar ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) click.
+#### Añadir y usar DB
+Sólo los usuarios con permisos de 'Manager' puede añadir DB.
+
+#### Añadir DB : Barra de herramientas ![connection-toolbar-btn](https://sites.google.com/site/tadpole10image/_/rsrc/1375453372025/commons/toolbar-connection-button.png) click.
 
 ![connection dialog](https://sites.google.com/site/tadpole10image/_/rsrc/1375457280529/commons/dbConnectDialog.png?height=400&width=339)
 
-1. DB List for connection
-2. System preference to management Tadpole
+1. Lista de DBs para la conexión.
+2. Preferencias del sistema para la administración de Tadpole
  - Server type : Input DB of server type
  - Server type -> Production Server : You are able to add a new admin user directly to the database. Then generate user can SELECT in the SQL Editor, we are marked to edit frame red color.
  - Server type -> Developer Server : This is development DB and you can do all thing for except permission.
