@@ -54,9 +54,9 @@ _현재 사용하는 플러그인 EGit, [Log4E](http://log4e.jayefem.de/), [Wind
 ##  Target Platform 설정합니다.  
 1. Git 홈을 이클립스 변수로 등록합니다. Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 저는 C:\dev\eclipse-SDK-4.3\eclipse\workspace-tadpole\TadpoleDBHub 로 설정 되어 있습니다.
 2. 올챙이 타겟 파일은 ${workspace}/targetProject/tadpolea-rap-2.0.0-emf-standalone.target을 입니다. 
-해당 파일을 더블 클릭하십시오. 오른쪽 상당 Set as Target Platform을 클릭합니다. 
+해당 파일을 더블 클릭하십시오. 오른쪽 상단 Set as Target Platform을 클릭합니다. 
 3. API Baselines을 설정합니다. Window -> Preference -> Plug-in Development -> API Baselines를 클릭합니다.  
-Add Baseline..을 클릭한 후 적당한  이름을 입력하고 Reset을 누르고 Finish을 누릅니다.
+Add Baseline..을 클릭한 후 적당한 이름을 입력한 후 Reset을 누르고 Finish을 누릅니다.
 4. Project -> Clean.. 을 눌러 전체 컴파일 합니다.
 _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다._
 
@@ -64,17 +64,21 @@ _여기 까지하면 올챙이 프로젝트에 에러가 없어야 맞습니다.
 
 ## 실행
 ### 간단한 방법
-0. com.hangum.tadpole.application.start 프로젝트의 TadpoleDBHub_executer_configuration.launch 를 클릭 하세요.
-마우스 오른쪽 버튼을 누르고 Run As -> TadpoleDBHub_executer_configuration 를 클릭하시면 올챙이가 시작하겠습니다. 
-
+1. com.hangum.tadpole.application.start 프로젝트의 TadpoleDBHub_executer_configuration.launch 를 클릭 하세요.
+마우스 오른쪽 버튼을 누르고 Run As -> TadpoleDBHub_executer_configuration 를 클릭하시면 올챙이가 시작됩니다. 
+2. 그런데 대부분 바로 시작 안되고 'Could not resolve module' 오류가 발생하는 경우가 많습니다. 이는 Eclipse가 Bundle을 정상적으로 찾지 못하는 것입니다. 이를 해결하기 위해 메뉴 -> Run -> Debug Configuration 을 선택합니다.
+3. 다일로그 화면이 열리면 Bundle 탭을 선택합니다. 이 대화상자에서 [Add Required Bundles] 버튼을 눌러야 하는데, 보통 창이 작아 이 버튼이 안 보입니다.
+4. 대화상자의 오른쪽 테두리를 잡고 늘리면 [Add Required Bundles] 버튼이 보이고, 이 버튼을 누른 후 Bundle 들이 다 찾아지면 [Apply] 버튼을 눌러 적용합니다. 이 과정은 개발환경 구성 후 한 번만 실행하면 됩니다.
+5. 이제 다시 처음 시도했던 대로 TadpoleDBHub_executer_configuration.launch 를 Run As로 실행하면 정상 실행이 될 것입니다.
+ 
 ### 복잡한 방법
-1. com.hangum.tadpole.application 프로젝트의 plugin.xml 파일을 더블클릭하여 합니다.  Launch a RAP Application 버튼을 클릭하여 시작합니다.  처음실행시 대부분 실패하게 됩니다. 
+1. com.hangum.tadpole.application 프로젝트의 plugin.xml 파일을 더블클릭 합니다.  Launch a RAP Application 버튼을 클릭하여 시작합니다.  처음실행시 대부분 실패하게 됩니다. 
 2. 이클립스 안에서의 실행 환경을 설정해야합니다. 메뉴 -> Run -> Debug Configuration 을 선택합니다. 
 3. 다이얼로그 화면이 오픈되는데, RAP Application이름으로 실행될 것입니다. Main 텝에서 Servlet path 에는 /tadpole를 입력합니다.
 ![eclipse launch](https://sites.google.com/site/tadpole10image/_/rsrc/1389681090410/commons/EclipseLanucher.png?height=334&width=400)
-4. Bundle 텝에서 Deselect All을 클릭합니다. 다시 com.hangum.tadpole.application.start, org.eclipse.equinox.http.jetty, org.eclipse.equinox.console, org.apache.felix.gogo.shell의 채크 박스를 클릭해 줍니다.
+4. Bundle 텝에서 Deselect All을 클릭합니다. 다시 com.hangum.tadpole.application.start, org.eclipse.equinox.http.jetty, org.eclipse.equinox.console, org.apache.felix.gogo.shell의 체크 박스를 클릭해 줍니다.
 그 후에 Add Required Bundle번튼을 클릭합니다.
-5. 브라우저가 오픈되고 404 not found가 나올텐데 리프레쉬 버튼을 눌러서 페이지가 정상 오픈되는것을 확인합니다.
+5. 브라우저가 오픈되고 404 not found가 나올텐데 리프레쉬 버튼을 눌러서 페이지가 정상 오픈되는 것을 확인합니다.
 6. 좀더 편하게 사용하기 위해서는 Debug Configuration의 RAP Application에서 Argument tab에서 Program Argument항목 제일 뒤에 -test -debuglog를 추가합니다.  -test의 옵션은 테스트 환경을 동작하라, -debuglog는 로그 옵션을 deblog로 하라는 말입니다.
 
 이 비디오를 보세요. http://www.youtube.com/watch?v=qTL24cQ6ISc
