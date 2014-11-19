@@ -44,10 +44,10 @@
 32. opencsv(http://opencsv.sourceforge.net/)
 
 ## 개발 환경 소스 내려 받기.
-1. 개발 툴은 4.3 Kepler 버전 [Eclipse RCP and RAP Developers](http://eclipse.org/downloads/)를 사용합니다.
-2. 소스는 github의 다음(https://github.com/hangum/TadpoleForDBTools/) 위치에 존재 합니다.
+1. 개발 툴은 Eclipse 4.3 Kepler 버전 혹은 4.4 Luna 버전 [Eclipse RCP and RAP Developers](http://eclipse.org/downloads/)를 사용합니다.
+2. 소스는 Eclipse의 Git Repositories Perspective를 이용해 github의 다음(https://github.com/hangum/TadpoleForDBTools/) 위치의 소스를 받아오시면 됩니다.
 3. 이클립스 워크스페이스 encoding 타입을 UTF-8로 수정하세요.(Window -> Preference -> General -> Workspace -> UTF-8)
-4. Master Branch 소스를 로컬에 내려 받으세요.
+4. Master Branch 소스를 로컬에 내려 받으세요. 소스를 github에서 받을 때 Clone Git Repository 대화상자의 마지막 단계인 Local Destination 부분의 Projects 부분의 'Import all existing projects after clone finishes' 옵션을 선택하고 [Finish]를 누르면 받은 소스가 자동으로 Workspace에 들어옵니다. 
 
 _현재 사용하는 플러그인 EGit, [Log4E](http://log4e.jayefem.de/), [WindowBuilder](http://download.eclipse.org/windowbuilder/WB/integration/4.4/), Subclipse, [ResourceBundle Editor 0.8.0](http://eclipse-rbe.sourceforge.net/) 등입니다._
 
