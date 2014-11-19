@@ -52,7 +52,7 @@
 _현재 사용하는 플러그인 EGit, [Log4E](http://log4e.jayefem.de/), [WindowBuilder](http://download.eclipse.org/windowbuilder/WB/integration/4.4/), Subclipse, [ResourceBundle Editor 0.8.0](http://eclipse-rbe.sourceforge.net/) 등입니다._
 
 ##  Target Platform 설정합니다.  
-1. Git 홈을 이클립스 변수로 등록합니다. Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 git-home을 설정합니다. 저는 C:\dev\eclipse-SDK-4.3\eclipse\workspace-tadpole\TadpoleDBHub 로 설정 되어 있습니다.
+1. Git 홈을 이클립스 변수로 등록합니다. Window -> Preference -> Run/Debug -> String Substitution 에 git-tadpole 변수를 설정하고 올챙이 소스를 내려받은 git-home 폴더를 값으로 설정합니다. 저는 C:\dev\eclipse-SDK-4.3\eclipse\workspace-tadpole\TadpoleDBHub 로 설정 되어 있습니다.
 2. 올챙이 타겟 파일은 ${workspace}/targetProject/tadpolea-rap-2.0.0-emf-standalone.target을 입니다. 
 해당 파일을 더블 클릭하십시오. 오른쪽 상단 Set as Target Platform을 클릭합니다. 
 3. API Baselines을 설정합니다. Window -> Preference -> Plug-in Development -> API Baselines를 클릭합니다.  
