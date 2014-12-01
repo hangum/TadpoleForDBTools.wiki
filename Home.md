@@ -80,7 +80,7 @@ Service Site
 
 Download
 -
-* https://sourceforge.net/projects/tadpoledbhub/files/v1.4.1/
+* https://sourceforge.net/projects/tadpoledbhub/files/v1.4.2/
  
 License
 -
