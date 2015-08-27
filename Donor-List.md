@@ -25,6 +25,7 @@
 21. 14/05, 2015 - **BJ.Jang** - 100,000 won
 22. Jun 3, 2015 - **Hyunsu Kim** - $200 AUD
 23. Jun 9, 2015 - **junnn kim** - $200 
+24. Aue 2, 2015 - **Livecoding** - $5
 
 감사 드립니다.
 
