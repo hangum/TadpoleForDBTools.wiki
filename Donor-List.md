@@ -26,6 +26,8 @@
 22. Jun 3, 2015 - **Hyunsu Kim** - $200 AUD
 23. Jun 9, 2015 - **junnn kim** - $200 
 24. Aue 2, 2015 - **Livecoding LTD** - $5
+25. SEP 9, 2015 - **JProfiler license 3 copy**
+26. ?,     2015 - **ATLASSIAN - Open Source Project Lice **(https://tadpoledbhub.atlassian.net)**
 
 감사 드립니다.
 
