@@ -28,6 +28,7 @@
 24. Aue 2, 2015 - **Livecoding LTD** - $5
 25. SEP 9, 2015 - **JProfiler license 3 copy** (https://www.ej-technologies.com/products/jprofiler/overview.html)
 26. 03/24, 2014 - **ATLASSIAN - Open Source Project License** (https://tadpoledbhub.atlassian.net)
+27. 03/11, 2015 - **JetBrains - Open Source License **
 
 감사 드립니다.
 
