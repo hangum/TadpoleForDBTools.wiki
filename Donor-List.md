@@ -29,6 +29,7 @@
 25. SEP 9, 2015 - **JProfiler license 3 copy** (https://www.ej-technologies.com/products/jprofiler/overview.html)
 26. 03/24, 2014 - **ATLASSIAN - Open Source Project License** (https://tadpoledbhub.atlassian.net)
 27. 03/11, 2015 - **JetBrains - Open Source License**
+28. 24/11, 2015 - **Brant Hwang** - $100 
 
 감사 드립니다.
 
