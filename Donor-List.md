@@ -30,6 +30,8 @@
 26. 03/24, 2014 - **ATLASSIAN - Open Source Project License** (https://tadpoledbhub.atlassian.net)
 27. 03/11, 2015 - **JetBrains - Open Source License**
 28. 24/11, 2015 - **Brant Hwang** - $100 
+29. 07/01, 2016 - **Hsu Yu-Chiang** - $3
+30. 19/01, 2016 8 **Daniel Lim** - 100,000 won
 
 감사 드립니다.
 
