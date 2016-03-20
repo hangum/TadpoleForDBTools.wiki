@@ -50,9 +50,9 @@ WEB base client tools
 
 Environment
 -
-* more than Java 1.6.x
+* more than Java 1.7.x
 * support system standalone : linux.gtk.x86, linux.gtk.x86_64, acosx.cocoa.x86, macosx.cocoa.x86_64, win32.x86, win32.x86_64
-* support system server : tomcat 6.x 
+* support system server : tomcat 7.x 
 
 Demo Video
 -
@@ -82,7 +82,7 @@ Service Site
 
 Download
 -
-* package : http://sourceforge.net/projects/tadpoledbhub/files/1.6.x/1.6.8/
+* package : https://sourceforge.net/projects/tadpoledbhub/
 * docker hub : https://hub.docker.com/r/hyunjongcho/tadpoledbhub/
  
 License
