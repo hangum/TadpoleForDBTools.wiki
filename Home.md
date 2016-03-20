@@ -4,7 +4,7 @@ Tadpole DB Hub
 Tadpole DB Hub is Unified infrastructure tool, various environment based interface for managing <b>Apache Hive, Amazon RDS, CUBRID, MariaDB, MySQL, Oracle, SQLite, MSSQL, PostgreSQL and MongoDB</b> databases. 
 WEB base client tools
 
-![screenshot](https://e99af464-a-62cb3a1a-s-sites.googlegroups.com/site/tadpolefordb/home/TadpoleDBHub_overview.png?height=308&width=400)
+![screenshot](https://sites.google.com/site/tadpolefordb/home/TadpoleDBHub1.7.png?height=309&width=400)
 
 1.RDB Feature
 -
