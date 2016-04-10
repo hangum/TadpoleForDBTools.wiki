@@ -1,16 +1,16 @@
 Tadpole DB Hub
 ==
 
-Tadpole DB Hub is Unified infrastructure tool, various environment based interface for managing <b>Altibase, Apache Hive, Amazon RDS, CUBRID, MariaDB, MySQL, Oracle, SQLite, MSSQL, PostgreSQL and MongoDB</b> databases. 
+Tadpole DB Hub is Unified infrastructure tool, various environment based interface for managing <b>Altibase, Apache Hive, Amazon RDS, CUBRID, MariaDB, MySQL, Oracle, SQLite, Tibero, MSSQL, PostgreSQL and MongoDB</b> databases. 
 WEB base client tools
 
 ![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1458991136820/home/TadpoleDBHub_main.jpg?height=444&width=800)
 
 1.RDB Feature
 -
-* Intuitive web interface (Safari, Chrome, IE 10, Firefox, Opera)
+* Intuitive web interface (Safari, Chrome, Edge, Firefox, Opera)
 * User Management (Admin, Manager, User)
-* Support Altibase, Apache Hive, Amazon RDS, CUBRID, Apache Hive, MySQL, MariaDB, Oracle, SQLite, MSSQL, PostgreSQL Database
+* Support Altibase, Apache Hive, Amazon RDS, CUBRID, Apache Hive, MySQL, MariaDB, Oracle, SQLite, Tibero, MSSQL, PostgreSQL Database
 * Select, Insert, Update, Delete
 * Download query result 
 * SQL Syntax Highlighting
@@ -29,7 +29,7 @@ WEB base client tools
 
 2.MongoDB Feature
 -
-* Intuitive web interface (Safari, Chrome, IE, Firefox, Opera)
+* Intuitive web interface (Safari, Chrome, Edge, Firefox, Opera)
 * User Management (Admin, Manager, User)
 * MongoDB User Management
 * Query View(Tree, Table, Text) 
