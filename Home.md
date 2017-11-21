@@ -81,7 +81,7 @@ Service Site
 
 Download
 -
-* package : https://sourceforge.net/projects/tadpoledbhub/files/1.7.x/1.7.4r13/
+* package : https://sourceforge.net/projects/tadpoledbhub/files/1.7.x/1.7.5/
 * docker hub : https://hub.docker.com/r/hyunjongcho/tadpoledbhub/
  
 License
