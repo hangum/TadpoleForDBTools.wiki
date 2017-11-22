@@ -97,7 +97,6 @@ Contacts
 Team
 -
 * nilriri (jeongjaehong@gmail.com)
-* develo (suhyunjun@gmail.com)
 * hangum (hangum@gmail.com)
 * darkcanol@gmail.com 
 * Billy (sangmo.gu@gmail.com)
