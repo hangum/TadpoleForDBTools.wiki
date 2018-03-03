@@ -98,9 +98,7 @@ Team
 -
 * nilriri (jeongjaehong@gmail.com)
 * hangum (hangum@gmail.com)
-* darkcanol@gmail.com 
 * Billy (sangmo.gu@gmail.com)
-* Wahyu Kristianto (w.kristories@gmail.com) : Indonesia localization
 
 Customer
 -
