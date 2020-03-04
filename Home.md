@@ -3,7 +3,7 @@ Tadpole DB Hub
 
 Tadpole DB Hub is an unified database management tool, which provides interfaces to various DBMS like <b>Altibase, Apache Hive, Amazon RDS, Amazon Redshift, CUBRID, MariaDB, MySQL, Oracle, SQLite, Tibero, MSSQL, PostgreSQL and MongoDB</b>. And it is a web-based application.
 
-![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1460305744502/home/TDB_main.jpg?height=444&width=800)
+![screenshot](https://tadpoledbhub.atlassian.net/wiki/download/thumbnails/570851331/%E3%85%81%E3%85%88%E3%84%B4.jpg?version=1&modificationDate=1550031415649&cacheVersion=1&api=v2&height=440&width=500)
 
 1.RDB Feature
 -
@@ -23,29 +23,7 @@ Tadpole DB Hub is an unified database management tool, which provides interfaces
 * Generate ER Diagram (Auto Layout)
 * Schema Compare
 
-![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1359544319131/home/RDB-ERD-EDITOR.png?height=339&width=400)![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1359544341191/home/RDB-SQL-EDITOR.png?height=339&width=400)
-![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1449463441535/home/schemacompare.png?height=339&width=400)
-
-2.MongoDB Feature
--
-* Intuitive web interface (Safari, Chrome, Edge, Firefox, Opera)
-* User Management (Admin, Manager, User)
-* MongoDB User Management
-* Query View(Tree, Table, Text) 
-* Show query plan and console
-* Download query result 
-* GridFS(Insert, Delete, Download) 
-* Server Status
-* Collection Assist
-* Top
-* Web Console
-* Current, Kill Operation
-* Query Profiling
-* ServerSide JavaScript
-* MapReduce
-* Generate ER Diagram (Auto Layout)
-
-![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1359544395340/home/mongodb-erd.png?height=339&width=400)![screenshot](https://sites.google.com/site/tadpolefordb/_/rsrc/1359544427527/home/MONGODB-INSTANCE.png?height=339&width=400)
+![screenshot](https://github.com/hangum/TadpoleForDBTools/blob/master/targetProject/images/RDB_Image.png)![screenshot](https://github.com/hangum/TadpoleForDBTools/blob/master/targetProject/images/RDB_ERD.png?height=308&width=400)
 
 Environment
 -
