@@ -65,6 +65,7 @@ Download
 License
 -
 * LGPL
+* For enterprise version inquiries, please contact me.(hangum@tadpolehub.com)
 
 Contacts
 -
