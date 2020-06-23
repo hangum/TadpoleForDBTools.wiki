@@ -9,7 +9,7 @@ Tadpole DB Hub is an unified database management tool, which provides interfaces
 -
 * Intuitive web interface (Safari, Chrome, Edge, Firefox, Opera)
 * User Management (Admin, Manager, User)
-* Support Altibase, Apache Hive, Amazon RDS, CUBRID, Apache Hive, MySQL, MariaDB, Oracle, SQLite, Tibero, MSSQL, PostgreSQL Database
+* Support Altibase, Apache Cassandra, Apache Hive, Amazon RDS, CUBRID, Apache Hive, MySQL, MariaDB, Oracle, SQLite, Tibero, MSSQL, PostgreSQL Database
 * Select, Insert, Update, Delete
 * Download query result 
 * SQL Syntax Highlighting
