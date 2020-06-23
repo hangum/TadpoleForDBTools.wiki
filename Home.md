@@ -1,7 +1,7 @@
 Tadpole DB Hub
 ==
 
-Tadpole DB Hub is an unified database management tool, which provides interfaces to various DBMS like <b>Altibase, Apache Hive, Amazon RDS, Amazon Redshift, CUBRID, MariaDB, MySQL, Oracle, SQLite, Tibero, MSSQL, PostgreSQL and MongoDB</b>. And it is a web-based application.
+Tadpole DB Hub is an unified database management tool, which provides interfaces to various DBMS like <b>Altibase, Apache Cassandra, Apache Hive, Amazon RDS, Amazon Redshift, CUBRID, MariaDB, MySQL, Oracle, SQLite, Tibero, MSSQL, PostgreSQL and MongoDB</b>. And it is a web-based application.
 
 ![screenshot](https://tadpoledbhub.atlassian.net/wiki/download/thumbnails/570851331/%E3%85%81%E3%85%88%E3%84%B4.jpg?version=1&modificationDate=1550031415649&cacheVersion=1&api=v2&height=440&width=500)
 
